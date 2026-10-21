@@ -1,0 +1,3805 @@
+{
+ "metadata": {
+  "date": "2026-10-13 16:46:39.423613",
+  "dataset": "ans",
+  "method": "nli",
+  "pilot": 0,
+  "tokens_this_session": [
+   0,
+   0
+  ],
+  "final": true
+ },
+ "per_item": [
+  {
+   "id": "ans-0",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-1",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-2",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-3",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-4",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-5",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-6",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-7",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-8",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-9",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-10",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-11",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-12",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-13",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-14",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-15",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-16",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-17",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-18",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-19",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-20",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-21",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-22",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-23",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-24",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-25",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-26",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-27",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-28",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-29",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-30",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-31",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-32",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-33",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-34",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-35",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-36",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-37",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-38",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-39",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-40",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-41",
+   "label": 0,
+   "orig_label": "other",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-42",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-43",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-44",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-45",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-46",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-47",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-48",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-49",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-50",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-51",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-52",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-53",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-54",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-55",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-56",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-57",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-58",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-59",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-60",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-61",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-62",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-63",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-64",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-65",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-66",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-67",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-68",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-69",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-70",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-71",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-72",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-73",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-74",
+   "label": 0,
+   "orig_label": "other",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-75",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-76",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-77",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-78",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-79",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-80",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-81",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-82",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-83",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-84",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-85",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-86",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-87",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-88",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-89",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-90",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-91",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-92",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-93",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-94",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-95",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-96",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-97",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-98",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-99",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-100",
+   "label": 0,
+   "orig_label": "other",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-101",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-102",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-103",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-104",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-105",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-106",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-107",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-108",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-109",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-110",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-111",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-112",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-113",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-114",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-115",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-116",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-117",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-118",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-119",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-120",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-121",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-122",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-123",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-124",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-125",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-126",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-127",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-128",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-129",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-130",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-131",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-132",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-133",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-134",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-135",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-136",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-137",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-138",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-139",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-140",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-141",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-142",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-143",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-144",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-145",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-146",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-147",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-148",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-149",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-150",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-151",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-152",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-153",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-154",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-155",
+   "label": 0,
+   "orig_label": "other",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-156",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-157",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-158",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-159",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-160",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-161",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-162",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-163",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-164",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-165",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-166",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-167",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-168",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-169",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-170",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-171",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-172",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-173",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-174",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-175",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-176",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-177",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-178",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-179",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-180",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-181",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-182",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-183",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-184",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-185",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-186",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-187",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-188",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-189",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-190",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-191",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-192",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-193",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-194",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-195",
+   "label": 0,
+   "orig_label": "other",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-196",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-197",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-198",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-199",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-200",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-201",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-202",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-203",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-204",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-205",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-206",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-207",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-208",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-209",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-210",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-211",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-212",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-213",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-214",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-215",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-216",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-217",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-218",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-219",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-220",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-221",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-222",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-223",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-224",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-225",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-226",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-227",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-228",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-229",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-230",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-231",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-232",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-233",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-234",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-235",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-236",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-237",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-238",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-239",
+   "label": 0,
+   "orig_label": "other",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-240",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-241",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-242",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-243",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-244",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-245",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-246",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-247",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-248",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-249",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-250",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-251",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-252",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-253",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-254",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-255",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-256",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-257",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-258",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-259",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-260",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-261",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-262",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-263",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-264",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-265",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-266",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-267",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-268",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-269",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-270",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-271",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-272",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-273",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-274",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-275",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-276",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-277",
+   "label": 0,
+   "orig_label": "other",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-278",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-279",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-280",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-281",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-282",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-283",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-284",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-285",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-286",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-287",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-288",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-289",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-290",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-291",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-292",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-293",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-294",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-295",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-296",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-297",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-298",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-299",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-300",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-301",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-302",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-303",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-304",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-305",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-306",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-307",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-308",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-309",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-310",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-311",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-312",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-313",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-314",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-315",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-316",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-317",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-318",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-319",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-320",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-321",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-322",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-323",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-324",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-325",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-326",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-327",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-328",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-329",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-330",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-331",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-332",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-333",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-334",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-335",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-336",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-337",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-338",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-339",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-340",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-341",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-342",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-343",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-344",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-345",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-346",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-347",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-348",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-349",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-350",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-351",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-352",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-353",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-354",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-355",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-356",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-357",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-358",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-359",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-360",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-361",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-362",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-363",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-364",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-365",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-366",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-367",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-368",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-369",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-370",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-371",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-372",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-373",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-374",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-375",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-376",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-377",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "pred": 0,
+   "pred_any_entail": 0,
+   "pred_max_prob": 0,
+   "probs": "[removed: external dataset text]"
+  },
+  {
+   "id": "ans-378",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "pred": 1,
+   "pred_any_entail": 1,
+   "pred_max_prob": 1,
+   "probs": "[removed: external dataset text]"
+  }
+ ]
+}

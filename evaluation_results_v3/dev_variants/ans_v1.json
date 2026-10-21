@@ -1,0 +1,6811 @@
+{
+ "metadata": {
+  "date": "2026-10-13 18:31:16.850217",
+  "variant": "v1",
+  "dataset": "ans",
+  "split": "dev",
+  "tokens_this_session": [
+   591502,
+   286577
+  ],
+  "final": true,
+  "example_prompt": "[removed: external dataset text]"
+ },
+ "per_item": [
+  {
+   "id": "ansdev-0",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-1",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-2",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-3",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-4",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-5",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-6",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-7",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-8",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-9",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-10",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-11",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-12",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-13",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-14",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-15",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-16",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-17",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-18",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-19",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-20",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-21",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-22",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-23",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-24",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-25",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-26",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-27",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-28",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-29",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-30",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-31",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-32",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-33",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-34",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-35",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-36",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-37",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-38",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-39",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-40",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-41",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-42",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-43",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-44",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-45",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-46",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-47",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-48",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-49",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-50",
+   "label": 0,
+   "orig_label": "other",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-51",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-52",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-53",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-54",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-55",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-56",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-57",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-58",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-59",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-60",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-61",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-62",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-63",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-64",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-65",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-66",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-67",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-68",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-69",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-70",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-71",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-72",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-73",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-74",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-75",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-76",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-77",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-78",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-79",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-80",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-81",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-82",
+   "label": 0,
+   "orig_label": "other",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-83",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-84",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-85",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-86",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-87",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-88",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-89",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-90",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-91",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-92",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-93",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-94",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-95",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-96",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-97",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-98",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-99",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-100",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-101",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-102",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-103",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-104",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-105",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-106",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-107",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-108",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-109",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-110",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-111",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-112",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-113",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-114",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-115",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-116",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-117",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-118",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-119",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-120",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-121",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-122",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-123",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-124",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-125",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-126",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-127",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-128",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-129",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-130",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-131",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-132",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-133",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-134",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-135",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-136",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-137",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-138",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-139",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-140",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-141",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-142",
+   "label": 0,
+   "orig_label": "other",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-143",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-144",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-145",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-146",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-147",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-148",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-149",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-150",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-151",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-152",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-153",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-154",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-155",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-156",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-157",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-158",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-159",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-160",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-161",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-162",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-163",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-164",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-165",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-166",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-167",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-168",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-169",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-170",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-171",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-172",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-173",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-174",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-175",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-176",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-177",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-178",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-179",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-180",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-181",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-182",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-183",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-184",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-185",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-186",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-187",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-188",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-189",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-190",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-191",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-192",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-193",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-194",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-195",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-196",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-197",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-198",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-199",
+   "label": 0,
+   "orig_label": "other",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-200",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-201",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-202",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-203",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-204",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-205",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-206",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-207",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-208",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-209",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-210",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-211",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-212",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-213",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-214",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-215",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-216",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-217",
+   "label": 0,
+   "orig_label": "other",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-218",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-219",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-220",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-221",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-222",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-223",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-224",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-225",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-226",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-227",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-228",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-229",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-230",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-231",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-232",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-233",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-234",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-235",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-236",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-237",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-238",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-239",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-240",
+   "label": 0,
+   "orig_label": "other",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-241",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-242",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-243",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-244",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-245",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-246",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-247",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-248",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-249",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-250",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-251",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-252",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-253",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-254",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-255",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-256",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-257",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-258",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-259",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-260",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-261",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-262",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-263",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-264",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-265",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-266",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-267",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-268",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-269",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-270",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-271",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-272",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-273",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-274",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-275",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-276",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-277",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-278",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-279",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-280",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-281",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-282",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-283",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-284",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-285",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-286",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-287",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-288",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-289",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-290",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-291",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-292",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-293",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-294",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-295",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-296",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-297",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-298",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-299",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-300",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-301",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-302",
+   "label": 0,
+   "orig_label": "other",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-303",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-304",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-305",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-306",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-307",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-308",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-309",
+   "label": 0,
+   "orig_label": "other",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-310",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-311",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-312",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-313",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-314",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-315",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-316",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-317",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-318",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-319",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-320",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-321",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-322",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-323",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-324",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-325",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-326",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-327",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-328",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-329",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-330",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-331",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-332",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-333",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-334",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-335",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-336",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-337",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-338",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-339",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-340",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-341",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-342",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-343",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-344",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-345",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-346",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-347",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-348",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-349",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-350",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-351",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-352",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-353",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-354",
+   "label": 0,
+   "orig_label": "other",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-355",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-356",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-357",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-358",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-359",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-360",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-361",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-362",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-363",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-364",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-365",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-366",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-367",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-368",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-369",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-370",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-371",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-372",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-373",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-374",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-375",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-376",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-377",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-378",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-379",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-380",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-381",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-382",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-383",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-384",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-385",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-386",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-387",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-388",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-389",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-390",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-391",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-392",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-393",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-394",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-395",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-396",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-397",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-398",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-399",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-400",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-401",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-402",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-403",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-404",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-405",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-406",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-407",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-408",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-409",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-410",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-411",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-412",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-413",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-414",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-415",
+   "label": 0,
+   "orig_label": "other",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-416",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-417",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-418",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-419",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-420",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-421",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-422",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-423",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-424",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-425",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-426",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-427",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-428",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-429",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-430",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-431",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-432",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-433",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-434",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-435",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-436",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-437",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-438",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-439",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-440",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-441",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-442",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-443",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-444",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-445",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-446",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-447",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-448",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-449",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-450",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-451",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-452",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-453",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-454",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-455",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-456",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-457",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-458",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-459",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-460",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-461",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-462",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-463",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-464",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-465",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-466",
+   "label": 0,
+   "orig_label": "other",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-467",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-468",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-469",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-470",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-471",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-472",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-473",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-474",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-475",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-476",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-477",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-478",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-479",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-480",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-481",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-482",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-483",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-484",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-485",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-486",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-487",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-488",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-489",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-490",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-491",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-492",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-493",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-494",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-495",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-496",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-497",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-498",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-499",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-500",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-501",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-502",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-503",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-504",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-505",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-506",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-507",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-508",
+   "label": 0,
+   "orig_label": "other",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-509",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-510",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-511",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-512",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-513",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-514",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-515",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-516",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-517",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-518",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-519",
+   "label": 0,
+   "orig_label": "other",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-520",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-521",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-522",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-523",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-524",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-525",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-526",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-527",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-528",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-529",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-530",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-531",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-532",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-533",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-534",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-535",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-536",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-537",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-538",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-539",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-540",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-541",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-542",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-543",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-544",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-545",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-546",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-547",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-548",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-549",
+   "label": 0,
+   "orig_label": "other",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-550",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-551",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-552",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-553",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-554",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-555",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-556",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-557",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-558",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-559",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-560",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-561",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-562",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-563",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-564",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-565",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-566",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-567",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-568",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-569",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-570",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-571",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-572",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-573",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-574",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-575",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-576",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-577",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-578",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-579",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-580",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-581",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-582",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-583",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-584",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-585",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-586",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-587",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-588",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-589",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-590",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-591",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-592",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-593",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-594",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-595",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-596",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-597",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-598",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-599",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-600",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-601",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-602",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-603",
+   "label": 0,
+   "orig_label": "other",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-604",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-605",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-606",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-607",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-608",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-609",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-610",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-611",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-612",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-613",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-614",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-615",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-616",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-617",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-618",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-619",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-620",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-621",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-622",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-623",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-624",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-625",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-626",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-627",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-628",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-629",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-630",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-631",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-632",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-633",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-634",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-635",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-636",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-637",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-638",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-639",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-640",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-641",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-642",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-643",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-644",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-645",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-646",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-647",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-648",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-649",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-650",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-651",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-652",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-653",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-654",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-655",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-656",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-657",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-658",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-659",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-660",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-661",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-662",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-663",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-664",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-665",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-666",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-667",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-668",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-669",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-670",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-671",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-672",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-673",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-674",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-675",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-676",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-677",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-678",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-679",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-680",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-681",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-682",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-683",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-684",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-685",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-686",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-687",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-688",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-689",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-690",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-691",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-692",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-693",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-694",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-695",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-696",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-697",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-698",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-699",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-700",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-701",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-702",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-703",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-704",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-705",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-706",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-707",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-708",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-709",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-710",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-711",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-712",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-713",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-714",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-715",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-716",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-717",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-718",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-719",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-720",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-721",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-722",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-723",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-724",
+   "label": 0,
+   "orig_label": "other",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-725",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-726",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-727",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-728",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-729",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-730",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-731",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-732",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-733",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-734",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-735",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-736",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-737",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-738",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-739",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-740",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-741",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-742",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-743",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-744",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-745",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-746",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-747",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-748",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-749",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-750",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-751",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-752",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 1,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-753",
+   "label": 1,
+   "orig_label": "agree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  },
+  {
+   "id": "ansdev-754",
+   "label": 0,
+   "orig_label": "disagree",
+   "verdict": "[removed: external dataset text]",
+   "error": null,
+   "pred": 0,
+   "answer": "[removed: external dataset text]"
+  }
+ ]
+}

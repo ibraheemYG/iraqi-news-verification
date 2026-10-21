@@ -1,0 +1,153 @@
+{
+  "metadata": {
+    "date": "2026-08-24 00:57:08.246414",
+    "queries": 49,
+    "kb_articles": 4100,
+    "mean_overlap_light": 0.694,
+    "mean_overlap_deep": 0.275,
+    "runtime_seconds": 4.2
+  },
+  "results": {
+    "original": [
+      {
+        "retriever": "TF-IDF",
+        "MRR": 0.9762,
+        "median_rank": 1,
+        "R@1": 95.92,
+        "R@5": 100.0,
+        "R@10": 100.0,
+        "R@20": 100.0
+      },
+      {
+        "retriever": "AraBERT cosine",
+        "MRR": 0.4667,
+        "median_rank": 6,
+        "R@1": 42.86,
+        "R@5": 46.94,
+        "R@10": 53.06,
+        "R@20": 63.27
+      },
+      {
+        "retriever": "hybrid 0.8cos+0.2jac (current)",
+        "MRR": 0.756,
+        "median_rank": 1,
+        "R@1": 71.43,
+        "R@5": 81.63,
+        "R@10": 81.63,
+        "R@20": 87.76
+      },
+      {
+        "retriever": "minmax 0.5cos+0.5tfidf",
+        "MRR": 0.9456,
+        "median_rank": 1,
+        "R@1": 89.8,
+        "R@5": 100.0,
+        "R@10": 100.0,
+        "R@20": 100.0
+      },
+      {
+        "retriever": "minmax 0.2cos+0.8tfidf",
+        "MRR": 0.9762,
+        "median_rank": 1,
+        "R@1": 95.92,
+        "R@5": 100.0,
+        "R@10": 100.0,
+        "R@20": 100.0
+      }
+    ],
+    "light": [
+      {
+        "retriever": "TF-IDF",
+        "MRR": 0.9689,
+        "median_rank": 1,
+        "R@1": 95.92,
+        "R@5": 97.96,
+        "R@10": 100.0,
+        "R@20": 100.0
+      },
+      {
+        "retriever": "AraBERT cosine",
+        "MRR": 0.4527,
+        "median_rank": 7,
+        "R@1": 40.82,
+        "R@5": 46.94,
+        "R@10": 53.06,
+        "R@20": 67.35
+      },
+      {
+        "retriever": "hybrid 0.8cos+0.2jac (current)",
+        "MRR": 0.6788,
+        "median_rank": 1,
+        "R@1": 63.27,
+        "R@5": 73.47,
+        "R@10": 75.51,
+        "R@20": 83.67
+      },
+      {
+        "retriever": "minmax 0.5cos+0.5tfidf",
+        "MRR": 0.9388,
+        "median_rank": 1,
+        "R@1": 89.8,
+        "R@5": 97.96,
+        "R@10": 100.0,
+        "R@20": 100.0
+      },
+      {
+        "retriever": "minmax 0.2cos+0.8tfidf",
+        "MRR": 0.9689,
+        "median_rank": 1,
+        "R@1": 95.92,
+        "R@5": 97.96,
+        "R@10": 100.0,
+        "R@20": 100.0
+      }
+    ],
+    "deep": [
+      {
+        "retriever": "TF-IDF",
+        "MRR": 0.8123,
+        "median_rank": 1,
+        "R@1": 77.55,
+        "R@5": 83.67,
+        "R@10": 89.8,
+        "R@20": 91.84
+      },
+      {
+        "retriever": "AraBERT cosine",
+        "MRR": 0.2711,
+        "median_rank": 37,
+        "R@1": 22.45,
+        "R@5": 30.61,
+        "R@10": 36.73,
+        "R@20": 42.86
+      },
+      {
+        "retriever": "hybrid 0.8cos+0.2jac (current)",
+        "MRR": 0.4394,
+        "median_rank": 5,
+        "R@1": 36.73,
+        "R@5": 51.02,
+        "R@10": 57.14,
+        "R@20": 57.14
+      },
+      {
+        "retriever": "minmax 0.5cos+0.5tfidf",
+        "MRR": 0.8133,
+        "median_rank": 1,
+        "R@1": 75.51,
+        "R@5": 89.8,
+        "R@10": 89.8,
+        "R@20": 91.84
+      },
+      {
+        "retriever": "minmax 0.2cos+0.8tfidf",
+        "MRR": 0.8129,
+        "median_rank": 1,
+        "R@1": 77.55,
+        "R@5": 83.67,
+        "R@10": 91.84,
+        "R@20": 91.84
+      }
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+﻿method,accuracy_before,accuracy_after,precision_before,precision_after,recall_before,recall_after,f1_before,f1_after
+TF-IDF + Cosine,95.33,74.75,100.0,100.0,85.32,16.2,92.08,27.88
+AraBERT Cosine,94.63,95.21,98.56,93.81,84.36,90.04,90.91,91.89
+Hybrid 80/20,95.11,95.3,97.53,93.83,86.83,90.34,91.87,92.05

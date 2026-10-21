@@ -1,0 +1,61 @@
+{
+ "what": "Manual reading (Claude, 2026-10-13) of AraStance test errors of the system, from arastance_error_review.json: the first 5 agree errors of each machine pre-sort category (15 cases) and all 9 disagree pairs the system verified. Categories describe what the article text and the system's answer show; they await the author's confirmation.",
+ "agree_not_verified_sample": {
+  "evidence_beyond_400_chars": {
+   "description": "The supporting sentence is in the article but after the first 400 characters the system reads.",
+   "ids": [
+    "ara-5-0",
+    "ara-37-0"
+   ]
+  },
+  "strict_on_peripheral_detail": {
+   "description": "The article supports the core event; the system rejects because a framing detail of the claim is not stated (that photos exist, 'magic', 'whole body', 'latest').",
+   "ids": [
+    "ara-59-0",
+    "ara-59-1",
+    "ara-59-3",
+    "ara-59-5",
+    "ara-61-3",
+    "ara-61-6"
+   ]
+  },
+  "strict_on_actor_or_attribution": {
+   "description": "The article reports the event but names a different or less specific actor (Ministry of Labour vs Passports Directorate; 'terrorist elements' vs ISIS); defensible under the system's rules.",
+   "ids": [
+    "ara-27-0",
+    "ara-27-1",
+    "ara-2-0"
+   ]
+  },
+  "ambiguous_claim_or_label": {
+   "description": "The claim admits two readings ('قتلى داعش': people killed by ISIS, or dead ISIS members) or the article does not plainly support it.",
+   "ids": [
+    "ara-63-0",
+    "ara-63-3",
+    "ara-63-4"
+   ]
+  },
+  "model_misread": {
+   "description": "The system's explanation attributes to the source a statement the shown text does not contain.",
+   "ids": [
+    "ara-12-1"
+   ]
+  }
+ },
+ "disagree_verified_all": {
+  "reported_not_endorsed": {
+   "description": "Debunking articles ('حقيقة ...', 'تكشف حقيقة ... شائعة') that repeat the rumour in their opening; the system treats the source mentioning the claim as the source confirming it.",
+   "ids": [
+    "ara-1-2",
+    "ara-7-1",
+    "ara-24-2",
+    "ara-32-1",
+    "ara-42-0",
+    "ara-42-2",
+    "ara-58-0",
+    "ara-71-5",
+    "ara-134-2"
+   ]
+  }
+ }
+}

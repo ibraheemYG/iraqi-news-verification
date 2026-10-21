@@ -1,0 +1,132 @@
+{
+ "arastance": {
+  "items": 275,
+  "unread": {
+   "v0": 0,
+   "v1": 0,
+   "v2": 0
+  },
+  "variants": {
+   "v0": {
+    "accuracy": 80.36,
+    "supported_missed": "34/129",
+    "contradicted_verified": "6/76",
+    "neutral_verified": "14/70",
+    "three_way": null
+   },
+   "v1": {
+    "accuracy": 83.27,
+    "supported_missed": "34/129",
+    "contradicted_verified": "3/76",
+    "neutral_verified": "9/70",
+    "three_way": null
+   },
+   "v2": {
+    "accuracy": 82.91,
+    "supported_missed": "35/129",
+    "contradicted_verified": "2/76",
+    "neutral_verified": "10/70",
+    "three_way": {
+     "Agree": {
+      "supported": 94,
+      "contradicted": 5,
+      "unconfirmed": 30
+     },
+     "Disagree": {
+      "supported": 2,
+      "contradicted": 45,
+      "unconfirmed": 29
+     },
+     "Discuss": {
+      "supported": 10,
+      "contradicted": 6,
+      "unconfirmed": 54
+     }
+    }
+   }
+  },
+  "vs_v0": {
+   "v1": {
+    "diff": 2.91,
+    "ci95": [
+     -0.32,
+     6.31
+    ],
+    "clusters": 85
+   },
+   "v2": {
+    "diff": 2.55,
+    "ci95": [
+     -0.37,
+     5.76
+    ],
+    "clusters": 85
+   }
+  }
+ },
+ "ans": {
+  "items": 755,
+  "unread": {
+   "v0": 0,
+   "v1": 0,
+   "v2": 0
+  },
+  "variants": {
+   "v0": {
+    "accuracy": 95.1,
+    "supported_missed": "27/268",
+    "contradicted_verified": "10/471",
+    "neutral_verified": "0/16",
+    "three_way": null
+   },
+   "v1": {
+    "accuracy": 94.44,
+    "supported_missed": "36/268",
+    "contradicted_verified": "6/471",
+    "neutral_verified": "0/16",
+    "three_way": null
+   },
+   "v2": {
+    "accuracy": 94.44,
+    "supported_missed": "34/268",
+    "contradicted_verified": "8/471",
+    "neutral_verified": "0/16",
+    "three_way": {
+     "agree": {
+      "supported": 234,
+      "contradicted": 3,
+      "unconfirmed": 31
+     },
+     "disagree": {
+      "supported": 8,
+      "contradicted": 299,
+      "unconfirmed": 164
+     },
+     "other": {
+      "supported": 0,
+      "contradicted": 0,
+      "unconfirmed": 16
+     }
+    }
+   }
+  },
+  "vs_v0": {
+   "v1": {
+    "diff": -0.66,
+    "ci95": [
+     -1.86,
+     0.53
+    ],
+    "clusters": 565
+   },
+   "v2": {
+    "diff": -0.66,
+    "ci95": [
+     -2.01,
+     0.66
+    ],
+    "clusters": 565
+   }
+  }
+ }
+}

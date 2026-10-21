@@ -1,0 +1,16 @@
+{
+ "date": "2026-10-13",
+ "reviewer": "Ibraheem Y. Jehad (author)",
+ "how": "Reviewed date_review_8.xlsx; decision given in conversation, not typed into the sheet.",
+ "statement_ar": "جميعهم الحكم عليهم صحيح، يوجد اختلاف بين الادعاء المدعوم والمصدر",
+ "decision": "For all 8 pairs the system was right not to verify the 'supported' claim: its date, day or month differs from or is absent in the source post. The 'supported' label of these claims in Mendeley Data V3 is wrong.",
+ "pair_ids": [457, 526, 588, 590, 591, 608, 614, 631],
+ "annotation_sheet_rows": {
+  "verify_core_390.xlsx": [281, 324, 362, 377, 388],
+  "verify_blind_A_200.xlsx": [162, 42, 191]
+ },
+ "consequences": [
+  "V3 is published and unchanged; these 8 pairs go on the V4 errata list.",
+  "Found by reviewing system errors only, so any correction from this review can only raise the system's score; report it as a sensitivity analysis, not as the headline result."
+ ]
+}

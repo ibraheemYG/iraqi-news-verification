@@ -1,0 +1,93 @@
+{
+ "metadata": {
+  "date": "2026-08-23 02:18:08.433326",
+  "dataset": "iraq_news_title_content.csv (development corpus, not distributed)",
+  "kb_size": 2913,
+  "test_original_size": 2290,
+  "test_clean_size": 2234,
+  "implementation": "sklearn TfidfVectorizer (matches evaluate_heldout.py)",
+  "purpose": "separate leakage-removal effect from IDF-fitting effect",
+  "runtime_seconds": 2.4
+ },
+ "cells": [
+  {
+   "TP": 681,
+   "TN": 1548,
+   "FP": 13,
+   "FN": 48,
+   "accuracy": 97.34,
+   "precision": 98.13,
+   "recall": 93.42,
+   "f1": 95.71,
+   "threshold": 0.17,
+   "test_set": "original",
+   "idf_fit": "kb",
+   "max_features": 50000
+  },
+  {
+   "TP": 703,
+   "TN": 1561,
+   "FP": 0,
+   "FN": 26,
+   "accuracy": 98.86,
+   "precision": 100.0,
+   "recall": 96.43,
+   "f1": 98.18,
+   "threshold": 0.12,
+   "test_set": "original",
+   "idf_fit": "kb+test",
+   "max_features": 50000
+  },
+  {
+   "TP": 625,
+   "TN": 1548,
+   "FP": 13,
+   "FN": 48,
+   "accuracy": 97.27,
+   "precision": 97.96,
+   "recall": 92.87,
+   "f1": 95.35,
+   "threshold": 0.17,
+   "test_set": "clean",
+   "idf_fit": "kb",
+   "max_features": 50000
+  },
+  {
+   "TP": 647,
+   "TN": 1561,
+   "FP": 0,
+   "FN": 26,
+   "accuracy": 98.84,
+   "precision": 100.0,
+   "recall": 96.14,
+   "f1": 98.03,
+   "threshold": 0.12,
+   "test_set": "clean",
+   "idf_fit": "kb+test",
+   "max_features": 50000
+  },
+  {
+   "TP": 625,
+   "TN": 1548,
+   "FP": 13,
+   "FN": 48,
+   "accuracy": 97.27,
+   "precision": 97.96,
+   "recall": 92.87,
+   "f1": 95.35,
+   "threshold": 0.17,
+   "test_set": "clean",
+   "idf_fit": "kb",
+   "max_features": 30000
+  }
+ ],
+ "effects_f1": {
+  "baseline_original_kbonly": 95.71,
+  "leakage_removal_only": 95.35,
+  "idf_fitting_only": 98.18,
+  "both": 98.03,
+  "delta_leakage_only_pp": -0.36,
+  "delta_idf_only_pp": 2.47,
+  "delta_both_pp": 2.32
+ }
+}

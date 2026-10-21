@@ -1,0 +1,60 @@
+{
+ "note": "Two views, both computed from saved predictions (no API call):\n  excluded   the 8 pairs dropped (16 claims);\n  relabelled the 8 'supported' claims counted as not supported.\nThese pairs were found by reading the system's own errors, so the correction\ncan only move the score up: it is reported as a sensitivity check, never as\nthe headline figure. Pair-level bootstrap, 10,000 resamples, seed 2026.",
+ "pairs": [
+  457,
+  526,
+  588,
+  590,
+  591,
+  608,
+  614,
+  631
+ ],
+ "views": {
+  "as_published": {
+   "n": 1072,
+   "TP": 437,
+   "TN": 519,
+   "FP": 17,
+   "FN": 99,
+   "accuracy": 89.18,
+   "precision": 96.26,
+   "recall": 81.53,
+   "f1": 88.28,
+   "accuracy_ci95": [
+    87.31,
+    90.95
+   ]
+  },
+  "excluded": {
+   "n": 1056,
+   "TP": 437,
+   "TN": 511,
+   "FP": 17,
+   "FN": 91,
+   "accuracy": 89.77,
+   "precision": 96.26,
+   "recall": 82.77,
+   "f1": 89.0,
+   "accuracy_ci95": [
+    87.97,
+    91.57
+   ]
+  },
+  "relabelled": {
+   "n": 1072,
+   "TP": 437,
+   "TN": 527,
+   "FP": 17,
+   "FN": 91,
+   "accuracy": 89.93,
+   "precision": 96.26,
+   "recall": 82.77,
+   "f1": 89.0,
+   "accuracy_ci95": [
+    88.15,
+    91.6
+   ]
+  }
+ }
+}

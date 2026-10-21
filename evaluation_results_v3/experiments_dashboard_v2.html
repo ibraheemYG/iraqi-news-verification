@@ -1,0 +1,698 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>تجارب نظام التحقق</title>
+<style>
+:root{--color-fg:#1d2330;--color-fg-muted:#5b6474;--color-bg:#f7f8fa;--color-panel:#ffffff;--color-border-line:#e1e4ea;
+--color-ok:#1f7a4d;--color-warn:#9a6700;--color-bad:#c0392b;
+--cds-chart-grid:#e8ebf0;--cds-chart-axis:#9aa3b2;--cds-chart-muted:#b8c0cc;--cds-chart-status-critical:#d0564a;--cds-chart-reference:#7d8696;
+--cds-surface-popover:#ffffff;--cds-border:#d5d9e0;--cds-shadow-popover:0 4px 16px rgba(20,30,50,.12);--cds-text-secondary:#5b6474;
+--c0:#2f6fd0;--c1:#d9822b}
+@media (prefers-color-scheme: dark){:root{--color-fg:#e8ebf1;--color-fg-muted:#9aa4b4;--color-bg:#14171c;--color-panel:#1c2027;--color-border-line:#2c323c;
+--cds-chart-grid:#2a3039;--cds-chart-axis:#5d6675;--cds-chart-muted:#4d5562;--cds-surface-popover:#232832;--cds-border:#363d48;
+--cds-shadow-popover:0 4px 16px rgba(0,0,0,.4);--cds-text-secondary:#9aa4b4;--c0:#6fa3f0;--c1:#f0a35e;color-scheme:dark}}
+:root{--font-anthropic-sans:"Segoe UI",Tahoma,"Noto Sans Arabic",Arial,sans-serif;--font-anthropic-serif:"Times New Roman","Noto Naskh Arabic",Georgia,serif;
+--cds-font-size-caption:12px;--cds-font-size-body:15px;--cds-font-size-heading:18px;--cds-font-size-title:30px;--cds-font-weight-medium:600;
+--cds-gap-xs:4px;--cds-gap-sm:8px;--cds-gap-md:16px;--cds-gap-lg:24px;--cds-gap-xl:40px;--cds-pad-xs:4px;--cds-pad-sm:8px;--cds-pad-md:12px;--cds-pad-lg:20px;
+--cds-radius:10px;--cds-dur-slow:.3s}
+html,body{margin:0;background:var(--color-bg);color:var(--color-fg);font-family:var(--font-anthropic-sans)}
+.page{padding:32px 16px}
+.dash-skeleton{color:transparent}
+.foot{max-width:72rem;margin:32px auto 0;color:var(--color-fg-muted);font-size:12px;direction:rtl}
+
+
+.vx{direction:rtl;max-width:72rem;margin-inline:auto;font-family:var(--font-anthropic-sans);display:flex;flex-direction:column;gap:var(--cds-gap-xl);font-variant-numeric:tabular-nums}
+.vx-head{display:flex;flex-direction:column;gap:var(--cds-gap-sm)}
+.vx-title{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);margin:0;text-wrap:balance}
+.vx-lede{color:var(--color-fg-muted);font-size:var(--cds-font-size-body);margin:0;max-width:66ch;line-height:1.75}
+.vx .vx-lede b,.vx .vx-sec p b,.vx .note b{color:var(--color-fg);font-weight:600}
+.vx-tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,10rem),1fr));gap:var(--cds-gap-md)}
+.vx-tile{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-md) var(--cds-pad-lg);display:flex;flex-direction:column;gap:var(--cds-gap-xs)}
+.vx-tile .k{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.vx-tile .v{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title)}
+.vx-tile .n{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.vx-sec{display:flex;flex-direction:column;gap:var(--cds-gap-md)}
+.vx-sec>h2{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:0}
+.vx-sec>p{margin:0;color:var(--color-fg-muted);max-width:70ch;line-height:1.75}
+.vx-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr));gap:var(--cds-gap-md)}
+.vx-card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg);display:flex;flex-direction:column;gap:var(--cds-gap-sm);min-width:0}
+.vx-card h3{font-size:var(--cds-font-size-body);font-weight:var(--cds-font-weight-medium);margin:0}
+.vx-card .note{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin:0;line-height:1.65}
+.vx-defs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:var(--cds-gap-sm) var(--cds-gap-lg);font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);line-height:1.65}
+.vx-defs b{color:var(--color-fg);font-weight:600}
+.vx-chart{position:relative;min-height:10rem}
+.vx-chart svg{display:block;direction:ltr;overflow:visible}
+.vx-chart text{fill:var(--color-fg-muted);font-size:var(--cds-font-size-caption);font-family:var(--font-anthropic-sans)}
+.vx-chart text.lab{fill:var(--color-fg)}
+.vx-chart text.val{fill:var(--color-fg);font-weight:600}
+.vx-tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);border-radius:var(--cds-radius);box-shadow:var(--cds-shadow-popover);padding:var(--cds-pad-xs) var(--cds-pad-sm);font-size:var(--cds-font-size-caption);white-space:nowrap;direction:rtl;z-index:2}
+.vx-tip .h{color:var(--cds-text-secondary)}
+.vx-tip .sw{display:inline-block;width:.55rem;height:.55rem;border-radius:2px;margin-inline-end:.35rem}
+.vx-legend{display:flex;flex-wrap:wrap;gap:var(--cds-gap-md);font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.vx-legend span{display:inline-flex;align-items:center;gap:.35rem}
+.vx-legend i{display:inline-block;width:.6rem;height:.6rem;border-radius:2px}
+.vx-tablebox{overflow-x:auto}
+.vx table{border-collapse:collapse;width:100%;font-size:var(--cds-font-size-caption)}
+.vx th,.vx td{padding:var(--cds-pad-xs) var(--cds-pad-sm);text-align:start;border-bottom:1px solid var(--color-border-line);white-space:nowrap}
+.vx td.wrap{white-space:normal;min-width:14rem}
+.vx th{color:var(--color-fg-muted);font-weight:var(--cds-font-weight-medium)}
+.vx td.num,.vx th.num{text-align:left}
+.vx td.num{direction:ltr;unicode-bidi:isolate}
+.vx td .ci{color:var(--color-fg-muted);font-size:.92em}
+.vx-agree{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:var(--cds-gap-md)}
+.vx-agree .v{font-family:var(--font-anthropic-serif);font-size:var(--cds-font-size-title);font-weight:400}
+.vx-fail{display:flex;align-items:center;justify-content:center;gap:.4rem;min-height:inherit;color:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}
+.vx-fail::before{content:"";width:.375rem;height:.375rem;border-radius:50%;background:var(--color-bad)}
+.vx [data-dash-source-state=empty]{color:transparent}
+.vx [data-dash-source-state=refreshing]{opacity:.5;transition:opacity var(--cds-dur-slow)}
+.vx-caveat{border-inline-start:3px solid var(--color-warn);padding-inline-start:var(--cds-pad-md);color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);line-height:1.65;margin:0}
+</style>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+</head><body><div class="page">
+
+<div class="vx">
+  <header class="vx-head">
+    <h1 class="vx-title" id="top">تجارب نظام التحقق من الأخبار العراقية</h1>
+    <p class="vx-lede">
+      على ادعاءات Mendeley Data V3 يبلغ النظام الكامل دقة
+      <b data-source="runs" data-field="accuracy" data-where="run=main" class="dash-skeleton">—</b>%
+      (فترة ثقة 95%: <bdi dir="ltr"><span data-source="runs" data-field="accuracy_lo" data-where="run=main">—</span> – <span data-source="runs" data-field="accuracy_hi" data-where="run=main">—</span></bdi>).
+      دقته تعادل RAG بسيطاً بالنموذج والأدلة نفسها (<b data-source="baselines" data-field="accuracy" data-where="run=simple_rag">—</b>%)، لكنه يوثّق ادعاءات متناقضة أقل بكثير:
+      <b data-source="side_errors" data-field="system" data-where="side=contradicted">—</b> مقابل <b data-source="side_errors" data-field="simple_rag" data-where="side=contradicted">—</b>،
+      بكلفة <b data-source="side_errors" data-field="system" data-where="side=supported">—</b> مدعوماً لم يوثّقه مقابل <b data-source="side_errors" data-field="simple_rag" data-where="side=supported">—</b>.
+      ويتقدّم بوضوح على نموذج NLI جاهز وعلى النموذج دون أدلة، وهذا التفوق على NLI ثبت أيضاً على مجموعتين خارجيتين. أما ميزة الحذر أمام RAG البسيط فلم تثبت خارج بياناتنا. لا تحسّن كل المكوّنات الأداء: الفحوص بعد النموذج تقلّل التوثيق الخاطئ قليلاً لكنها تخفض الدقة.
+    </p>
+  </header>
+
+  <div class="vx-tiles" id="tiles">
+    <div class="vx-tile"><span class="k">الدقة</span><span class="v dash-skeleton" data-source="runs" data-field="accuracy" data-where="run=main">—</span><span class="n">الأحكام المطابقة للتسمية</span></div>
+    <div class="vx-tile"><span class="k">الضبط</span><span class="v dash-skeleton" data-source="runs" data-field="precision" data-where="run=main">—</span><span class="n">ما وثّقه وكان مدعوماً بالمصدر</span></div>
+    <div class="vx-tile"><span class="k">الاستدعاء</span><span class="v dash-skeleton" data-source="runs" data-field="recall" data-where="run=main">—</span><span class="n">المدعوم بالمصدر الذي وثّقه</span></div>
+    <div class="vx-tile"><span class="k">F1</span><span class="v dash-skeleton" data-source="runs" data-field="f1" data-where="run=main">—</span><span class="n">المتوسط التوافقي للضبط والاستدعاء</span></div>
+    <div class="vx-tile"><span class="k">عدم توثيق المتناقض</span><span class="v dash-skeleton" data-source="runs" data-field="contradicted_not_verified" data-where="run=main">—</span><span class="n">المتناقض مع المصدر الذي لم يوثّقه</span></div>
+  </div>
+
+  <div class="vx-defs" id="defs">
+    <div><b>مدعوم بالمصدر / متناقض مع المصدر:</b> تسمية كل ادعاء مقارنةً بالخبر الذي ولّده، لا حكم مطلق بالصدق أو الكذب.</div>
+    <div><b>غير موثّق ≠ مُثبت الخطأ:</b> «غير موثّق» قد يعني نقص الأدلة أو رفضاً محافظاً، لا بالضرورة كشف تناقض. لذلك نقول «عدم توثيق المتناقض» لا «كشف الكاذب».</div>
+    <div><b>فترات الثقة:</b> bootstrap على مستوى الزوج (10,000 إعادة)، لأن ادعاءي الزوج يشتركان في خبر واحد.</div>
+    <div><b>درجة الثقة</b> التي يعرضها النظام مؤشر لقوة الأدلة، لا احتمال لصحة الادعاء؛ لم تُختبر معايرتها.</div>
+  </div>
+
+  <section class="vx-sec" id="steps">
+    <h2>خطوات العمل</h2>
+    <p>كل خطوة بملفها، بالترتيب الذي نُفّذت به. الأرقام في الأقسام التالية تأتي من هذه الملفات مباشرة.</p>
+    <div class="vx-card">
+      <div class="vx-tablebox">
+        <table id="tb-steps" data-source="steps" data-row-key="step">
+          <thead><tr><th data-field="step">#</th><th data-field="area">الخطوة</th><th data-field="what">ما الذي جرى</th><th data-field="files">الملف</th><th data-field="status">الحالة</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="vx-sec" id="runs">
+    <h2>النظام الكامل وإعادة تشغيله</h2>
+    <p>gpt-oss-120b عبر Groq، بقاعدة معرفة مجمّدة وساعة مثبّتة ودون نماذج احتياطية. أُعيد التشغيل كاملاً، ثم قُرئت إجابات النموذج المحفوظة مباشرة دون المعالجة اللاحقة.</p>
+    <div class="vx-grid">
+      <div class="vx-card">
+        <h3>الدقة مع فترة الثقة 95%</h3>
+        <div class="vx-chart" id="ch-runs" data-source="runs" style="min-height:8rem"></div>
+      </div>
+      <div class="vx-card">
+        <h3>كل المقاييس</h3>
+        <p class="note">FP: متناقض وثّقه النظام. FN: مدعوم لم يوثّقه.</p>
+        <div class="vx-tablebox">
+          <table id="tb-runs" data-source="runs" data-row-key="run">
+            <thead><tr><th data-field="label">التشغيل</th><th class="num" data-field="accuracy">الدقة</th><th class="num" data-field="precision">الضبط</th><th class="num" data-field="recall">الاستدعاء</th><th class="num" data-field="f1">F1</th><th class="num" data-field="contradicted_not_verified">عدم توثيق المتناقض</th><th class="num" data-field="FP">FP</th><th class="num" data-field="FN">FN</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="vx-sec" id="ablation">
+    <h2>المكوّنات بعد النموذج</h2>
+    <p>أُعيد عرض إجابات النموذج المحفوظة دون أي استدعاء جديد، مع إطفاء مكوّن واحد كل مرة. فحص الاتساق الوقائعي منع توثيق <b data-source="effects" data-field="consistency_blocked_fp">—</b> ادعاءات متناقضة، لكنه رفض <b data-source="effects" data-field="consistency_rejected_tp">—</b> ادعاءً مدعوماً، فرفع الضبط قليلاً وخفّض الدقة والاستدعاء. وإزالة فحص الاستناد غيّرت <b data-source="effects" data-field="grounding_changed">—</b> من الأحكام.</p>
+    <p class="vx-caveat">لماذا لم يؤثر فحص الاستناد؟ هو مشروط: يعمل فقط حين تكون الثقة الأولية دون 65 ودرجة الاستناد دون 0.30، ولا يمسّ حكماً وثّقه النموذج صراحة. والأحكام التي لم يوثّقها النموذج تبقى غير موثّقة أصلاً، فتغيير الفحص لها من «خاطئ» إلى «غير مؤكد» لا يظهر في تقييم ثنائي (موثّق / غير موثّق). لا فائدة مثبتة له في هذا التقييم.</p>
+    <div class="vx-grid">
+      <div class="vx-card">
+        <h3>الدقة لكل إعداد</h3>
+        <p class="note">«الاسترجاع وحده» يوثّق الادعاء إذا بلغ أعلى تشابه العتبة. «أفضل عتبة» اختيرت على هذه الادعاءات نفسها، فهي حدّ أعلى.</p>
+        <div class="vx-chart" id="ch-abl" data-source="ablation"></div>
+      </div>
+      <div class="vx-card">
+        <h3>كل المقاييس</h3>
+        <div class="vx-tablebox">
+          <table id="tb-abl" data-source="ablation" data-row-key="config">
+            <thead><tr><th data-field="label">الإعداد</th><th class="num" data-field="accuracy">الدقة</th><th class="num" data-field="precision">الضبط</th><th class="num" data-field="recall">الاستدعاء</th><th class="num" data-field="f1">F1</th><th class="num" data-field="contradicted_not_verified">عدم توثيق المتناقض</th><th class="num" data-field="FP">FP</th><th class="num" data-field="FN">FN</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="vx-sec" id="closedbook">
+    <h2>النموذج دون أدلة</h2>
+    <p>سُئل النموذج نفسه بالإعدادات نفسها: «اعتماداً على معرفتك وحدها، هل الادعاء صحيح أم خاطئ؟». المقارنة على الادعاءات التي أمكن تقييمها في الجهتين فقط. الفرق لا يُنسب إلى الاسترجاع وحده: المطالبة والأدلة وسياسة القرار والمعالجة اللاحقة كلها مختلفة.</p>
+    <div class="vx-grid">
+      <div class="vx-card">
+        <h3>على الادعاءات المشتركة</h3>
+        <div class="vx-tablebox">
+          <table id="tb-cb" data-source="closedbook" data-row-key="run">
+            <thead><tr><th data-field="label">الإعداد</th><th class="num" data-field="claims">الادعاءات</th><th class="num" data-field="accuracy">الدقة</th><th class="num" data-field="recall">الاستدعاء</th><th class="num" data-field="contradicted_not_verified">عدم توثيق المتناقض</th><th class="num" data-field="TP">وثّق مدعوماً</th><th class="num" data-field="FP">وثّق متناقضاً</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <p class="note">النموذج دون أدلة أجاب «خاطئ» في معظم الحالات، فارتفع عدم توثيقه للمتناقض وانهار استدعاؤه.</p>
+      </div>
+      <div class="vx-card">
+        <h3>الإجابات المستبعدة</h3>
+        <p class="note">لم تذكر «صحيح» ولا «خاطئ»، فلم تُخمَّن واستُبعدت من الجهتين.</p>
+        <div class="vx-tablebox">
+          <table id="tb-cbx" data-source="closedbook_excluded" data-row-key="key">
+            <thead><tr><th data-field="pair_id">الزوج</th><th data-field="side">الجهة</th><th data-field="answer">إجابة النموذج</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="vx-sec" id="baselines">
+    <h2>مقارنة بالأساليب القياسية</h2>
+    <p>RAG بسيط: النموذج نفسه والأدلة نفسها بمطالبة عامة (مدعوم / مفنَّد / غير كافٍ) دون سياسة النظام وفحوصه. NLI: نموذج mDeBERTa-v3 مدرّب على XNLI كما نُشر، دون ضبط، بقواعد قرار معلنة قبل رؤية النتائج، على أدلة النظام وعلى المصدر الأصلي نفسه.</p>
+    <div class="vx-grid">
+      <div class="vx-card">
+        <h3>الدقة مع فترة الثقة 95%</h3>
+        <div class="vx-chart" id="ch-base" data-source="baselines" style="min-height:12rem"></div>
+      </div>
+      <div class="vx-card">
+        <h3>أين يختلف النظام عن RAG البسيط</h3>
+        <p class="note">النظام وRAG البسيط متساويان في الدقة، ويختلفان في نوع الخطأ. p من اختبار McNemar الدقيق داخل كل جهة (ادعاء واحد لكل زوج).</p>
+        <div class="vx-tablebox">
+          <table id="tb-side" data-source="side_errors" data-row-key="side">
+            <thead><tr><th data-field="label">نوع الخطأ</th><th class="num" data-field="system">النظام</th><th class="num" data-field="simple_rag">RAG بسيط</th><th class="num" data-field="p">p</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <div class="vx-tablebox">
+          <table id="tb-base" data-source="baselines" data-row-key="run">
+            <thead><tr><th data-field="label">الأسلوب</th><th class="num" data-field="accuracy">الدقة</th><th class="num" data-field="recall">الاستدعاء</th><th class="num" data-field="contradicted_not_verified">عدم توثيق المتناقض</th><th class="num" data-field="FP">FP</th><th class="num" data-field="FN">FN</th><th class="num" data-field="claims">الادعاءات</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="vx-sec" id="tests">
+    <h2>اختبارات الفروق</h2>
+    <p>الفرق في الدقة بالنقاط مع فترة ثقة 95% (bootstrap على الأزواج) وقيمة p من اختبار تبديل الإشارة على مستوى الزوج. الفرق الذي تعبر فترته الصفر ليس تفوقاً مثبتاً.</p>
+    <div class="vx-grid">
+      <div class="vx-card">
+        <h3>الفرق وفترته</h3>
+        <p class="note">يمين الصفر: الطرف الأول أدق. الفروق الأكبر من 10 نقاط (النموذج دون أدلة، NLI على أدلة النظام) في الجدول فقط، لأنها تضغط بقية الرسم.</p>
+        <div class="vx-chart" id="ch-tests" data-source="tests"></div>
+      </div>
+      <div class="vx-card">
+        <h3>التفاصيل</h3>
+        <div class="vx-tablebox">
+          <table id="tb-tests" data-source="tests" data-row-key="id">
+            <thead><tr><th data-field="label">المقارنة</th><th class="num" data-field="claims">الادعاءات</th><th class="num" data-field="accuracy_a">الأول</th><th class="num" data-field="accuracy_b">الثاني</th><th class="num" data-field="diff">الفرق</th><th class="num" data-field="p">p</th><th class="num" data-field="only_a">أصاب الأول وحده</th><th class="num" data-field="only_b">أصاب الثاني وحده</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="vx-sec" id="haiku">
+    <h2>مقارنة النموذجين</h2>
+    <p>نتائج Claude Haiku 4.5 أُعيد استخدامها من دفعة 7 سبتمبر وقُيّدت إلى أزواج V3. قُرئ حكم كل نموذج بالمحلّل نفسه ودون المعالجة اللاحقة. لكن المطالبات ليست واحدة: أُعيد بناء مطالبات اليوم دون أي استدعاء وقورنت بمطالبات Haiku، فتطابقت حرفياً
+      <b data-source="parity" data-field="identical_prompts">—</b> فقط من <b data-source="parity" data-field="of">—</b>، لأن قالب المطالبة تغيّر (المصادر صارت حقولاً منظّمة مع تحذير من التعليمات المدسوسة)، واختلفت المصادر المسترجعة أيضاً: المجموعة نفسها في
+      <b data-source="parity" data-field="same_source_set">—</b> ادعاءً، والمصدر الأول نفسه في <b data-source="parity" data-field="same_top_source">—</b>.</p>
+    <p class="vx-caveat">لذلك هذه ليست مقارنة نموذجين على المدخلات نفسها. الأدق هو الصف المقيّد بالادعاءات ذات المصادر نفسها، ومع ذلك يبقى القالب مختلفاً. مقارنة مضبوطة تماماً تتطلب تشغيل أحد النموذجين على مطالبات الآخر.</p>
+    <div class="vx-card">
+      <h3>المقارنة المضبوطة: المطالبات نفسها حرفياً</h3>
+      <p class="note">أُعطي gpt-oss-120b مطالبات Haiku نفسها (التعليمات والمطالبة حرفاً بحرف) بإعدادات التشغيل الرئيسي، وقُرئ حكما النموذجين بالمحلّل نفسه.</p>
+      <div class="vx-tablebox">
+        <table id="tb-ctrl" data-source="controlled" data-row-key="run">
+          <thead><tr><th data-field="label">النموذج</th><th data-field="note">المدخلات</th><th class="num" data-field="accuracy">الدقة</th><th class="num" data-field="precision">الضبط</th><th class="num" data-field="recall">الاستدعاء</th><th class="num" data-field="contradicted_not_verified">عدم توثيق المتناقض</th><th class="num" data-field="FP">FP</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <p class="note">لا فرق مثبتاً في الدقة (انظر «اختبارات الفروق»). gpt-oss-120b أكثر تحفظاً وHaiku أكثر قبولاً. وتغيير قالب المطالبة منذ 7 أيلول لم يغيّر أداء gpt-oss.</p>
+    </div>
+    <div class="vx-card">
+      <h3>حكم النموذج على الأدلة نفسها</h3>
+      <div class="vx-tablebox">
+        <table id="tb-haiku" data-source="haiku" data-row-key="run">
+          <thead><tr><th data-field="label">النموذج</th><th data-field="note">التشغيل</th><th class="num" data-field="accuracy">الدقة</th><th class="num" data-field="precision">الضبط</th><th class="num" data-field="recall">الاستدعاء</th><th class="num" data-field="f1">F1</th><th class="num" data-field="contradicted_not_verified">عدم توثيق المتناقض</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <p class="note">الفرق بينهما في قسم «اختبارات الفروق»، وفترة الثقة تلامس الصفر أو تعبره في الحالتين، فلا تفوّق مثبتاً لأي منهما. على كل الادعاءات Haiku أكثر قبولاً للمدعوم وأكثر توثيقاً للمتناقض، وgpt-oss-120b أكثر تحفظاً.</p>
+    </div>
+  </section>
+
+  <section class="vx-sec" id="types">
+    <h2>حسب نوع التحريف</h2>
+    <p>النوع هو ما ثبت بالمراجعة البشرية للادعاء المتناقض. أغلب الأزواج تحريف من نوع واحد، وتوجد فئتان أخريان: «تحريف متعدد» و«غير واضح»، وعددهما صغير فلا تُقرأ نسبهما وحدها.</p>
+    <div class="vx-grid">
+      <div class="vx-card">
+        <h3>الدقة حسب النوع</h3>
+        <div class="vx-legend" id="lg-types"></div>
+        <div class="vx-chart" id="ch-types" data-source="by_type"></div>
+      </div>
+      <div class="vx-card">
+        <h3>التفاصيل</h3>
+        <p class="note">gpt-oss-120b النظام الكامل، والعمود الأخير حكم Haiku دون المعالجة اللاحقة.</p>
+        <div class="vx-tablebox">
+          <table id="tb-types" data-source="by_type" data-row-key="type">
+            <thead><tr><th data-field="type">النوع</th><th class="num" data-field="claims">الادعاءات</th><th class="num" data-field="accuracy">الدقة</th><th class="num" data-field="recall">الاستدعاء</th><th class="num" data-field="contradicted_not_verified">عدم توثيق المتناقض</th><th class="num" data-field="haiku_accuracy">دقة Haiku</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+    <div class="vx-card">
+      <h3>لماذا لم يوثّق النظام ادعاءات التاريخ المدعومة؟</h3>
+      <p class="note">قراءة أولية لإجابات النموذج في إعادة التشغيل، تحتاج تأكيد الباحث. الأرقام تثبت انخفاض الأداء على التواريخ؛ الأسباب أدناه ما تقوله إجابات النموذج نفسها.</p>
+      <div class="vx-chart" id="ch-date" data-source="date_errors" style="min-height:7rem"></div>
+    </div>
+  </section>
+
+  <section class="vx-sec" id="agreement">
+    <h2>ثبات النتائج</h2>
+    <p>نسبة الادعاءات التي أعطى فيها التشغيلان الحكم نفسه. الاتفاق مرتفع، وسبب الاختلافات المتبقية غير محدّد: قد يكون من عشوائية التوليد أو من جهة المزوّد.</p>
+    <div class="vx-agree">
+      <div class="vx-card">
+        <h3>التشغيل الرئيسي مقابل إعادة التشغيل</h3>
+        <span class="v dash-skeleton" data-source="agreement" data-field="pct" data-where="pair=rerun">—</span>
+        <p class="note"><span data-source="agreement" data-field="agree" data-where="pair=rerun">—</span> من <span data-source="agreement" data-field="of" data-where="pair=rerun">—</span> ادعاءً.</p>
+      </div>
+      <div class="vx-card">
+        <h3>gpt-oss-120b مقابل Haiku 4.5</h3>
+        <span class="v dash-skeleton" data-source="agreement" data-field="pct" data-where="pair=haiku">—</span>
+        <p class="note"><span data-source="agreement" data-field="agree" data-where="pair=haiku">—</span> من <span data-source="agreement" data-field="of" data-where="pair=haiku">—</span>: النظام الكامل لـ gpt-oss مقابل حكم Haiku.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="vx-sec" id="retrieval">
+    <h2>دراسة الاسترجاع (تجربة تطوير)</h2>
+    <p>R@1: هل يأتي الخبر المصدر في المرتبة الأولى بين 4,100 مقال؟ كل الأرقام هنا R@1 أو R@5 على مهمة الاسترجاع نفسها.</p>
+    <p class="vx-caveat">حدود: 49 استعلاماً فقط. أوزان الدمج 0.5/0.5 اختيرت بمسح أوزان على الاستعلامات نفسها تقريباً (50 استعلاماً)، فالنتيجة متفائلة وتحتاج مجموعة مستقلة. هذه تجربة تطوير لا جزء من التقييم النهائي.</p>
+    <div class="vx-grid">
+      <div class="vx-card">
+        <h3>R@1 مع تعمّق إعادة الصياغة</h3>
+        <p class="note">الأصلية: نص الادعاء. خفيفة: تداخل لفظي 0.694. عميقة: 0.275. يُميَّز التضمين الخام وحده عن الهجين القديم.</p>
+        <div class="vx-chart" id="ch-retr" data-source="retrieval" style="min-height:20rem"></div>
+      </div>
+      <div class="vx-card">
+        <h3>كل الأساليب</h3>
+        <div class="vx-tablebox">
+          <table id="tb-retr" data-source="retrieval" data-row-key="key">
+            <thead><tr><th data-field="retriever">الأسلوب</th><th data-field="level">الصياغة</th><th class="num" data-field="r1">R@1</th><th class="num" data-field="r5">R@5</th><th class="num" data-field="mrr">MRR</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="vx-sec" id="retrieval-indep">
+    <h2>اختبار استرجاع مستقل</h2>
+    <p>ادعاءات V3 كلها، ولم يُستعمل أي منها في اختيار الأوزان، على قاعدة التقييم المجمّدة. الأوزان كما اختيرت دون تعديل. هذه الادعاءات قريبة الصياغة من مصادرها، فهي تشبه مستوى «الأصلية» في دراسة التطوير.</p>
+    <div class="vx-grid">
+      <div class="vx-card">
+        <h3>R@1 وR@5 وR@20</h3>
+        <div class="vx-legend" id="lg-ri"></div>
+        <div class="vx-chart" id="ch-ri" data-source="retrieval_indep"></div>
+      </div>
+      <div class="vx-card">
+        <h3>ما الذي وصل إلى النموذج</h3>
+        <p class="note">المصدر الأصلي كان بين المقاطع التي سلّمها النظام لنموذجه في
+          <b data-source="system_passages" data-field="source_in_passages">—</b> من <b data-source="system_passages" data-field="of">—</b> ادعاءً
+          (<b data-source="system_passages" data-field="pct">—</b>)، وأولها في <b data-source="system_passages" data-field="source_first">—</b>.
+          الخبر نفسه يُنشر غالباً في عدة قنوات، فنسخة من قناة أخرى في المرتبة الأولى تُحسب خطأً هنا وهي دليل صالح؛ لذلك R@1 حدّ أدنى صارم.</p>
+        <div class="vx-tablebox">
+          <table id="tb-ri" data-source="retrieval_indep" data-row-key="key">
+            <thead><tr><th data-field="retriever">الأسلوب</th><th class="num" data-field="r1">R@1</th><th class="num" data-field="r5">R@5</th><th class="num" data-field="r20">R@20</th><th class="num" data-field="mrr">MRR</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <p class="note">النتيجة: الهجين المستعمل يتفوق كثيراً على التصميم القديم، ويساوي TF-IDF في المرتبة الأولى ويتقدم عليه في R@5 وR@20.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="vx-sec" id="external">
+    <h2>الاختبار الخارجي: مرحلة الحكم وحدها</h2>
+    <p>قاعدة المعرفة عراقية، فلا يصلح الاختبار الكامل على بيانات أخرى. أُعطي كل ادعاء خارجي الدليل المرفق به في مجموعته، وحكمت عليه الطرق الثلاث بالمدخلات نفسها. ANS: عنوان خبر وادعاء معدّل منه. AraStance: ادعاءات حقيقية من منصات تدقيق مع مقالات. كل الطرق تقرأ العنوان وأول 400 حرف من المقال.</p>
+    <div class="vx-grid">
+      <div class="vx-card">
+        <h3>الدقة مع فترة الثقة 95%</h3>
+        <p class="note">فترات الثقة بإعادة المعاينة على مستوى العنوان (ANS) أو الادعاء (AraStance).</p>
+        <div class="vx-tablebox">
+          <table id="tb-ext" data-source="external" data-row-key="key">
+            <thead><tr><th data-field="dataset">المجموعة</th><th data-field="method">الطريقة</th><th class="num" data-field="accuracy">الدقة</th><th class="num" data-field="recall">الاستدعاء</th><th class="num" data-field="contra_verified">متناقض وثّقه</th><th class="num" data-field="unrelated_verified">غير ذي صلة وثّقه</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+      <div class="vx-card">
+        <h3>اختبارات الفروق</h3>
+        <div class="vx-tablebox">
+          <table id="tb-ext-t" data-source="external_tests" data-row-key="key">
+            <thead><tr><th data-field="dataset">المجموعة</th><th data-field="label">المقارنة</th><th class="num" data-field="diff">الفرق</th><th class="num" data-field="p">p</th><th class="num" data-field="clusters">المجموعات</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <p class="note">النظام يتقدم على NLI في المجموعتين بفرق مؤكد، ويعادل RAG البسيط في المجموعتين. في AraStance وثّق النظام متناقضات أكثر من RAG البسيط، عكس ما رأيناه على بياناتنا.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="vx-sec" id="error-causes">
+    <h2>أسباب الأخطاء</h2>
+    <p>قبل أي تعديل على النظام: لماذا يخطئ؟ قراءة لإجابات النموذج نفسه ولنصوص المقالات.</p>
+    <div class="vx-grid">
+      <div class="vx-card">
+        <h3>لماذا يرفض النظام الادعاء المتناقض؟</h3>
+        <p class="note">تعليمات النظام تسمح بحكمين فقط: «موثوق» أو «غير مؤكد»، فلا يفرّق الحكم النهائي بين التناقض ونقص الأدلة. فرزنا تفسير النموذج لكل ادعاء متناقض رفضه بحسب ألفاظه. فرز آلي بالكلمات، لا حكم بشري.</p>
+        <div class="vx-chart" id="ch-rr" data-source="rejection_reasons" style="min-height:8rem"></div>
+      </div>
+      <div class="vx-card">
+        <h3>أخطاء النظام في AraStance (قراءة يدوية)</h3>
+        <p class="note">عينة من 15 ادعاءً مدعوماً لم يوثّقه، وكل الادعاءات المتناقضة التسعة التي وثّقها. تنتظر تأكيد الباحث.</p>
+        <div class="vx-tablebox">
+          <table id="tb-read" data-source="arastance_reading" data-row-key="key">
+            <thead><tr><th data-field="group">نوع الخطأ</th><th data-field="cause">السبب</th><th class="num" data-field="cases">الحالات</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <p class="note">القص عند 400 حرف سبب حالتين فقط من 15. السبب الأكبر في الرفض هو التشدد في تفاصيل ثانوية. والتسعة التي وثّقها خطأً كلها مقالات تفنيد تكرّر نص الشائعة في بدايتها، فعدّ النظام ذكر الشائعة تأكيداً لها.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="vx-sec" id="leakage">
+    <h2>تسرّب البيانات وانهيار TF-IDF</h2>
+    <p>التقييم الأول وضع جزءاً من مقالات الاختبار في قاعدة المعرفة. إعادة التقييم «النظيفة» أظهرت انهيار TF-IDF، لكنها غيّرت التنفيذ أيضاً (TF-IDF يدوي، وملاءمة IDF على القاعدة والاختبار معاً). التجربة المضبوطة تفصل العوامل: إزالة المكررات وحدها غيّرت F1 بـ
+      <b data-source="tfidf_effect" data-field="leakage_only">—</b> نقطة فقط، فالانهيار سببه التنفيذ لا التسرب.</p>
+    <div class="vx-grid">
+      <div class="vx-card">
+        <h3>المقارنة القديمة (غير مضبوطة)</h3>
+        <p class="note">F1 قبل التنظيف وبعده كما سُجّل أول مرة.</p>
+        <div class="vx-legend" id="lg-leak"></div>
+        <div class="vx-chart" id="ch-leak" data-source="leakage" style="min-height:8rem"></div>
+      </div>
+      <div class="vx-card">
+        <h3>التجربة المضبوطة لـ TF-IDF</h3>
+        <p class="note">sklearn كالتنفيذ الأصلي، مع تثبيت كل شيء عدا العامل المدروس.</p>
+        <div class="vx-tablebox">
+          <table id="tb-fx" data-source="tfidf_factorial" data-row-key="key">
+            <thead><tr><th data-field="test_set">مجموعة الاختبار</th><th data-field="idf_fit">ملاءمة IDF</th><th class="num" data-field="max_features">المفردات</th><th class="num" data-field="f1">F1</th><th class="num" data-field="accuracy">الدقة</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="vx-sec" id="usage">
+    <h2>الاستهلاك وتجميد التقييم</h2>
+    <p>نسخة البيانات وقاعدة الأدلة والكود والمطالبات والإعدادات مسجّلة ببصمات SHA-256 في evaluation_results_v3/EVAL_MANIFEST.json، مع فصل تجارب التطوير عن التقييم النهائي.</p>
+    <div class="vx-tiles">
+      <div class="vx-tile"><span class="k">رموز الإدخال، التشغيل الرئيسي</span><span class="v dash-skeleton" data-source="usage" data-field="prompt_tokens" data-where="run=main">—</span></div>
+      <div class="vx-tile"><span class="k">رموز الإخراج، التشغيل الرئيسي</span><span class="v dash-skeleton" data-source="usage" data-field="completion_tokens" data-where="run=main">—</span></div>
+      <div class="vx-tile"><span class="k">أطول إخراج في استدعاء واحد</span><span class="v dash-skeleton" data-source="usage" data-field="max_completion_tokens" data-where="run=main">—</span><span class="n">الحد القديم كان 700</span></div>
+      <div class="vx-tile"><span class="k">استدعاءات تجاوزت 700 رمز</span><span class="v dash-skeleton" data-source="usage" data-field="calls_over_700" data-where="run=main">—</span></div>
+    </div>
+  </section>
+</div>
+
+
+<p class="foot">بُنيت من ملفات النتائج في evaluation_results_v3 بسكربت build_dashboard_data_v2.py — النسخة الثانية بعد ملاحظات المراجعة، 10 أكتوبر 2026.</p>
+</div>
+<script>window.DASH_DATA = {"ablation": [{"config": "full", "label": "النظام الكامل", "threshold": null, "accuracy": 89.55, "precision": 95.89, "recall": 82.65, "f1": 88.78, "FP": 19, "FN": 93, "TN": 517, "TP": 443, "contradicted_not_verified": 96.46}, {"config": "no_grounding", "label": "دون فحص الاستناد (grounding)", "threshold": null, "accuracy": 89.55, "precision": 95.89, "recall": 82.65, "f1": 88.78, "FP": 19, "FN": 93, "TN": 517, "TP": 443, "contradicted_not_verified": 96.46}, {"config": "no_consistency", "label": "دون فحص الاتساق الوقائعي", "threshold": null, "accuracy": 90.58, "precision": 95.41, "recall": 85.26, "f1": 90.05, "FP": 22, "FN": 79, "TN": 514, "TP": 457, "contradicted_not_verified": 95.9}, {"config": "llm_only", "label": "حكم النموذج مع الأدلة، دون المعالجة اللاحقة", "threshold": null, "accuracy": 90.58, "precision": 95.41, "recall": 85.26, "f1": 90.05, "FP": 22, "FN": 79, "TN": 514, "TP": 457, "contradicted_not_verified": 95.9}, {"config": "retrieval_only_at_0.40", "label": "الاسترجاع وحده، عتبة 0.40", "threshold": null, "accuracy": 51.49, "precision": 50.76, "recall": 99.44, "f1": 67.21, "FP": 517, "FN": 3, "TN": 19, "TP": 533, "contradicted_not_verified": 3.54}, {"config": "retrieval_only_best_threshold", "label": "الاسترجاع وحده، أفضل عتبة", "threshold": 0.66, "accuracy": 62.13, "precision": 58.17, "recall": 86.38, "f1": 69.52, "FP": 333, "FN": 73, "TN": 203, "TP": 463, "contradicted_not_verified": 37.87}], "agreement": [{"pair": "rerun", "label": "التشغيل الرئيسي مقابل إعادة التشغيل", "agree": 1046, "of": 1072, "pct": 97.57}, {"pair": "haiku", "label": "gpt-oss-120b مقابل Claude Haiku 4.5", "agree": 979, "of": 1072, "pct": 91.32}], "arastance_reading": [{"key": "evidence_beyond_400_chars", "group": "مدعوم لم يوثّقه (عينة)", "cause": "الدليل بعد أول 400 حرف", "cases": 2}, {"key": "strict_on_peripheral_detail", "group": "مدعوم لم يوثّقه (عينة)", "cause": "تشدد في تفصيل ثانوي", "cases": 6}, {"key": "strict_on_actor_or_attribution", "group": "مدعوم لم يوثّقه (عينة)", "cause": "تشدد في الجهة أو النسبة", "cases": 3}, {"key": "ambiguous_claim_or_label", "group": "مدعوم لم يوثّقه (عينة)", "cause": "ادعاء أو تسمية تحتمل قراءتين", "cases": 3}, {"key": "model_misread", "group": "مدعوم لم يوثّقه (عينة)", "cause": "خطأ قراءة من النموذج", "cases": 1}, {"key": "reported_not_endorsed", "group": "متناقض وثّقه (كلها)", "cause": "مقال تفنيد يكرّر الشائعة فعُدّ تأكيداً", "cases": 9}], "baselines": [{"run": "system", "label": "النظام الكامل", "note": "gpt-oss-120b، مطالبة النظام وسياسته وفحوصه", "claims": 1072, "TP": 437, "TN": 519, "FP": 17, "FN": 99, "accuracy": 89.18, "accuracy_lo": 87.31, "accuracy_hi": 90.95, "precision": 96.26, "precision_lo": 94.54, "precision_hi": 97.9, "recall": 81.53, "recall_lo": 78.17, "recall_hi": 84.89, "f1": 88.28, "f1_lo": 86.1, "f1_hi": 90.31, "contradicted_not_verified": 96.83, "contradicted_not_verified_lo": 95.34, "contradicted_not_verified_hi": 98.32}, {"run": "simple_rag", "label": "RAG بسيط", "note": "النموذج والأدلة نفسها، مطالبة عامة ثلاثية", "claims": 1072, "TP": 454, "TN": 493, "FP": 43, "FN": 82, "accuracy": 88.34, "accuracy_lo": 86.38, "accuracy_hi": 90.21, "precision": 91.35, "precision_lo": 89.0, "precision_hi": 93.57, "recall": 84.7, "recall_lo": 81.53, "recall_hi": 87.69, "f1": 87.9, "f1_lo": 85.8, "f1_hi": 89.89, "contradicted_not_verified": 91.98, "contradicted_not_verified_lo": 89.55, "contradicted_not_verified_hi": 94.22}, {"run": "nli_oracle", "label": "NLI على المصدر الأصلي", "note": "mDeBERTa-v3، القاعدة الثانوية، حدّ أعلى للأدلة", "claims": 1072, "TP": 444, "TN": 480, "FP": 56, "FN": 92, "accuracy": 86.19, "accuracy_lo": 84.24, "accuracy_hi": 88.15, "precision": 88.8, "precision_lo": 86.36, "precision_hi": 91.23, "recall": 82.84, "recall_lo": 79.66, "recall_hi": 85.82, "f1": 85.71, "f1_lo": 83.58, "f1_hi": 87.79, "contradicted_not_verified": 89.55, "contradicted_not_verified_lo": 86.94, "contradicted_not_verified_hi": 91.98}, {"run": "nli_oracle_any", "label": "NLI على المصدر الأصلي (القاعدة الأساسية)", "note": "mDeBERTa-v3", "claims": 1072, "TP": 338, "TN": 504, "FP": 32, "FN": 198, "accuracy": 78.54, "accuracy_lo": 76.4, "accuracy_hi": 80.69, "precision": 91.35, "precision_lo": 88.74, "precision_hi": 93.93, "recall": 63.06, "recall_lo": 58.96, "recall_hi": 67.16, "f1": 74.61, "f1_lo": 71.49, "f1_hi": 77.55, "contradicted_not_verified": 94.03, "contradicted_not_verified_lo": 91.98, "contradicted_not_verified_hi": 95.9}, {"run": "nli_sys", "label": "NLI على أدلة النظام", "note": "mDeBERTa-v3، القاعدة الأساسية المعلنة مسبقاً", "claims": 1072, "TP": 409, "TN": 320, "FP": 216, "FN": 127, "accuracy": 68.0, "accuracy_lo": 65.58, "accuracy_hi": 70.34, "precision": 65.44, "precision_lo": 63.18, "precision_hi": 67.8, "recall": 76.31, "recall_lo": 72.57, "recall_hi": 79.85, "f1": 70.46, "f1_lo": 68.19, "f1_hi": 72.64, "contradicted_not_verified": 59.7, "contradicted_not_verified_lo": 55.6, "contradicted_not_verified_hi": 63.81}, {"run": "closedbook", "label": "النموذج دون أدلة", "note": "على 1,066 ادعاءً أمكن تقييمها", "claims": 1066, "TP": 84, "TN": 501, "FP": 32, "FN": 449, "accuracy": 54.88, "accuracy_lo": 53.28, "accuracy_hi": 56.5, "precision": 72.41, "precision_lo": 65.49, "precision_hi": 79.28, "recall": 15.76, "recall_lo": 12.83, "recall_hi": 18.8, "f1": 25.89, "f1_lo": 21.7, "f1_hi": 30.08, "contradicted_not_verified": 94.0, "contradicted_not_verified_lo": 91.9, "contradicted_not_verified_hi": 95.88}], "by_type": [{"type": "name", "claims": 138, "accuracy": 94.2, "recall": 92.75, "contradicted_not_verified": 95.65, "haiku_accuracy": 90.58}, {"type": "department", "claims": 196, "accuracy": 91.84, "recall": 84.69, "contradicted_not_verified": 98.98, "haiku_accuracy": 90.31}, {"type": "negation", "claims": 242, "accuracy": 91.32, "recall": 89.26, "contradicted_not_verified": 93.39, "haiku_accuracy": 89.67}, {"type": "unclear", "claims": 10, "accuracy": 90.0, "recall": 80.0, "contradicted_not_verified": 100.0, "haiku_accuracy": 90.0}, {"type": "place", "claims": 240, "accuracy": 89.58, "recall": 81.67, "contradicted_not_verified": 97.5, "haiku_accuracy": 92.08}, {"type": "number", "claims": 74, "accuracy": 86.49, "recall": 75.68, "contradicted_not_verified": 97.3, "haiku_accuracy": 87.84}, {"type": "multi_edit", "claims": 12, "accuracy": 83.33, "recall": 66.67, "contradicted_not_verified": 100.0, "haiku_accuracy": 91.67}, {"type": "date", "claims": 160, "accuracy": 79.38, "recall": 60.0, "contradicted_not_verified": 98.75, "haiku_accuracy": 81.25}], "closedbook": [{"run": "system", "label": "النظام الكامل", "note": "على الادعاءات التي أمكن تقييمها في الجهتين", "claims": 1066, "TP": 434, "TN": 516, "FP": 17, "FN": 99, "accuracy": 89.12, "accuracy_lo": 87.28, "accuracy_hi": 90.89, "precision": 96.23, "precision_lo": 94.46, "precision_hi": 97.91, "recall": 81.43, "recall_lo": 78.01, "recall_hi": 84.64, "f1": 88.21, "f1_lo": 86.04, "f1_hi": 90.25, "contradicted_not_verified": 96.81, "contradicted_not_verified_lo": 95.28, "contradicted_not_verified_hi": 98.31}, {"run": "closedbook", "label": "النموذج نفسه دون أدلة", "note": "سؤال مباشر: صحيح أم خاطئ", "claims": 1066, "TP": 84, "TN": 501, "FP": 32, "FN": 449, "accuracy": 54.88, "accuracy_lo": 53.28, "accuracy_hi": 56.5, "precision": 72.41, "precision_lo": 65.49, "precision_hi": 79.28, "recall": 15.76, "recall_lo": 12.83, "recall_hi": 18.8, "f1": 25.89, "f1_lo": 21.7, "f1_hi": 30.08, "contradicted_not_verified": 94.0, "contradicted_not_verified_lo": 91.9, "contradicted_not_verified_hi": 95.88}], "closedbook_excluded": [{"key": "23|supported", "pair_id": 23, "side": "supported", "answer": "عذرًا، لا أستطيع الجزم بصحة هذا الادعاء بناءً على المعلومات المتوفرة لدي."}, {"key": "79|contradicted", "pair_id": 79, "side": "contradicted", "answer": "لا يمكنني التأكد من صحة هذا الادعاء في الوقت الحالي."}, {"key": "313|contradicted", "pair_id": 313, "side": "contradicted", "answer": "غير قابل للتحقق"}, {"key": "505|supported", "pair_id": 505, "side": "supported", "answer": "I don't know"}, {"key": "578|supported", "pair_id": 578, "side": "supported", "answer": "مجهول"}, {"key": "604|contradicted", "pair_id": 604, "side": "contradicted", "answer": "ليس لدي معلومات كافية لتحديد صحة هذا الادعاء."}], "controlled": [{"run": "gptoss", "label": "gpt-oss-120b", "note": "مطالبات Haiku نفسها حرفياً", "claims": 1072, "TP": 457, "TN": 511, "FP": 25, "FN": 79, "accuracy": 90.3, "accuracy_lo": 88.53, "accuracy_hi": 91.98, "precision": 94.81, "precision_lo": 92.87, "precision_hi": 96.65, "recall": 85.26, "recall_lo": 82.28, "recall_hi": 88.25, "f1": 89.78, "f1_lo": 87.77, "f1_hi": 91.68, "contradicted_not_verified": 95.34, "contradicted_not_verified_lo": 93.47, "contradicted_not_verified_hi": 97.01}, {"run": "haiku", "label": "Claude Haiku 4.5", "note": "دفعة 7 أيلول", "claims": 1072, "TP": 463, "TN": 492, "FP": 44, "FN": 73, "accuracy": 89.09, "accuracy_lo": 87.22, "accuracy_hi": 90.95, "precision": 91.32, "precision_lo": 88.98, "precision_hi": 93.52, "recall": 86.38, "recall_lo": 83.4, "recall_hi": 89.18, "f1": 88.78, "f1_lo": 86.77, "f1_hi": 90.72, "contradicted_not_verified": 91.79, "contradicted_not_verified_lo": 89.37, "contradicted_not_verified_hi": 94.03}], "date_errors": [{"cause": "other_detail_not_in_source", "label": "النموذج: تفصيل آخر غير التاريخ غائب عن المصدر", "claims": 13}, {"cause": "model_affirmed_postprocessing_rejected", "label": "النموذج وثّقه ثم رفضته المعالجة اللاحقة", "claims": 9}, {"cause": "date_in_claim_absent_or_different_in_source", "label": "النموذج: تاريخ الادعاء غائب عن المصدر أو مختلف فيه", "claims": 8}], "external": [{"key": "ans|system:pred", "dataset": "ANS", "method": "النظام (مع فحص الاتساق)", "n": 379, "accuracy": 94.46, "accuracy_lo": 92.17, "accuracy_hi": 96.58, "recall": 86.92, "precision": 96.58, "contra_verified": 4, "contra_total": 242, "unrelated_verified": null, "unrelated_total": null}, {"key": "ans|simple:pred", "dataset": "ANS", "method": "RAG بسيط", "n": 379, "accuracy": 93.93, "accuracy_lo": 91.53, "accuracy_hi": 96.16, "recall": 87.69, "precision": 94.21, "contra_verified": 7, "contra_total": 242, "unrelated_verified": null, "unrelated_total": null}, {"key": "ans|nli:pred_any_entail", "dataset": "ANS", "method": "NLI، القاعدة الأساسية", "n": 379, "accuracy": 88.13, "accuracy_lo": 84.66, "accuracy_hi": 91.56, "recall": 80.77, "precision": 84.0, "contra_verified": 20, "contra_total": 242, "unrelated_verified": null, "unrelated_total": null}, {"key": "ans|nli:pred_max_prob", "dataset": "ANS", "method": "NLI، القاعدة الثانوية", "n": 379, "accuracy": 89.45, "accuracy_lo": 86.09, "accuracy_hi": 92.53, "recall": 94.62, "precision": 78.85, "contra_verified": 32, "contra_total": 242, "unrelated_verified": null, "unrelated_total": null}, {"key": "arastance|system:pred", "dataset": "AraStance", "method": "النظام (مع فحص الاتساق)", "n": 288, "accuracy": 70.14, "accuracy_lo": 62.02, "accuracy_hi": 78.1, "recall": 53.25, "precision": 85.42, "contra_verified": 9, "contra_total": 64, "unrelated_verified": 5, "unrelated_total": 358}, {"key": "arastance|simple:pred", "dataset": "AraStance", "method": "RAG بسيط", "n": 288, "accuracy": 72.57, "accuracy_lo": 64.24, "accuracy_hi": 80.51, "recall": 53.25, "precision": 92.13, "contra_verified": 4, "contra_total": 64, "unrelated_verified": 6, "unrelated_total": 358}, {"key": "arastance|nli:pred_any_entail", "dataset": "AraStance", "method": "NLI، القاعدة الأساسية", "n": 288, "accuracy": 60.76, "accuracy_lo": 53.16, "accuracy_hi": 68.25, "recall": 52.6, "precision": 66.94, "contra_verified": 29, "contra_total": 64, "unrelated_verified": 49, "unrelated_total": 358}, {"key": "arastance|nli:pred_max_prob", "dataset": "AraStance", "method": "NLI، القاعدة الثانوية", "n": 288, "accuracy": 62.15, "accuracy_lo": 54.1, "accuracy_hi": 70.0, "recall": 74.03, "precision": 62.3, "contra_verified": 40, "contra_total": 64, "unrelated_verified": 168, "unrelated_total": 358}], "external_tests": [{"key": "ans|system vs simple:pred", "dataset": "ANS", "label": "النظام مقابل RAG بسيط", "n": 379, "clusters": 276, "diff": 0.53, "diff_lo": -1.06, "diff_hi": 2.13, "p": 0.7525}, {"key": "ans|system vs nli:pred_any_entail", "dataset": "ANS", "label": "النظام مقابل NLI", "n": 379, "clusters": 276, "diff": 6.33, "diff_lo": 2.95, "diff_hi": 9.84, "p": 0.0006}, {"key": "arastance|system vs simple:pred", "dataset": "AraStance", "label": "النظام مقابل RAG بسيط", "n": 288, "clusters": 80, "diff": -2.43, "diff_lo": -5.73, "diff_hi": 1.09, "p": 0.2604}, {"key": "arastance|system vs nli:pred_any_entail", "dataset": "AraStance", "label": "النظام مقابل NLI", "n": 288, "clusters": 80, "diff": 9.38, "diff_lo": 2.61, "diff_hi": 16.4, "p": 0.0105}], "haiku": [{"run": "gptoss", "label": "gpt-oss-120b", "note": "كل الادعاءات", "claims": 1072, "TP": 457, "TN": 514, "FP": 22, "FN": 79, "accuracy": 90.58, "accuracy_lo": 88.81, "accuracy_hi": 92.26, "precision": 95.41, "precision_lo": 93.56, "precision_hi": 97.11, "recall": 85.26, "recall_lo": 82.09, "recall_hi": 88.25, "f1": 90.05, "f1_lo": 88.03, "f1_hi": 91.9, "contradicted_not_verified": 95.9, "contradicted_not_verified_lo": 94.22, "contradicted_not_verified_hi": 97.39}, {"run": "haiku", "label": "Claude Haiku 4.5", "note": "كل الادعاءات", "claims": 1072, "TP": 463, "TN": 492, "FP": 44, "FN": 73, "accuracy": 89.09, "accuracy_lo": 87.22, "accuracy_hi": 90.86, "precision": 91.32, "precision_lo": 89.09, "precision_hi": 93.55, "recall": 86.38, "recall_lo": 83.4, "recall_hi": 89.18, "f1": 88.78, "f1_lo": 86.81, "f1_hi": 90.67, "contradicted_not_verified": 91.79, "contradicted_not_verified_lo": 89.37, "contradicted_not_verified_hi": 94.03}, {"run": "gptoss_same", "label": "gpt-oss-120b", "note": "المصادر نفسها فقط", "claims": 319, "TP": 129, "TN": 159, "FP": 6, "FN": 25, "accuracy": 90.28, "accuracy_lo": 86.96, "accuracy_hi": 93.33, "precision": 95.56, "precision_lo": 92.09, "precision_hi": 98.52, "recall": 83.77, "recall_lo": 77.71, "recall_hi": 89.38, "f1": 89.27, "f1_lo": 85.4, "f1_hi": 92.78, "contradicted_not_verified": 96.36, "contradicted_not_verified_lo": 93.29, "contradicted_not_verified_hi": 98.81}, {"run": "haiku_same", "label": "Claude Haiku 4.5", "note": "المصادر نفسها فقط", "claims": 319, "TP": 126, "TN": 157, "FP": 8, "FN": 28, "accuracy": 88.71, "accuracy_lo": 85.27, "accuracy_hi": 91.99, "precision": 94.03, "precision_lo": 90.07, "precision_hi": 97.64, "recall": 81.82, "recall_lo": 75.64, "recall_hi": 87.74, "f1": 87.5, "f1_lo": 83.39, "f1_hi": 91.33, "contradicted_not_verified": 95.15, "contradicted_not_verified_lo": 91.62, "contradicted_not_verified_hi": 98.16}], "leakage": [{"method": "TF-IDF + Cosine", "f1_before": 92.08, "f1_after": 27.88}, {"method": "AraBERT Cosine", "f1_before": 90.91, "f1_after": 91.89}, {"method": "Hybrid 80/20", "f1_before": 91.87, "f1_after": 92.05}], "parity": [{"identical_prompts": 2, "same_source_set": 319, "same_top_source": 983, "of": 1072}], "rejection_reasons": [{"key": "absent", "reason": "يقول إن المصدر لا يذكره", "claims": 82}, {"key": "both", "reason": "الاثنان معاً", "claims": 45}, {"key": "conflict", "reason": "يذكر اختلافاً أو تناقضاً", "claims": 177}, {"key": "neither", "reason": "لا هذا ولا ذاك", "claims": 209}], "retrieval": [{"key": "TF-IDF|original", "retriever": "TF-IDF وحده", "level": "original", "r1": 95.92, "r5": 100.0, "mrr": 0.9762}, {"key": "AraBERT raw|original", "retriever": "AraBERT خام (تضمين وحده)", "level": "original", "r1": 42.86, "r5": 46.94, "mrr": 0.4667}, {"key": "Arabic SBERT|original", "retriever": "SBERT عربي (تضمين وحده)", "level": "original", "r1": 75.51, "r5": 93.88, "mrr": 0.8271}, {"key": "minmax 0.5 SBERT + 0.5 TF-IDF|original", "retriever": "الهجين الجديد: 0.5 SBERT + 0.5 TF-IDF", "level": "original", "r1": 91.84, "r5": 100.0, "mrr": 0.9558}, {"key": "old|original", "retriever": "الهجين القديم: 0.8 AraBERT + 0.2 Jaccard", "level": "original", "r1": 71.43, "r5": 81.63, "mrr": 0.756}, {"key": "TF-IDF|light", "retriever": "TF-IDF وحده", "level": "light", "r1": 95.92, "r5": 97.96, "mrr": 0.9689}, {"key": "AraBERT raw|light", "retriever": "AraBERT خام (تضمين وحده)", "level": "light", "r1": 40.82, "r5": 46.94, "mrr": 0.4527}, {"key": "Arabic SBERT|light", "retriever": "SBERT عربي (تضمين وحده)", "level": "light", "r1": 69.39, "r5": 93.88, "mrr": 0.8024}, {"key": "minmax 0.5 SBERT + 0.5 TF-IDF|light", "retriever": "الهجين الجديد: 0.5 SBERT + 0.5 TF-IDF", "level": "light", "r1": 91.84, "r5": 97.96, "mrr": 0.9473}, {"key": "old|light", "retriever": "الهجين القديم: 0.8 AraBERT + 0.2 Jaccard", "level": "light", "r1": 63.27, "r5": 73.47, "mrr": 0.6788}, {"key": "TF-IDF|deep", "retriever": "TF-IDF وحده", "level": "deep", "r1": 77.55, "r5": 83.67, "mrr": 0.8123}, {"key": "AraBERT raw|deep", "retriever": "AraBERT خام (تضمين وحده)", "level": "deep", "r1": 22.45, "r5": 30.61, "mrr": 0.2711}, {"key": "Arabic SBERT|deep", "retriever": "SBERT عربي (تضمين وحده)", "level": "deep", "r1": 55.1, "r5": 77.55, "mrr": 0.6621}, {"key": "minmax 0.5 SBERT + 0.5 TF-IDF|deep", "retriever": "الهجين الجديد: 0.5 SBERT + 0.5 TF-IDF", "level": "deep", "r1": 83.67, "r5": 89.8, "mrr": 0.8697}, {"key": "old|deep", "retriever": "الهجين القديم: 0.8 AraBERT + 0.2 Jaccard", "level": "deep", "r1": 36.73, "r5": 51.02, "mrr": 0.4394}], "retrieval_indep": [{"key": "TF-IDF", "retriever": "TF-IDF وحده", "n": 1072, "r1": 77.71, "r5": 91.14, "r20": 95.9, "mrr": 0.8363}, {"key": "AraBERT raw", "retriever": "AraBERT خام", "n": 1072, "r1": 32.09, "r5": 39.93, "r20": 47.48, "mrr": 0.3623}, {"key": "Arabic SBERT", "retriever": "SBERT عربي", "n": 1072, "r1": 58.12, "r5": 75.56, "r20": 85.17, "mrr": 0.6595}, {"key": "old hybrid 0.8 AraBERT + 0.2 Jaccard (raw sum)", "retriever": "الهجين القديم 0.8/0.2", "n": 1072, "r1": 50.47, "r5": 60.54, "r20": 66.6, "mrr": 0.5515}, {"key": "minmax 0.5 SBERT + 0.5 TF-IDF (deployed)", "retriever": "الهجين المستعمل 0.5/0.5", "n": 1072, "r1": 76.59, "r5": 92.54, "r20": 97.01, "mrr": 0.8338}, {"key": "minmax 0.3 SBERT + 0.7 TF-IDF (alternative considered)", "retriever": "بديل 0.3/0.7", "n": 1072, "r1": 77.24, "r5": 92.16, "r20": 96.46, "mrr": 0.8367}], "runs": [{"run": "main", "label": "النظام الكامل", "note": "gpt-oss-120b، التشغيل الرئيسي", "claims": 1072, "TP": 437, "TN": 519, "FP": 17, "FN": 99, "accuracy": 89.18, "accuracy_lo": 87.31, "accuracy_hi": 90.95, "precision": 96.26, "precision_lo": 94.54, "precision_hi": 97.9, "recall": 81.53, "recall_lo": 78.17, "recall_hi": 84.89, "f1": 88.28, "f1_lo": 86.1, "f1_hi": 90.31, "contradicted_not_verified": 96.83, "contradicted_not_verified_lo": 95.34, "contradicted_not_verified_hi": 98.32}, {"run": "rerun", "label": "إعادة تشغيل النظام", "note": "التشغيل نفسه مرة ثانية", "claims": 1072, "TP": 443, "TN": 517, "FP": 19, "FN": 93, "accuracy": 89.55, "accuracy_lo": 87.78, "accuracy_hi": 91.32, "precision": 95.89, "precision_lo": 94.06, "precision_hi": 97.57, "recall": 82.65, "recall_lo": 79.48, "recall_hi": 85.82, "f1": 88.78, "f1_lo": 86.69, "f1_hi": 90.8, "contradicted_not_verified": 96.46, "contradicted_not_verified_lo": 94.78, "contradicted_not_verified_hi": 97.95}, {"run": "evidence_only", "label": "حكم النموذج مع الأدلة، دون المعالجة اللاحقة", "note": "إجابات إعادة التشغيل المحفوظة", "claims": 1072, "TP": 457, "TN": 514, "FP": 22, "FN": 79, "accuracy": 90.58, "accuracy_lo": 88.81, "accuracy_hi": 92.26, "precision": 95.41, "precision_lo": 93.52, "precision_hi": 97.16, "recall": 85.26, "recall_lo": 82.09, "recall_hi": 88.25, "f1": 90.05, "f1_lo": 88.06, "f1_hi": 91.91, "contradicted_not_verified": 95.9, "contradicted_not_verified_lo": 94.22, "contradicted_not_verified_hi": 97.57}], "side_errors": [{"side": "contradicted", "label": "متناقض وثّقه خطأً", "system": 17, "simple_rag": 43, "p": 8.7e-07}, {"side": "supported", "label": "مدعوم لم يوثّقه", "system": 99, "simple_rag": 82, "p": 0.014}], "steps": [{"step": 1, "area": "التقييم الرئيسي", "what": "تشغيل النظام كاملاً على 1,072 ادعاءً بقاعدة مجمّدة وساعة مثبّتة ونموذج واحد", "files": "run_eval_v3.py → eval_v3_full.json", "status": "منجز"}, {"step": 2, "area": "إصلاح خلل", "what": "رفع حد الإخراج من 700 إلى 2000 لأن تفكير gpt-oss كان يُقطع، وإعادة التشغيل من الصفر", "files": "rag/constants.py (نسخة احتياطية في codex_audit)", "status": "منجز"}, {"step": 3, "area": "إعادة التشغيل والمكوّنات", "what": "تشغيل ثانٍ يحفظ إجابات النموذج، ثم إطفاء كل مكوّن بعد النموذج دون استدعاءات", "files": "run_ablation_v3.py → ablation_results.json", "status": "منجز"}, {"step": 4, "area": "النموذج دون أدلة", "what": "سؤال النموذج نفسه عن كل ادعاء من معرفته وحدها", "files": "run_closedbook_v3.py → closedbook_v3.json", "status": "منجز"}, {"step": 5, "area": "الإحصاء", "what": "فترات ثقة واختبارات فروق على مستوى الزوج", "files": "analyze_v3_stats.py → stats_v3.json", "status": "منجز"}, {"step": 6, "area": "تطابق المدخلات", "what": "إعادة بناء مطالبات اليوم دون استدعاء ومقارنتها بمطالبات Haiku", "files": "check_prompt_parity.py → prompt_parity.json", "status": "منجز"}, {"step": 7, "area": "تصحيح تفسير TF-IDF", "what": "الاعتماد على التجربة المضبوطة: إزالة التسرب وحدها لا تفسّر الانهيار", "files": "tfidf_factorial_results.json", "status": "منجز"}, {"step": 8, "area": "تجميد التقييم", "what": "بصمات SHA-256 للبيانات والقاعدة والكود والمطالبات والإعدادات", "files": "make_eval_manifest.py → EVAL_MANIFEST.json", "status": "منجز"}, {"step": 9, "area": "مقارنة نماذج مضبوطة", "what": "gpt-oss على مطالبات Haiku نفسها حرفياً", "files": "run_controlled_haiku_prompts.py", "status": "منجز"}, {"step": 10, "area": "أدلة النظام", "what": "حفظ المقاطع التي سلّمها النظام للنموذج لكل ادعاء، والمصدر الأصلي", "files": "capture_evidence_v3.py → evidence_v3.json", "status": "منجز"}, {"step": 11, "area": "خط أساس NLI", "what": "نموذج NLI جاهز على أدلة النظام وعلى المصدر الأصلي، بقواعد قرار معلنة مسبقاً", "files": "run_nli_baseline_v3.py", "status": "منجز"}, {"step": 12, "area": "خط أساس RAG بسيط", "what": "النموذج والأدلة نفسها بمطالبة عامة ثلاثية", "files": "run_simple_rag_v3.py", "status": "منجز"}, {"step": 13, "area": "اختبار استرجاع مستقل", "what": "1,072 استعلاماً لم تُستعمل في اختيار الأوزان", "files": "run_retrieval_independent_v3.py", "status": "منجز"}, {"step": 14, "area": "أخطاء التواريخ", "what": "قراءة أولية لأسباب عدم توثيق ادعاءات التاريخ المدعومة", "files": "date_fn_reading.json", "status": "بانتظار مراجعة الباحث"}, {"step": 15, "area": "اختبار خارجي", "what": "مرحلة التحقق وحدها على مجموعة عربية خارجية بأدلتها", "files": "run_external_v3.py → external/*.json", "status": "منجز"}, {"step": 16, "area": "ادعاءات واقعية", "what": "جمع ادعاءات حقيقية من منصة تدقيق عراقية وتعليقها", "files": "—", "status": "لم يبدأ"}, {"step": 17, "area": "تجميع AraStance بالنص", "what": "12 ادعاءً مكرراً جُمعت بنصها في فترات الثقة", "files": "analyze_external_v3.py", "status": "منجز"}, {"step": 18, "area": "أسباب الرفض", "what": "هل يرفض النظام المتناقض لأنه رأى تناقضاً أم لأنه لم يجد تأكيداً؟", "files": "analyze_rejection_reasons_v3.py", "status": "منجز"}, {"step": 19, "area": "مراجعة أخطاء AraStance", "what": "فرز آلي لموقع الدليل ثم قراءة يدوية لـ24 حالة", "files": "analyze_arastance_errors.py، arastance_manual_reading.json", "status": "بانتظار مراجعة الباحث"}], "system_passages": [{"source_in_passages": 1006, "of": 1072, "pct": 93.84, "source_first": 790}], "tests": [{"id": "rerun", "label": "التشغيل الرئيسي مقابل إعادة التشغيل", "claims": 1072, "pairs": 536, "accuracy_a": 89.18, "accuracy_b": 89.55, "diff": -0.37, "diff_lo": -1.31, "diff_hi": 0.56, "p": 0.5607, "only_a": 11, "only_b": 15}, {"id": "postproc", "label": "مع المعالجة اللاحقة مقابل دونها", "claims": 1072, "pairs": 536, "accuracy_a": 89.55, "accuracy_b": 90.58, "diff": -1.03, "diff_lo": -1.77, "diff_hi": -0.37, "p": 0.0036, "only_a": 3, "only_b": 14}, {"id": "closedbook", "label": "النظام الكامل مقابل النموذج دون أدلة", "claims": 1066, "pairs": 536, "accuracy_a": 89.12, "accuracy_b": 54.88, "diff": 34.24, "diff_lo": 31.87, "diff_hi": 36.53, "p": 0.0001, "only_a": 390, "only_b": 25}, {"id": "haiku", "label": "gpt-oss-120b مقابل Haiku 4.5 (حكم النموذج، المحلّل نفسه)", "claims": 1072, "pairs": 536, "accuracy_a": 90.58, "accuracy_b": 89.09, "diff": 1.49, "diff_lo": 0.0, "diff_hi": 3.08, "p": 0.077, "only_a": 44, "only_b": 28}, {"id": "haiku_same_sources", "label": "gpt-oss-120b مقابل Haiku 4.5، الادعاءات ذات المصادر نفسها", "claims": 319, "pairs": 185, "accuracy_a": 90.28, "accuracy_b": 88.71, "diff": 1.57, "diff_lo": -1.25, "diff_hi": 4.42, "p": 0.3835, "only_a": 13, "only_b": 8}, {"id": "controlled", "label": "gpt-oss-120b مقابل Haiku 4.5، المطالبات نفسها حرفياً (مضبوطة)", "claims": 1072, "pairs": 536, "accuracy_a": 90.3, "accuracy_b": 89.09, "diff": 1.21, "diff_lo": -0.37, "diff_hi": 2.8, "p": 0.1581, "only_a": 43, "only_b": 30}, {"id": "template", "label": "gpt-oss-120b: مطالبات 7 أيلول مقابل مطالبات اليوم", "claims": 1072, "pairs": 536, "accuracy_a": 90.3, "accuracy_b": 90.58, "diff": -0.28, "diff_lo": -1.31, "diff_hi": 0.65, "p": 0.7072, "only_a": 14, "only_b": 17}, {"id": "nli_sys", "label": "النظام الكامل مقابل NLI على أدلة النظام", "claims": 1072, "pairs": 536, "accuracy_a": 89.18, "accuracy_b": 68.0, "diff": 21.18, "diff_lo": 18.47, "diff_hi": 23.79, "p": 0.0001, "only_a": 275, "only_b": 48}, {"id": "nli_oracle", "label": "النظام الكامل مقابل NLI على المصدر الأصلي", "claims": 1072, "pairs": 536, "accuracy_a": 89.18, "accuracy_b": 86.19, "diff": 2.99, "diff_lo": 0.75, "diff_hi": 5.22, "p": 0.0125, "only_a": 103, "only_b": 71}, {"id": "simple_rag", "label": "النظام الكامل مقابل RAG بسيط", "claims": 1072, "pairs": 536, "accuracy_a": 89.18, "accuracy_b": 88.34, "diff": 0.84, "diff_lo": -0.56, "diff_hi": 2.33, "p": 0.3257, "only_a": 41, "only_b": 32}, {"id": "prompt_vs_simple", "label": "مطالبة النظام دون المعالجة اللاحقة مقابل RAG بسيط", "claims": 1072, "pairs": 536, "accuracy_a": 90.58, "accuracy_b": 88.34, "diff": 2.24, "diff_lo": 0.84, "diff_hi": 3.64, "p": 0.0019, "only_a": 41, "only_b": 17}], "tfidf_factorial": [{"key": "original|kb|50000", "test_set": "original", "idf_fit": "kb", "max_features": 50000, "f1": 95.71, "accuracy": 97.34}, {"key": "original|kb+test|50000", "test_set": "original", "idf_fit": "kb+test", "max_features": 50000, "f1": 98.18, "accuracy": 98.86}, {"key": "clean|kb|50000", "test_set": "clean", "idf_fit": "kb", "max_features": 50000, "f1": 95.35, "accuracy": 97.27}, {"key": "clean|kb+test|50000", "test_set": "clean", "idf_fit": "kb+test", "max_features": 50000, "f1": 98.03, "accuracy": 98.84}, {"key": "clean|kb|30000", "test_set": "clean", "idf_fit": "kb", "max_features": 30000, "f1": 95.35, "accuracy": 97.27}], "usage": [{"run": "main", "calls": 1072, "prompt_tokens": 2999893, "completion_tokens": 606717, "max_completion_tokens": 1459, "calls_over_700": 196}, {"run": "closedbook", "calls": 1072, "prompt_tokens": 174143, "completion_tokens": 252341, "max_completion_tokens": null, "calls_over_700": null}]};
+window.dash = (function(){
+  const calcs = {}, fns = [];
+  const cs = getComputedStyle(document.documentElement);
+  const api = {
+    colors: [cs.getPropertyValue('--c0').trim(), cs.getPropertyValue('--c1').trim()],
+    calc(id, o){ calcs[id] = o; },
+    data(id){
+      if (DASH_DATA[id]) return {status:'ok', data: DASH_DATA[id]};
+      if (calcs[id]) { const c = calcs[id]; return {status:'ok', data: c.fn(...c.inputs.map(i => api.data(i).data))}; }
+      return {status:'missing', data: []};
+    },
+    onData(fn){ fns.push(fn); fn(); }
+  };
+  let t; window.addEventListener('resize', () => { clearTimeout(t); t = setTimeout(() => fns.forEach(f => f()), 150); });
+  return api;
+})();
+</script>
+<script>
+dash.calc('effects', {
+  inputs: ['ablation'],
+  title: 'أثر فحوص المعالجة اللاحقة',
+  description: 'عدد الادعاءات المتناقضة التي منع فحص الاتساق توثيقها، والمدعومة التي رفضها، وعدد الأحكام التي تغيّرت بإزالة فحص الاستناد.',
+  fn: (ablation) => {
+    const g = c => ablation.find(r => r.config === c);
+    const full = g('full'), noc = g('no_consistency'), nog = g('no_grounding');
+    return [{consistency_blocked_fp: noc.FP - full.FP, consistency_rejected_tp: full.FN - noc.FN,
+             grounding_changed: Math.abs(nog.TP - full.TP) + Math.abs(nog.TN - full.TN)}];
+  }
+});
+dash.calc('tfidf_effect', {
+  inputs: ['tfidf_factorial'],
+  title: 'أثر إزالة التسرب وحده على TF-IDF',
+  description: 'F1 على مجموعة الاختبار النظيفة ناقص F1 على الأصلية، مع ملاءمة IDF على قاعدة المعرفة وحدها و50,000 مفردة.',
+  fn: (tfidf_factorial) => {
+    const c = (t) => tfidf_factorial.find(r => r.test_set === t && r.idf_fit === 'kb' && r.max_features === 50000);
+    return [{leakage_only: Math.round((c('clean').f1 - c('original').f1) * 100) / 100}];
+  }
+});
+
+(function () {
+  const root = document.querySelector('.vx');
+  const f1 = d3.format('.1f'), f2 = d3.format('.2f'), fcN = new Intl.NumberFormat('en', {notation: 'compact', maximumFractionDigits: 2}), fc = v => fcN.format(v), fi = d3.format(','), fs = d3.format('+.2f');
+  const TYPE_AR = {date: 'تاريخ', department: 'جهة', multi_edit: 'تحريف متعدد', name: 'اسم', negation: 'نفي', number: 'رقم', place: 'مكان', unclear: 'غير واضح'};
+  const LEVEL_AR = {original: 'أصلية', light: 'خفيفة', deep: 'عميقة'};
+  const METHOD_AR = {'TF-IDF + Cosine': 'TF-IDF مع تشابه جيب التمام', 'AraBERT Cosine': 'AraBERT مع تشابه جيب التمام', 'Hybrid 80/20': 'الهجين القديم 80/20'};
+  const SIDE_AR = {supported: 'مدعوم', contradicted: 'متناقض'};
+  const SHORT = {main: 'النظام الكامل', rerun: 'إعادة التشغيل', evidence_only: 'دون المعالجة اللاحقة'};
+  const INT = ['agree', 'of', 'max_completion_tokens', 'calls_over_700', 'consistency_blocked_fp', 'consistency_rejected_tp', 'grounding_changed', 'identical_prompts', 'same_source_set', 'same_top_source', 'claims', 'system', 'simple_rag', 'source_in_passages', 'source_first', 'contra_verified', 'unrelated_verified', 'cases', 'clusters'];
+
+  function setText() {
+    root.querySelectorAll('[data-source][data-field]:not(th)').forEach(el => {
+      const d = dash.data(el.dataset.source);
+      if (d.status !== 'ok') { el.textContent = '—'; return; }
+      let row = d.data[0];
+      if (el.dataset.where) { const [k, v] = el.dataset.where.split('='); row = d.data.find(r => String(r[k]) === v); }
+      const f = el.dataset.field, v = row ? row[f] : null;
+      if (v == null) { el.textContent = '—'; return; }
+      el.textContent = INT.includes(f) ? fi(v) : ['prompt_tokens', 'completion_tokens'].includes(f) ? fc(v) : f === 'pct' ? f2(v) + '%' : f === 'leakage_only' ? fs(v) : f2(v);
+      el.classList.remove('dash-skeleton');
+    });
+  }
+
+  function fail(box) { box.innerHTML = ''; const d = document.createElement('div'); d.className = 'vx-fail'; d.textContent = 'تعذّر التحميل'; box.appendChild(d); }
+  function measure(svg, texts) { const g = svg.append('g'); let m = 0; texts.forEach(t => { m = Math.max(m, g.append('text').text(t).node().getComputedTextLength()); }); g.remove(); return m; }
+  function tipFor(box) {
+    let t = box.querySelector('.vx-tip');
+    if (!t) { t = document.createElement('div'); t.className = 'vx-tip'; t.hidden = true; box.appendChild(t); }
+    return {
+      show(ev, head, lines) {
+        t.innerHTML = ''; const h = document.createElement('div'); h.className = 'h'; h.textContent = head; t.appendChild(h);
+        lines.forEach(([color, name, val]) => { const l = document.createElement('div'); if (color) { const s = document.createElement('span'); s.className = 'sw'; s.style.background = color; l.appendChild(s); } l.appendChild(document.createTextNode(name + ': ' + val)); t.appendChild(l); });
+        t.hidden = false; const b = box.getBoundingClientRect();
+        let x = ev.clientX - b.left + 12; x = Math.max(4, Math.min(x, b.width - t.offsetWidth - 4));
+        t.style.left = x + 'px'; t.style.top = (ev.clientY - b.top + 12) + 'px';
+      },
+      hide() { t.hidden = true; }
+    };
+  }
+  function svgIn(box, H) {
+    box.querySelectorAll('svg').forEach(s => s.remove());
+    const W = box.clientWidth || 320;
+    return [d3.select(box).insert('svg', ':first-child').attr('width', '100%').attr('viewBox', `0 0 ${W} ${H}`).attr('height', H), W];
+  }
+  function grid(svg, x, ticks, H) {
+    svg.append('g').selectAll('line').data(ticks).join('line').attr('x1', d => x(d)).attr('x2', d => x(d)).attr('y1', 0).attr('y2', H - 18).attr('stroke', 'var(--cds-chart-grid)');
+    svg.append('g').selectAll('text').data(ticks).join('text').attr('x', d => x(d)).attr('y', H - 4).attr('text-anchor', 'middle').text(d => d);
+  }
+
+  function hbars(box, rows, series, opts = {}) {
+    const barH = 14, gap = 4, rowGap = 14, rowH = series.length * barH + (series.length - 1) * gap;
+    const H = rows.length * (rowH + rowGap) + 22, max = opts.max || 100;
+    const [svg, W] = svgIn(box, H);
+    const labW = measure(svg, rows.map(r => r.label)) + 12;
+    const x = d3.scaleLinear([0, max], [W - labW, 44]); const tip = tipFor(box);
+    grid(svg, x, opts.ticks || [0, 25, 50, 75, 100], H);
+    rows.forEach((r, i) => {
+      const y0 = i * (rowH + rowGap);
+      svg.append('text').attr('class', 'lab').attr('x', W).attr('y', y0 + rowH / 2 + 4).attr('text-anchor', 'end').text(r.label);
+      series.forEach((s, j) => {
+        const v = r[s.key], y = y0 + j * (barH + gap);
+        svg.append('rect').attr('x', x(v)).attr('y', y).attr('width', Math.max(0, x(0) - x(v))).attr('height', barH).attr('rx', 4).attr('fill', s.color(r))
+          .on('mousemove', ev => tip.show(ev, r.label, series.map(q => [series.length > 1 ? q.color(r) : null, q.name, (opts.fmt || f2)(r[q.key])]))).on('mouseleave', () => tip.hide());
+        svg.append('text').attr('class', 'val').attr('x', x(v) - 6).attr('y', y + barH - 3).attr('text-anchor', 'end').text((opts.short || f1)(v));
+      });
+    });
+  }
+
+  // point estimate with its 95% interval
+  function ciplot(box, rows, key, domain, accentOf) {
+    const rowH = 30, H = rows.length * rowH + 24;
+    const [svg, W] = svgIn(box, H);
+    const labW = measure(svg, rows.map(r => r.label)) + 14;
+    const x = d3.scaleLinear(domain, [W - labW, 30]); const tip = tipFor(box);
+    const ticks = d3.ticks(domain[0], domain[1], 5); grid(svg, x, ticks, H);
+    rows.forEach((r, i) => {
+      const cy = i * rowH + rowH / 2, c = accentOf(r) ? dash.colors[0] : 'var(--cds-chart-axis)';
+      svg.append('text').attr('class', 'lab').attr('x', W).attr('y', cy + 4).attr('text-anchor', 'end').text(r.label);
+      svg.append('line').attr('x1', x(r[key + '_lo'])).attr('x2', x(r[key + '_hi'])).attr('y1', cy).attr('y2', cy).attr('stroke', c).attr('stroke-width', 2).attr('stroke-linecap', 'round');
+      svg.append('circle').attr('cx', x(r[key])).attr('cy', cy).attr('r', 5).attr('fill', c)
+        .on('mousemove', ev => tip.show(ev, r.label, [[null, 'القيمة', f2(r[key])], [null, 'فترة 95%', f2(r[key + '_lo']) + '–' + f2(r[key + '_hi'])]])).on('mouseleave', () => tip.hide());
+      svg.append('text').attr('class', 'val').attr('x', Math.min(x(r[key + '_lo']), x(r[key + '_hi'])) - 8).attr('y', cy + 4).attr('text-anchor', 'end').text(f1(r[key]));
+    });
+  }
+
+  function forest(box, rows) {
+    const rowH = 30, H = rows.length * rowH + 24;
+    const [svg, W] = svgIn(box, H);
+    const short = r => ({rerun: 'رئيسي − إعادة', postproc: 'مع المعالجة − دونها', closedbook: 'النظام − دون أدلة', haiku: 'gpt-oss − Haiku', haiku_same_sources: 'gpt-oss − Haiku (المصادر نفسها)', controlled: 'gpt-oss − Haiku (مضبوطة)', template: 'قالب قديم − جديد', nli_sys: 'النظام − NLI', nli_oracle: 'النظام − NLI على المصدر', simple_rag: 'النظام − RAG بسيط', prompt_vs_simple: 'مطالبة النظام − RAG بسيط'}[r.id] || r.id);
+    const labW = measure(svg, rows.map(short)) + 14;
+    const lo = Math.min(-3, d3.min(rows, r => r.diff_lo)), hi = Math.max(3, d3.max(rows, r => r.diff_hi));
+    const x = d3.scaleLinear([lo, hi], [30, W - labW]).nice(); const tip = tipFor(box);
+    grid(svg, x, x.ticks(6), H);
+    svg.append('line').attr('x1', x(0)).attr('x2', x(0)).attr('y1', 0).attr('y2', H - 18).attr('stroke', 'var(--cds-chart-reference)').attr('stroke-dasharray', '4 3');
+    rows.forEach((r, i) => {
+      const cy = i * rowH + rowH / 2, crosses = r.diff_lo <= 0 && r.diff_hi >= 0, c = crosses ? 'var(--cds-chart-muted)' : dash.colors[0];
+      svg.append('text').attr('class', 'lab').attr('x', W).attr('y', cy + 4).attr('text-anchor', 'end').text(short(r));
+      svg.append('line').attr('x1', x(r.diff_lo)).attr('x2', x(r.diff_hi)).attr('y1', cy).attr('y2', cy).attr('stroke', c).attr('stroke-width', 2).attr('stroke-linecap', 'round');
+      svg.append('circle').attr('cx', x(r.diff)).attr('cy', cy).attr('r', 5).attr('fill', c)
+        .on('mousemove', ev => tip.show(ev, r.label, [[null, 'الفرق', fs(r.diff)], [null, 'فترة 95%', f2(r.diff_lo) + ' إلى ' + f2(r.diff_hi)], [null, 'p', d3.format('.4f')(r.p)]])).on('mouseleave', () => tip.hide());
+    });
+  }
+
+  function slope(box, rows) {
+    const H = 300, top = 24, bottom = 28; const [svg, W] = svgIn(box, H);
+    const names = [...new Set(rows.map(r => r.retriever))];
+    const deepLabel = n => n + ' ' + f1(rows.find(r => r.retriever === n && r.level === 'deep').r1);
+    const leftPad = measure(svg, names.map(deepLabel)) + 14, rightPad = 28;
+    const x = d3.scalePoint(['original', 'light', 'deep'], [W - rightPad, leftPad]), y = d3.scaleLinear([0, 100], [H - bottom, top]); const tip = tipFor(box);
+    svg.append('g').selectAll('line').data([0, 25, 50, 75, 100]).join('line').attr('x1', leftPad).attr('x2', W - rightPad).attr('y1', d => y(d)).attr('y2', d => y(d)).attr('stroke', 'var(--cds-chart-grid)');
+    svg.append('g').selectAll('text').data([0, 25, 50, 75, 100]).join('text').attr('x', W).attr('y', d => y(d) + 4).attr('text-anchor', 'end').text(d => d);
+    svg.append('g').selectAll('text').data(['original', 'light', 'deep']).join('text').attr('x', d => x(d)).attr('y', H - 6).attr('text-anchor', 'middle').text(d => LEVEL_AR[d]);
+    const accent = names.find(n => n.startsWith('الهجين الجديد')); const ends = [];
+    names.filter(n => n !== accent).concat([accent]).forEach(n => {
+      const pts = ['original', 'light', 'deep'].map(l => rows.find(r => r.retriever === n && r.level === l));
+      const color = n === accent ? dash.colors[0] : 'var(--cds-chart-muted)';
+      svg.append('path').attr('d', d3.line(p => x(p.level), p => y(p.r1))(pts)).attr('fill', 'none').attr('stroke', color).attr('stroke-width', n === accent ? 2.5 : 2).attr('stroke-linecap', 'round').attr('stroke-linejoin', 'round');
+      pts.forEach(p => svg.append('circle').attr('cx', x(p.level)).attr('cy', y(p.r1)).attr('r', 4).attr('fill', color)
+        .on('mousemove', ev => tip.show(ev, n + ' · ' + LEVEL_AR[p.level], [[null, 'R@1', f2(p.r1) + '%'], [null, 'R@5', f2(p.r5) + '%']])).on('mouseleave', () => tip.hide()));
+      ends.push({n, y: y(pts[2].r1), accent: n === accent});
+    });
+    ends.sort((a, b) => a.y - b.y);
+    for (let i = 1; i < ends.length; i++) if (ends[i].y - ends[i - 1].y < 14) ends[i].y = ends[i - 1].y + 14;
+    ends.forEach(e => svg.append('text').attr('class', e.accent ? 'val' : 'lab').attr('x', leftPad - 8).attr('y', e.y + 4).attr('text-anchor', 'end').text(deepLabel(e.n)));
+  }
+
+  function dumbbell(box, rows) {
+    const rowH = 30, H = rows.length * rowH + 24; const [svg, W] = svgIn(box, H);
+    const labW = measure(svg, rows.map(r => METHOD_AR[r.method] || r.method)) + 14;
+    const x = d3.scaleLinear([0, 100], [W - labW, 30]); const tip = tipFor(box);
+    grid(svg, x, [0, 25, 50, 75, 100], H);
+    rows.forEach((r, i) => {
+      const cy = i * rowH + rowH / 2;
+      svg.append('text').attr('class', 'lab').attr('x', W).attr('y', cy + 4).attr('text-anchor', 'end').text(METHOD_AR[r.method] || r.method);
+      svg.append('line').attr('x1', x(r.f1_before)).attr('x2', x(r.f1_after)).attr('y1', cy).attr('y2', cy).attr('stroke', 'var(--cds-chart-axis)').attr('stroke-width', 2);
+      const show = ev => tip.show(ev, METHOD_AR[r.method] || r.method, [['var(--cds-chart-muted)', 'قبل', f2(r.f1_before)], [dash.colors[0], 'بعد', f2(r.f1_after)]]);
+      svg.append('circle').attr('cx', x(r.f1_before)).attr('cy', cy).attr('r', 5).attr('fill', 'var(--cds-chart-muted)').on('mousemove', show).on('mouseleave', () => tip.hide());
+      svg.append('circle').attr('cx', x(r.f1_after)).attr('cy', cy).attr('r', 5).attr('fill', dash.colors[0]).on('mousemove', show).on('mouseleave', () => tip.hide());
+      const left = x(r.f1_after) < x(r.f1_before);
+      svg.append('text').attr('class', 'val').attr('x', x(r.f1_after) + (left ? -9 : 9)).attr('y', cy + 4).attr('text-anchor', left ? 'end' : 'start').text(f1(r.f1_after));
+    });
+  }
+
+  function fillTable(id, rows, cols, keyOf) {
+    const tb = document.querySelector('#' + id + ' tbody'); tb.innerHTML = '';
+    rows.forEach(r => {
+      const tr = document.createElement('tr'); tr.dataset.key = keyOf(r);
+      cols.forEach(([fn, cls]) => {
+        const td = document.createElement('td'); if (cls) td.className = cls;
+        const v = fn(r);
+        if (Array.isArray(v)) { td.appendChild(document.createTextNode(v[0] + ' ')); const s = document.createElement('span'); s.className = 'ci'; s.textContent = v[1]; td.appendChild(s); }
+        else td.textContent = v;
+        tr.appendChild(td);
+      });
+      tb.appendChild(tr);
+    });
+  }
+  const withCI = (r, k) => [f2(r[k]), '[' + f1(r[k + '_lo']) + ', ' + f1(r[k + '_hi']) + ']'];
+  function legend(id, items) { const el = document.getElementById(id); el.innerHTML = ''; items.forEach(([c, n]) => { const s = document.createElement('span'); const i = document.createElement('i'); i.style.background = c; s.appendChild(i); s.appendChild(document.createTextNode(n)); el.appendChild(s); }); }
+  const ok = (id, box, draw) => { const d = dash.data(id); if (d.status === 'ok') draw(d.data); else if (d.status === 'error' && box) fail(document.getElementById(box)); };
+
+  dash.onData(() => {
+    setText();
+    ok('runs', 'ch-runs', rows => {
+      ciplot(document.getElementById('ch-runs'), rows.map(r => ({...r, label: SHORT[r.run]})), 'accuracy', [84, 94], r => r.run === 'main');
+      fillTable('tb-runs', rows, [[r => r.label, 'wrap'], [r => withCI(r, 'accuracy'), 'num'], [r => f2(r.precision), 'num'], [r => f2(r.recall), 'num'], [r => withCI(r, 'f1'), 'num'], [r => f2(r.contradicted_not_verified), 'num'], [r => fi(r.FP), 'num'], [r => fi(r.FN), 'num']], r => r.run);
+    });
+    ok('ablation', 'ch-abl', rows => {
+      hbars(document.getElementById('ch-abl'), rows, [{key: 'accuracy', name: 'الدقة', color: r => r.config === 'full' ? dash.colors[0] : r.config.startsWith('retrieval') ? 'var(--cds-chart-status-critical)' : 'var(--cds-chart-muted)'}]);
+      fillTable('tb-abl', rows, [[r => r.label + (r.threshold != null ? ' (' + r.threshold + ')' : ''), 'wrap'], [r => f2(r.accuracy), 'num'], [r => f2(r.precision), 'num'], [r => f2(r.recall), 'num'], [r => f2(r.f1), 'num'], [r => f2(r.contradicted_not_verified), 'num'], [r => fi(r.FP), 'num'], [r => fi(r.FN), 'num']], r => r.config);
+    });
+    ok('closedbook', null, rows => fillTable('tb-cb', rows, [[r => r.label, 'wrap'], [r => fi(r.claims), 'num'], [r => withCI(r, 'accuracy'), 'num'], [r => f2(r.recall), 'num'], [r => f2(r.contradicted_not_verified), 'num'], [r => fi(r.TP), 'num'], [r => fi(r.FP), 'num']], r => r.run));
+    ok('closedbook_excluded', null, rows => fillTable('tb-cbx', rows, [[r => String(r.pair_id)], [r => SIDE_AR[r.side]], [r => r.answer, 'wrap']], r => r.key));
+    ok('steps', null, rows => fillTable('tb-steps', rows, [[r => String(r.step)], [r => r.area], [r => r.what, 'wrap'], [r => r.files, 'wrap'], [r => r.status]], r => String(r.step)));
+    ok('baselines', 'ch-base', rows => {
+      ciplot(document.getElementById('ch-base'), rows, 'accuracy', [50, 95], r => r.run === 'system');
+      fillTable('tb-base', rows, [[r => r.label, 'wrap'], [r => withCI(r, 'accuracy'), 'num'], [r => f2(r.recall), 'num'], [r => f2(r.contradicted_not_verified), 'num'], [r => fi(r.FP), 'num'], [r => fi(r.FN), 'num'], [r => fi(r.claims), 'num']], r => r.run);
+    });
+    ok('side_errors', null, rows => fillTable('tb-side', rows, [[r => r.label], [r => fi(r.system), 'num'], [r => fi(r.simple_rag), 'num'], [r => String(r.p), 'num']], r => r.side));
+    ok('controlled', null, rows => fillTable('tb-ctrl', rows, [[r => r.label], [r => r.note], [r => withCI(r, 'accuracy'), 'num'], [r => f2(r.precision), 'num'], [r => f2(r.recall), 'num'], [r => f2(r.contradicted_not_verified), 'num'], [r => fi(r.FP), 'num']], r => r.run));
+    ok('retrieval_indep', 'ch-ri', rows => {
+      legend('lg-ri', [[dash.colors[0], 'R@1'], [dash.colors[1], 'R@5'], ['var(--cds-chart-muted)', 'R@20']]);
+      hbars(document.getElementById('ch-ri'), rows.map(r => ({...r, label: r.retriever})), [{key: 'r1', name: 'R@1', color: () => dash.colors[0]}, {key: 'r5', name: 'R@5', color: () => dash.colors[1]}, {key: 'r20', name: 'R@20', color: () => 'var(--cds-chart-muted)'}]);
+      fillTable('tb-ri', rows, [[r => r.retriever], [r => f2(r.r1), 'num'], [r => f2(r.r5), 'num'], [r => f2(r.r20), 'num'], [r => d3.format('.3f')(r.mrr), 'num']], r => r.key);
+    });
+    ok('external', null, rows => fillTable('tb-ext', rows, [[r => r.dataset], [r => r.method, 'wrap'], [r => withCI(r, 'accuracy'), 'num'], [r => f2(r.recall), 'num'], [r => fi(r.contra_verified) + ' / ' + fi(r.contra_total), 'num'], [r => r.unrelated_total == null ? '—' : fi(r.unrelated_verified) + ' / ' + fi(r.unrelated_total), 'num']], r => r.key));
+    ok('external_tests', null, rows => fillTable('tb-ext-t', rows, [[r => r.dataset], [r => r.label], [r => [fs(r.diff), '[' + f2(r.diff_lo) + ', ' + f2(r.diff_hi) + ']'], 'num'], [r => d3.format('.4f')(r.p), 'num'], [r => fi(r.clusters), 'num']], r => r.key));
+    ok('rejection_reasons', 'ch-rr', rows => {
+      const mx = d3.max(rows, r => r.claims), top = Math.ceil(mx / 50) * 50;
+      hbars(document.getElementById('ch-rr'), rows.map(r => ({...r, label: r.reason})), [{key: 'claims', name: 'ادعاءات', color: r => r.key === 'conflict' ? dash.colors[0] : 'var(--cds-chart-muted)'}], {max: top, ticks: d3.ticks(0, top, 4), fmt: fi, short: fi});
+    });
+    ok('arastance_reading', null, rows => fillTable('tb-read', rows, [[r => r.group], [r => r.cause, 'wrap'], [r => fi(r.cases), 'num']], r => r.key));
+    ok('tests', 'ch-tests', rows => {
+      forest(document.getElementById('ch-tests'), rows.filter(r => Math.abs(r.diff) < 10));
+      fillTable('tb-tests', rows, [[r => r.label, 'wrap'], [r => fi(r.claims), 'num'], [r => f2(r.accuracy_a), 'num'], [r => f2(r.accuracy_b), 'num'], [r => [fs(r.diff), '[' + f2(r.diff_lo) + ', ' + f2(r.diff_hi) + ']'], 'num'], [r => d3.format('.4f')(r.p), 'num'], [r => fi(r.only_a), 'num'], [r => fi(r.only_b), 'num']], r => r.id);
+    });
+    ok('haiku', null, rows => fillTable('tb-haiku', rows, [[r => r.label], [r => r.note], [r => withCI(r, 'accuracy'), 'num'], [r => f2(r.precision), 'num'], [r => f2(r.recall), 'num'], [r => f2(r.f1), 'num'], [r => f2(r.contradicted_not_verified), 'num']], r => r.run));
+    ok('by_type', 'ch-types', rows => {
+      legend('lg-types', [[dash.colors[0], 'gpt-oss-120b، النظام الكامل'], [dash.colors[1], 'Haiku 4.5، حكم النموذج']]);
+      hbars(document.getElementById('ch-types'), rows.map(r => ({...r, label: TYPE_AR[r.type] || r.type})), [{key: 'accuracy', name: 'gpt-oss-120b', color: () => dash.colors[0]}, {key: 'haiku_accuracy', name: 'Haiku 4.5', color: () => dash.colors[1]}]);
+      fillTable('tb-types', rows, [[r => r.type + ' · ' + (TYPE_AR[r.type] || '')], [r => fi(r.claims), 'num'], [r => f2(r.accuracy), 'num'], [r => f2(r.recall), 'num'], [r => f2(r.contradicted_not_verified), 'num'], [r => f2(r.haiku_accuracy), 'num']], r => r.type);
+    });
+    ok('date_errors', 'ch-date', rows => {
+      const mx = d3.max(rows, r => r.claims);
+      hbars(document.getElementById('ch-date'), rows, [{key: 'claims', name: 'ادعاءات', color: (r) => r.cause === 'model_affirmed_postprocessing_rejected' ? dash.colors[0] : 'var(--cds-chart-muted)'}],
+        {max: Math.ceil(mx / 5) * 5, ticks: d3.ticks(0, Math.ceil(mx / 5) * 5, 4), fmt: fi, short: fi});
+    });
+    ok('retrieval', 'ch-retr', rows => {
+      slope(document.getElementById('ch-retr'), rows);
+      fillTable('tb-retr', rows, [[r => r.retriever, 'wrap'], [r => LEVEL_AR[r.level]], [r => f2(r.r1), 'num'], [r => f2(r.r5), 'num'], [r => d3.format('.3f')(r.mrr), 'num']], r => r.key);
+    });
+    ok('leakage', 'ch-leak', rows => { legend('lg-leak', [['var(--cds-chart-muted)', 'قبل'], [dash.colors[0], 'بعد']]); dumbbell(document.getElementById('ch-leak'), rows); });
+    ok('tfidf_factorial', null, rows => fillTable('tb-fx', rows, [[r => r.test_set === 'clean' ? 'نظيفة' : 'الأصلية'], [r => r.idf_fit === 'kb' ? 'القاعدة وحدها' : 'القاعدة + الاختبار'], [r => fi(r.max_features), 'num'], [r => f2(r.f1), 'num'], [r => f2(r.accuracy), 'num']], r => r.key));
+  });
+})();
+</script>
+</body></html>

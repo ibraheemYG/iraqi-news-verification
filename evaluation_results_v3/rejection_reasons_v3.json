@@ -1,0 +1,77 @@
+{
+ "note": "The verification prompt allows two final labels only (موثوق / غير مؤكد), so\nthe final label cannot tell the two apart. This reads the model's own\nexplanation (stored answers of the rerun, ablation_capture.json) and sorts\neach \"غير مؤكد\" answer by the wording it uses:",
+ "final_label_by_side": [
+  {
+   "side": "contradicted",
+   "label": "none",
+   "n": 1
+  },
+  {
+   "side": "contradicted",
+   "label": "غير مؤكد",
+   "n": 513
+  },
+  {
+   "side": "contradicted",
+   "label": "موثوق",
+   "n": 22
+  },
+  {
+   "side": "supported",
+   "label": "none",
+   "n": 1
+  },
+  {
+   "side": "supported",
+   "label": "غير مؤكد",
+   "n": 78
+  },
+  {
+   "side": "supported",
+   "label": "موثوق",
+   "n": 457
+  }
+ ],
+ "unconfirmed_reason_by_side": [
+  {
+   "side": "contradicted",
+   "reason": "absent",
+   "n": 82
+  },
+  {
+   "side": "contradicted",
+   "reason": "both",
+   "n": 45
+  },
+  {
+   "side": "contradicted",
+   "reason": "conflict",
+   "n": 177
+  },
+  {
+   "side": "contradicted",
+   "reason": "neither",
+   "n": 209
+  },
+  {
+   "side": "supported",
+   "reason": "absent",
+   "n": 31
+  },
+  {
+   "side": "supported",
+   "reason": "both",
+   "n": 12
+  },
+  {
+   "side": "supported",
+   "reason": "conflict",
+   "n": 8
+  },
+  {
+   "side": "supported",
+   "reason": "neither",
+   "n": 27
+  }
+ ]
+}

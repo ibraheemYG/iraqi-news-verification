@@ -1,0 +1,153 @@
+{
+  "metadata": {
+    "date": "2026-08-24 01:04:48.955165",
+    "queries": 49,
+    "kb_articles": 4100,
+    "sbert_model": "Omartificial-Intelligence-Space/Arabert-all-nli-triplet-Matryoshka",
+    "arabert_model": "asafaya/bert-base-arabic",
+    "runtime_seconds": 3.5
+  },
+  "results": {
+    "original": [
+      {
+        "retriever": "TF-IDF",
+        "MRR": 0.9762,
+        "median_rank": 1,
+        "R@1": 95.92,
+        "R@5": 100.0,
+        "R@10": 100.0,
+        "R@20": 100.0
+      },
+      {
+        "retriever": "AraBERT raw",
+        "MRR": 0.4667,
+        "median_rank": 6,
+        "R@1": 42.86,
+        "R@5": 46.94,
+        "R@10": 53.06,
+        "R@20": 63.27
+      },
+      {
+        "retriever": "Arabic SBERT",
+        "MRR": 0.8271,
+        "median_rank": 1,
+        "R@1": 75.51,
+        "R@5": 93.88,
+        "R@10": 95.92,
+        "R@20": 97.96
+      },
+      {
+        "retriever": "minmax 0.5 SBERT + 0.5 TF-IDF",
+        "MRR": 0.9558,
+        "median_rank": 1,
+        "R@1": 91.84,
+        "R@5": 100.0,
+        "R@10": 100.0,
+        "R@20": 100.0
+      },
+      {
+        "retriever": "minmax 0.3 SBERT + 0.7 TF-IDF",
+        "MRR": 0.966,
+        "median_rank": 1,
+        "R@1": 93.88,
+        "R@5": 100.0,
+        "R@10": 100.0,
+        "R@20": 100.0
+      }
+    ],
+    "light": [
+      {
+        "retriever": "TF-IDF",
+        "MRR": 0.9689,
+        "median_rank": 1,
+        "R@1": 95.92,
+        "R@5": 97.96,
+        "R@10": 100.0,
+        "R@20": 100.0
+      },
+      {
+        "retriever": "AraBERT raw",
+        "MRR": 0.4527,
+        "median_rank": 7,
+        "R@1": 40.82,
+        "R@5": 46.94,
+        "R@10": 53.06,
+        "R@20": 67.35
+      },
+      {
+        "retriever": "Arabic SBERT",
+        "MRR": 0.8024,
+        "median_rank": 1,
+        "R@1": 69.39,
+        "R@5": 93.88,
+        "R@10": 95.92,
+        "R@20": 95.92
+      },
+      {
+        "retriever": "minmax 0.5 SBERT + 0.5 TF-IDF",
+        "MRR": 0.9473,
+        "median_rank": 1,
+        "R@1": 91.84,
+        "R@5": 97.96,
+        "R@10": 97.96,
+        "R@20": 100.0
+      },
+      {
+        "retriever": "minmax 0.3 SBERT + 0.7 TF-IDF",
+        "MRR": 0.9583,
+        "median_rank": 1,
+        "R@1": 93.88,
+        "R@5": 97.96,
+        "R@10": 100.0,
+        "R@20": 100.0
+      }
+    ],
+    "deep": [
+      {
+        "retriever": "TF-IDF",
+        "MRR": 0.8123,
+        "median_rank": 1,
+        "R@1": 77.55,
+        "R@5": 83.67,
+        "R@10": 89.8,
+        "R@20": 91.84
+      },
+      {
+        "retriever": "AraBERT raw",
+        "MRR": 0.2711,
+        "median_rank": 37,
+        "R@1": 22.45,
+        "R@5": 30.61,
+        "R@10": 36.73,
+        "R@20": 42.86
+      },
+      {
+        "retriever": "Arabic SBERT",
+        "MRR": 0.6621,
+        "median_rank": 1,
+        "R@1": 55.1,
+        "R@5": 77.55,
+        "R@10": 87.76,
+        "R@20": 91.84
+      },
+      {
+        "retriever": "minmax 0.5 SBERT + 0.5 TF-IDF",
+        "MRR": 0.8697,
+        "median_rank": 1,
+        "R@1": 83.67,
+        "R@5": 89.8,
+        "R@10": 91.84,
+        "R@20": 95.92
+      },
+      {
+        "retriever": "minmax 0.3 SBERT + 0.7 TF-IDF",
+        "MRR": 0.825,
+        "median_rank": 1,
+        "R@1": 77.55,
+        "R@5": 87.76,
+        "R@10": 91.84,
+        "R@20": 91.84
+      }
+    ]
+  }
+}

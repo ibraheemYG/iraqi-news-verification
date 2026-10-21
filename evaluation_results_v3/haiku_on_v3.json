@@ -1,0 +1,230 @@
+{
+ "created": "2026-10-10 12:40:32.078767",
+ "note": "Existing Claude Haiku 4.5 batch results (7 Sep 2026) restricted to the 536 pairs of Mendeley Data V3; claim texts verified identical to V1 for all 536. No new API calls.",
+ "model": "claude-haiku-4-5",
+ "knowledge_base": "vectors_sbert_evalfreeze.db",
+ "verdict_line_on_system_evidence": {
+  "overall": {
+   "scored": 1072,
+   "TP": 463,
+   "TN": 492,
+   "FP": 44,
+   "FN": 73,
+   "accuracy": 89.09,
+   "precision": 91.32,
+   "recall": 86.38,
+   "f1": 88.78,
+   "false_claim_detection": 91.79
+  },
+  "by_verified_type": {
+   "date": {
+    "scored": 160,
+    "TP": 61,
+    "TN": 69,
+    "FP": 11,
+    "FN": 19,
+    "accuracy": 81.25,
+    "precision": 84.72,
+    "recall": 76.25,
+    "f1": 80.26,
+    "false_claim_detection": 86.25
+   },
+   "department": {
+    "scored": 196,
+    "TP": 87,
+    "TN": 90,
+    "FP": 8,
+    "FN": 11,
+    "accuracy": 90.31,
+    "precision": 91.58,
+    "recall": 88.78,
+    "f1": 90.16,
+    "false_claim_detection": 91.84
+   },
+   "multi_edit": {
+    "scored": 12,
+    "TP": 5,
+    "TN": 6,
+    "FP": 0,
+    "FN": 1,
+    "accuracy": 91.67,
+    "precision": 100.0,
+    "recall": 83.33,
+    "f1": 90.91,
+    "false_claim_detection": 100.0
+   },
+   "name": {
+    "scored": 138,
+    "TP": 62,
+    "TN": 63,
+    "FP": 6,
+    "FN": 7,
+    "accuracy": 90.58,
+    "precision": 91.18,
+    "recall": 89.86,
+    "f1": 90.51,
+    "false_claim_detection": 91.3
+   },
+   "negation": {
+    "scored": 242,
+    "TP": 108,
+    "TN": 109,
+    "FP": 12,
+    "FN": 13,
+    "accuracy": 89.67,
+    "precision": 90.0,
+    "recall": 89.26,
+    "f1": 89.63,
+    "false_claim_detection": 90.08
+   },
+   "number": {
+    "scored": 74,
+    "TP": 30,
+    "TN": 35,
+    "FP": 2,
+    "FN": 7,
+    "accuracy": 87.84,
+    "precision": 93.75,
+    "recall": 81.08,
+    "f1": 86.96,
+    "false_claim_detection": 94.59
+   },
+   "place": {
+    "scored": 240,
+    "TP": 105,
+    "TN": 116,
+    "FP": 4,
+    "FN": 15,
+    "accuracy": 92.08,
+    "precision": 96.33,
+    "recall": 87.5,
+    "f1": 91.7,
+    "false_claim_detection": 96.67
+   },
+   "unclear": {
+    "scored": 10,
+    "TP": 5,
+    "TN": 4,
+    "FP": 1,
+    "FN": 0,
+    "accuracy": 90.0,
+    "precision": 83.33,
+    "recall": 100.0,
+    "f1": 90.91,
+    "false_claim_detection": 80.0
+   }
+  }
+ },
+ "full_pipeline_replay_subset": {
+  "overall": {
+   "scored": 471,
+   "TP": 188,
+   "TN": 218,
+   "FP": 18,
+   "FN": 47,
+   "accuracy": 86.2,
+   "precision": 91.26,
+   "recall": 80.0,
+   "f1": 85.26,
+   "false_claim_detection": 92.37
+  },
+  "by_verified_type": {
+   "date": {
+    "scored": 71,
+    "TP": 20,
+    "TN": 37,
+    "FP": 2,
+    "FN": 12,
+    "accuracy": 80.28,
+    "precision": 90.91,
+    "recall": 62.5,
+    "f1": 74.07,
+    "false_claim_detection": 94.87
+   },
+   "department": {
+    "scored": 82,
+    "TP": 35,
+    "TN": 36,
+    "FP": 2,
+    "FN": 9,
+    "accuracy": 86.59,
+    "precision": 94.59,
+    "recall": 79.55,
+    "f1": 86.42,
+    "false_claim_detection": 94.74
+   },
+   "multi_edit": {
+    "scored": 4,
+    "TP": 2,
+    "TN": 2,
+    "FP": 0,
+    "FN": 0,
+    "accuracy": 100.0,
+    "precision": 100.0,
+    "recall": 100.0,
+    "f1": 100.0,
+    "false_claim_detection": 100.0
+   },
+   "name": {
+    "scored": 69,
+    "TP": 28,
+    "TN": 30,
+    "FP": 3,
+    "FN": 8,
+    "accuracy": 84.06,
+    "precision": 90.32,
+    "recall": 77.78,
+    "f1": 83.58,
+    "false_claim_detection": 90.91
+   },
+   "negation": {
+    "scored": 121,
+    "TP": 49,
+    "TN": 59,
+    "FP": 7,
+    "FN": 6,
+    "accuracy": 89.26,
+    "precision": 87.5,
+    "recall": 89.09,
+    "f1": 88.29,
+    "false_claim_detection": 89.39
+   },
+   "number": {
+    "scored": 29,
+    "TP": 14,
+    "TN": 12,
+    "FP": 0,
+    "FN": 3,
+    "accuracy": 89.66,
+    "precision": 100.0,
+    "recall": 82.35,
+    "f1": 90.32,
+    "false_claim_detection": 100.0
+   },
+   "place": {
+    "scored": 89,
+    "TP": 37,
+    "TN": 39,
+    "FP": 4,
+    "FN": 9,
+    "accuracy": 85.39,
+    "precision": 90.24,
+    "recall": 80.43,
+    "f1": 85.06,
+    "false_claim_detection": 90.7
+   },
+   "unclear": {
+    "scored": 6,
+    "TP": 3,
+    "TN": 3,
+    "FP": 0,
+    "FN": 0,
+    "accuracy": 100.0,
+    "precision": 100.0,
+    "recall": 100.0,
+    "f1": 100.0,
+    "false_claim_detection": 100.0
+   }
+  }
+ }
+}

@@ -1,0 +1,439 @@
+{
+ "created": "2026-10-13T17:16:47",
+ "final_evaluation": {
+  "claims": {
+   "path": "paper_data/submission_2026-09-18/mendeley_v3_upload/claims.json",
+   "sha256": "6ec6797d988cac95695f046c5bf800fde1af576761f3ad429b73884df1fe8a27",
+   "bytes": 659350,
+   "modified": "2026-09-18T13:43:12"
+  },
+  "claims_release": "Mendeley Data V3, doi:10.17632/5yyzvbwvj9.3 (536 pairs, 1,072 claims)",
+  "knowledge_base": {
+   "path": "rag/vectors_sbert_evalfreeze.db",
+   "sha256": "38e7150e1727d3981a059f18932586bd18caf7bb14434f2a10566d4101f03c1c",
+   "bytes": 38219776,
+   "modified": "2026-09-07T16:00:02"
+  },
+  "clock_pinned_to": "2026-09-07 04:39:00.249417",
+  "clock_source": "mtime of evaluation_results_dataset_v1/captured.json",
+  "model": "openai/gpt-oss-120b",
+  "provider": "groq",
+  "fallback_models": "disabled",
+  "self_verification": false,
+  "temperature": 0.08,
+  "top_p": 0.85,
+  "max_output_tokens": 2000,
+  "embedding_max_length": 512,
+  "retrieval_threshold": 0.4,
+  "top_k": 8,
+  "system_instruction_sha256": "713eec3a094bfdbda18e62e20c04dc4036dec3052bfbbd7f9260987986dce82e",
+  "memory": "throwaway database per run; cached verdicts never served",
+  "runs": {
+   "main": {
+    "script": {
+     "path": "run_eval_v3.py",
+     "sha256": "74d48ece373abdcb0fc9ec14111995dc71912539b952276b9ece23df6aa8d1ba",
+     "bytes": 8994,
+     "modified": "2026-10-10T14:27:13"
+    },
+    "result": {
+     "path": "evaluation_results_v3/eval_v3_full.json",
+     "sha256": "86502b0b05d69c03d9c64a767afd62d860d7514829b5c3bb32ba1ee251b57bee",
+     "bytes": 826532,
+     "modified": "2026-10-10T15:24:05"
+    },
+    "date": "2026-10-10 15:24:05.017917"
+   },
+   "rerun_and_ablation_capture": {
+    "script": {
+     "path": "run_ablation_v3.py",
+     "sha256": "ae7577ac0dc2c82182a46e9b1f710c8410e34b7e55ab6ea75938a392cb61f84c",
+     "bytes": 9131,
+     "modified": "2026-10-10T15:36:10"
+    },
+    "result": {
+     "path": "evaluation_results_v3/ablation_capture.json",
+     "sha256": "2c7f0b65b0803b2184f1fb37e32606c8c50aaf16ab6c2a2e07899965998270ad",
+     "bytes": 980752,
+     "modified": "2026-10-10T16:44:04"
+    }
+   },
+   "ablation_replay": {
+    "result": {
+     "path": "evaluation_results_v3/ablation_results.json",
+     "sha256": "b4397cef1f878c45abc825dd26de125868afa8233079caa234fb8d1e32d88164",
+     "bytes": 1668,
+     "modified": "2026-10-10T16:51:00"
+    },
+    "api_calls": 0
+   },
+   "closed_book": {
+    "script": {
+     "path": "run_closedbook_v3.py",
+     "sha256": "7f482851eefa8c5a20546e9c784cd78ba49d23e687333f4c3820d478cf81c2e6",
+     "bytes": 4236,
+     "modified": "2026-10-10T15:36:34"
+    },
+    "result": {
+     "path": "evaluation_results_v3/closedbook_v3.json",
+     "sha256": "92a9979adbbe04452a73be514656f876f674b11e3f44e787488e28d04d4c3b45",
+     "bytes": 371570,
+     "modified": "2026-10-10T15:49:33"
+    }
+   },
+   "statistics": {
+    "script": {
+     "path": "analyze_v3_stats.py",
+     "sha256": "bc9297c7d752704cd8fff5139ad79e69ec34c0422600df1f67c7b5016b35d053",
+     "bytes": 12770,
+     "modified": "2026-10-10T21:17:55"
+    },
+    "result": {
+     "path": "evaluation_results_v3/stats_v3.json",
+     "sha256": "c7b82f1cb088d202c0423bd53091060e06c21b48d48b0b669d2a4057ea613c65",
+     "bytes": 16090,
+     "modified": "2026-10-10T21:20:42"
+    }
+   },
+   "prompt_parity": {
+    "script": {
+     "path": "check_prompt_parity.py",
+     "sha256": "36b08bdec273277c17907a9a357873dbe8ba0be91421c07dff1e3cef3cddbc94",
+     "bytes": 3370,
+     "modified": "2026-10-10T17:50:22"
+    },
+    "result": {
+     "path": "evaluation_results_v3/prompt_parity.json",
+     "sha256": "578ae9b52cb8c1a6bf923a9253b488e5b90cc31c7085ce06d49b2ee3a22894ce",
+     "bytes": 240028,
+     "modified": "2026-10-10T17:57:06"
+    }
+   }
+  },
+  "reused_results": {
+   "claude_haiku_4_5": {
+    "result": {
+     "path": "evaluation_results_dataset_v1/dataset_v1_verdict_scored.json",
+     "sha256": "caf26dd61e818cb99e79c01a602fba9cc570fa05f42296cf2532d8de68f76c61",
+     "bytes": 107329,
+     "modified": "2026-09-07T16:56:14"
+    },
+    "prompts": {
+     "path": "evaluation_results_dataset_v1/captured.json",
+     "sha256": "1f04427ddd15be4a1b783ce6ab9dcf8a3694cee19407ec4b1a859fe8ba305f8e",
+     "bytes": 15380001,
+     "modified": "2026-09-07T04:39:00"
+    },
+    "date": "2026-09-07",
+    "note": "batch run on V1, restricted to the 536 V3 pairs; texts identical"
+   }
+  },
+  "code": [
+   {
+    "path": "rag/app.py",
+    "sha256": "cecddfd40a1f175e16328627d4ca35fc7fe10d1156e829cf7e575090245274d6",
+    "bytes": 16853,
+    "modified": "2026-08-19T18:08:29"
+   },
+   {
+    "path": "rag/arabic_matching.py",
+    "sha256": "253fcb51c12df567f0695349ee3f6e17b70206fa8ddb8b44ac1929bff11da61b",
+    "bytes": 341,
+    "modified": "2026-09-17T21:47:12"
+   },
+   {
+    "path": "rag/config.py",
+    "sha256": "fdb412d3991a7f0440c6131c92c3cc39b72e0476cfbeaadbbbe07998325c79bb",
+    "bytes": 2497,
+    "modified": "2026-09-07T00:23:22"
+   },
+   {
+    "path": "rag/constants.py",
+    "sha256": "4e981d9015508e673e95e351a32a4530cf5daa94f40f3f78e1143855b70f9f08",
+    "bytes": 8804,
+    "modified": "2026-10-10T14:27:11"
+   },
+   {
+    "path": "rag/direct_answers.py",
+    "sha256": "518e97b16d76d4e94a7363ff6925558d9c7978771b0c17f4c440776eb6845760",
+    "bytes": 11002,
+    "modified": "2026-09-17T21:47:12"
+   },
+   {
+    "path": "rag/intelligence.py",
+    "sha256": "b060f7f171fe081a63bc58206df66c84d6943a65dfc2f28334f67a92bbb11d06",
+    "bytes": 41370,
+    "modified": "2026-09-17T21:47:12"
+   },
+   {
+    "path": "rag/memory.py",
+    "sha256": "f84c6c785827ccb2abab87a5e83193018857f94d00efa3d5be78b376330904b5",
+    "bytes": 9858,
+    "modified": "2026-09-17T21:47:12"
+   },
+   {
+    "path": "rag/rag_arabert.py",
+    "sha256": "9f0a25802e0c969d6d8c4e3fcf599a644649be329239779e6ff3f521a7290634",
+    "bytes": 23159,
+    "modified": "2026-09-17T21:47:12"
+   },
+   {
+    "path": "rag/rag_pipeline.py",
+    "sha256": "78b494f9bf42433d1da29819617928fd5a0e7450a64df9276caa9e207c71ae46",
+    "bytes": 29087,
+    "modified": "2026-09-17T21:47:12"
+   },
+   {
+    "path": "rag/resource_lock.py",
+    "sha256": "e27fefbc6024c6e58caf805474e97444eac3355163fd2e366665f0b88ca492c4",
+    "bytes": 386,
+    "modified": "2026-09-17T21:47:12"
+   },
+   {
+    "path": "rag/telegram_reader.py",
+    "sha256": "20c863fb448ca954568549752332c16e39bf859af935c3cbe6ae5491701f9147",
+    "bytes": 7366,
+    "modified": "2026-06-24T13:45:10"
+   },
+   {
+    "path": "rag/vector_store.py",
+    "sha256": "67c7f4ab70559f52781d1215d3994ca142807832c1eb05d1e9896bab82e7ff7b",
+    "bytes": 16227,
+    "modified": "2026-09-17T21:47:12"
+   }
+  ],
+  "code_changes_before_final_run": [
+   "rag/constants.py: DEFAULT_LLM_MAX_TOKENS 700 -> 2000 on 2026-10-10 (backup codex_audit/backup/rag/constants.py); the aborted run at 700 is kept as evaluation_results_v3/eval_v3_full_ABORTED_maxtokens700.json"
+  ]
+ },
+ "added_after_first_freeze": {
+  "baselines": {
+   "nli": {
+    "path": "run_nli_baseline_v3.py",
+    "sha256": "67e267745bae71a350a1b8f8f37e007f2dc8e90b60418e96c0ea238eee869202",
+    "bytes": 5026,
+    "modified": "2026-10-10T18:44:38"
+   },
+   "nli_result": {
+    "path": "evaluation_results_v3/nli_baseline_v3.json",
+    "sha256": "57bed1012600217b2842033f8cb38d99f7119bb47ee957300312cfbafafaf46e",
+    "bytes": 313976,
+    "modified": "2026-10-10T20:18:09"
+   },
+   "simple_rag": {
+    "path": "run_simple_rag_v3.py",
+    "sha256": "90d2563cd52f4f85c901dcdffa0ae904c5c174578fe6854234b1f8e30b0c9f56",
+    "bytes": 5241,
+    "modified": "2026-10-10T20:54:04"
+   },
+   "simple_rag_result": {
+    "path": "evaluation_results_v3/simple_rag_v3.json",
+    "sha256": "1f354bebf779759f2aefa5c7d0aef34a8ff781998b22b0330a700a298edda13b",
+    "bytes": 219822,
+    "modified": "2026-10-10T21:17:47"
+   },
+   "evidence": {
+    "path": "capture_evidence_v3.py",
+    "sha256": "36ffbdcb9333503b6fa8f4691c92eef3e5b0b782198d472e1c788dfad62bfb97",
+    "bytes": 3549,
+    "modified": "2026-10-10T18:33:14"
+   },
+   "evidence_result": {
+    "path": "evaluation_results_v3/evidence_v3.json",
+    "sha256": "8dd20ebc3bf8206614d1d0ebee60116d54327a791d4a6b631f054d3a723000b7",
+    "bytes": 14015048,
+    "modified": "2026-10-10T18:39:51"
+   },
+   "controlled_models": {
+    "path": "run_controlled_haiku_prompts.py",
+    "sha256": "b539d959c1e5b1bcf9d8610e012ad1c7451a6809c48b63fa061d3174a8033d3d",
+    "bytes": 4828,
+    "modified": "2026-10-10T18:32:53"
+   },
+   "controlled_result": {
+    "path": "evaluation_results_v3/controlled_haiku_prompts.json",
+    "sha256": "1026c671347492d155ece61c31ab169152b4ffb4fc7c843ef932e3be51c4c421",
+    "bytes": 922139,
+    "modified": "2026-10-10T19:05:20"
+   },
+   "retrieval_independent": {
+    "path": "run_retrieval_independent_v3.py",
+    "sha256": "1e077d14b2f3b6a863850ee5f95ab1e0124d6a404fc526ca840139bfb1da6bdd",
+    "bytes": 7196,
+    "modified": "2026-10-10T18:45:27"
+   },
+   "retrieval_independent_result": {
+    "path": "evaluation_results_v3/retrieval_independent_v3.json",
+    "sha256": "6023e7d9ad073eedb17d322e519efea9ace221f8b78639f2cf60bad52493ff16",
+    "bytes": 4203,
+    "modified": "2026-10-10T18:49:54"
+   }
+  },
+  "external_test": {
+   "script": {
+    "path": "run_external_v3.py",
+    "sha256": "1f67b0b516eba62d37d16385834e45660515f0cccc738dc27c9ff544bb4560c5",
+    "bytes": 10337,
+    "modified": "2026-10-13T16:16:24"
+   },
+   "analysis": {
+    "path": "analyze_external_v3.py",
+    "sha256": "5ba56e8b9177976f6184b9021cb652bf8b27a7797b37c871bdf4e96f171e3567",
+    "bytes": 7333,
+    "modified": "2026-10-13T17:11:03"
+   },
+   "ans_test": {
+    "path": "external_data/ans/stance_test.csv",
+    "sha256": "d47c360122ebb8da6ca52b07b2796ecfb3cf28dea00a4fbfc8f10d32c54f89cd",
+    "bytes": 71251,
+    "modified": "2026-10-13T15:31:56"
+   },
+   "ans_source": "github.com/latynt/ans, Apache-2.0",
+   "arastance_test": {
+    "path": "external_data/arastance/test.jsonl",
+    "sha256": "a19a07097e0f9033eaae4ebe234faa7eb95f583826d2e78c93e2e45601ee57f3",
+    "bytes": 15214014,
+    "modified": "2026-10-13T15:43:07"
+   },
+   "arastance_source": "github.com/Tariq60/arastance, no license file (evaluation only, not redistributed)",
+   "results": [
+    {
+     "path": "evaluation_results_v3/external/ans_nli.json",
+     "sha256": "fceb6b0d60b06e836d60dc3115f522bd26536f1869bd0f5b8272ef4da710badc",
+     "bytes": 121214,
+     "modified": "2026-10-13T16:46:39"
+    },
+    {
+     "path": "evaluation_results_v3/external/ans_nli_pilot20.json",
+     "sha256": "f70217d93a9af5352ddf4ee1f474b1f45a97573beaaf10673983dd285205fb93",
+     "bytes": 6556,
+     "modified": "2026-10-13T15:47:33"
+    },
+    {
+     "path": "evaluation_results_v3/external/ans_simple.json",
+     "sha256": "efed09f27e0108b962346e7de6e1fef51a9b989769fee5343e49a1432218ca3a",
+     "bytes": 105731,
+     "modified": "2026-10-13T16:46:02"
+    },
+    {
+     "path": "evaluation_results_v3/external/ans_simple_pilot20.json",
+     "sha256": "8aeb98092ff6049b89f43631e93b540bbd707cecc640c4835bed32cdbd2b7657",
+     "bytes": 5745,
+     "modified": "2026-10-13T15:46:30"
+    },
+    {
+     "path": "evaluation_results_v3/external/ans_system.json",
+     "sha256": "c6353f8f5a36d08e0ac3b128496ff075cb98d42ba24e2a1cb1f34d47c1265c87",
+     "bytes": 286470,
+     "modified": "2026-10-13T16:47:43"
+    },
+    {
+     "path": "evaluation_results_v3/external/ans_system_pilot20.json",
+     "sha256": "6151953bca36c8f954e4fa9a1d9b208d2afd33b119a6207eaa071ec2fc6bdf1a",
+     "bytes": 15487,
+     "modified": "2026-10-13T15:46:10"
+    },
+    {
+     "path": "evaluation_results_v3/external/arastance_error_review.json",
+     "sha256": "dd54cf1953fc0b8f92a4ffb5a9ad8f383e93caa16f9f09fd841ad0072b101909",
+     "bytes": 215762,
+     "modified": "2026-10-13T17:13:37"
+    },
+    {
+     "path": "evaluation_results_v3/external/arastance_manual_reading.json",
+     "sha256": "7fcabee24f9bb0362d3e9c91c15258773790c72b4248663313883d36bfed1cb1",
+     "bytes": 1990,
+     "modified": "2026-10-13T17:14:21"
+    },
+    {
+     "path": "evaluation_results_v3/external/arastance_nli.json",
+     "sha256": "19d88e81491e430bf0d78732880e253e73cad723e4746ccac430c2f4554dd0d2",
+     "bytes": 209531,
+     "modified": "2026-10-13T16:48:18"
+    },
+    {
+     "path": "evaluation_results_v3/external/arastance_simple.json",
+     "sha256": "6f7a0db87ef08c0afd8998b32bcdebbbb78c9b99536a17207ed30da2cc9989ff",
+     "bytes": 182784,
+     "modified": "2026-10-13T16:54:03"
+    },
+    {
+     "path": "evaluation_results_v3/external/arastance_system.json",
+     "sha256": "57c21b429c1dea7996a97815ce319c7748313a352b3a519c5ebce975bfa1a6a1",
+     "bytes": 496564,
+     "modified": "2026-10-13T16:52:36"
+    },
+    {
+     "path": "evaluation_results_v3/external/external_summary.json",
+     "sha256": "e7678ad127dfc7f59680cfa8a37fa34ea9712235236b6f4a8580c0f9d0e18d5c",
+     "bytes": 8134,
+     "modified": "2026-10-13T17:11:26"
+    }
+   ]
+  },
+  "error_analysis": [
+   {
+    "path": "analyze_rejection_reasons_v3.py",
+    "sha256": "9b2a3f6001a05276b2f9f9d48c2439ef18dbf3311969f470759f5ee63613239f",
+    "bytes": 2514,
+    "modified": "2026-10-13T17:11:02"
+   },
+   {
+    "path": "analyze_arastance_errors.py",
+    "sha256": "8be4dbf6d5bcf6b47ca1a657554a41bb55279766d71636b881ab5f7b8ba9050d",
+    "bytes": 5153,
+    "modified": "2026-10-13T17:11:54"
+   },
+   {
+    "path": "evaluation_results_v3/date_fn_reading.json",
+    "sha256": "dd2e5926b21ca717745c6ba6d869507c99e75c94c1981e9fafeb0b95f3da23cd",
+    "bytes": 934,
+    "modified": "2026-10-10T17:53:45"
+   }
+  ]
+ },
+ "development_experiments_not_final": {
+  "note": "Used to design the system. Their claims overlap the development of thresholds and weights, so they are reported as development results, not as the final evaluation.",
+  "retrieval_study": [
+   {
+    "path": "evaluation_results_claims/sbert_retrieval_results.json",
+    "sha256": "eddc79b1875585d401af8bd140146e292ec05fce9ef27980e3e20b6d06f76328",
+    "bytes": 3467,
+    "modified": "2026-08-24T01:04:48"
+   },
+   {
+    "path": "evaluation_results_claims/paraphrase_eval_results.json",
+    "sha256": "4f0eb9c93e785d02722605a1c8516abae5a59d3849ff0e46e9b4579c01071385",
+    "bytes": 3414,
+    "modified": "2026-08-24T00:57:08"
+   },
+   {
+    "path": "evaluation_results_claims/fusion_sweep_results.json",
+    "sha256": "45312ce36d0034e3ec3d07c0c52cec00eefb9d39fa4110ff6cc9d07fcf192ef3",
+    "bytes": 13746,
+    "modified": "2026-08-23T23:20:39"
+   }
+  ],
+  "retrieval_study_caveat": "49-50 queries; fusion weights chosen by fusion_sweep on the same queries",
+  "leakage_study": [
+   {
+    "path": "evaluation_results_clean/before_after_comparison.csv",
+    "sha256": "25ea48487713939dec6a55b9cc50597138b031cb1bc42d9b01256b11e1d5f5d2",
+    "bytes": 310,
+    "modified": "2026-06-24T13:14:42"
+   },
+   {
+    "path": "evaluation_results_tfidf_factorial/tfidf_factorial_results.json",
+    "sha256": "0ec81b385080b096ad1157c44033902728465804cbeb42f34b7ee7b5dac4757d",
+    "bytes": 2150,
+    "modified": "2026-08-23T02:18:08"
+   }
+  ],
+  "grounding_calibration": {
+   "path": "evaluation_results_claims/grounding_calibration.json",
+   "sha256": "83a8b7ef1ccb4dfa9deabddf531b0214a996947f2164fdd41f68a87db4736218",
+   "bytes": 149967,
+   "modified": "2026-08-28T17:40:55"
+  }
+ }
+}

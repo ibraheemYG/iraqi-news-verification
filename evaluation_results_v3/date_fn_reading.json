@@ -1,0 +1,14 @@
+{
+ "what": "Manual reading (Claude, 2026-10-10) of the source-supported date claims that the rerun did not verify and whose stored model answer did not affirm them. Categories describe what the model's own explanation says; they are a first reading for the author to confirm, not a validated annotation.",
+ "run": "rerun (evaluation_results_v3/ablation_capture.json)",
+ "categories": {
+  "date_in_claim_absent_or_different_in_source": {
+   "description": "The model says the supported claim states a date, day or month that its source does not state or states differently.",
+   "pair_ids": [457, 526, 588, 590, 591, 608, 614, 631]
+  },
+  "other_detail_not_in_source": {
+   "description": "The model accepts the date but finds another detail of the claim (an actor, a figure, an added clause, a verb) missing from or different in the sources.",
+   "pair_ids": [464, 488, 490, 501, 504, 529, 555, 568, 600, 605, 616, 623, 629]
+  }
+ }
+}

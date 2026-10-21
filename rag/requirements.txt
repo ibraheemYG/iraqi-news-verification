@@ -1,0 +1,13 @@
+# Direct dependencies resolved from the active .venv-1 environment.
+streamlit==1.51.0
+requests==2.32.5
+telethon==1.42.0
+transformers==5.15.1
+torch==2.6.0+cu124
+groq==1.6.0
+python-dotenv==1.2.1
+nest-asyncio==1.6.0
+numpy==2.2.6
+pandas==2.3.3
+scikit-learn==1.7.2
+sentence-transformers==6.0.0

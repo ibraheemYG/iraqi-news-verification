@@ -1,0 +1,7724 @@
+{
+ "metadata": {
+  "model": "claude-haiku-4-5",
+  "scoring": "model verdict line",
+  "claims": 1270,
+  "spend_usd": 4.606
+ },
+ "overall": {
+  "TP": 551,
+  "TN": 576,
+  "FP": 59,
+  "FN": 84,
+  "scored": 1270,
+  "accuracy": 88.74,
+  "precision": 90.33,
+  "recall": 86.77,
+  "f1": 88.51
+ },
+ "by_type": {
+  "date": {
+   "TP": 63,
+   "TN": 71,
+   "FP": 14,
+   "FN": 22,
+   "scored": 170,
+   "accuracy": 78.82,
+   "precision": 81.82,
+   "recall": 74.12,
+   "f1": 77.78
+  },
+  "department": {
+   "TP": 104,
+   "TN": 107,
+   "FP": 9,
+   "FN": 12,
+   "scored": 232,
+   "accuracy": 90.95,
+   "precision": 92.04,
+   "recall": 89.66,
+   "f1": 90.83
+  },
+  "name": {
+   "TP": 101,
+   "TN": 99,
+   "FP": 11,
+   "FN": 9,
+   "scored": 220,
+   "accuracy": 90.91,
+   "precision": 90.18,
+   "recall": 91.82,
+   "f1": 90.99
+  },
+  "negation": {
+   "TP": 96,
+   "TN": 99,
+   "FP": 10,
+   "FN": 13,
+   "scored": 218,
+   "accuracy": 89.45,
+   "precision": 90.57,
+   "recall": 88.07,
+   "f1": 89.3
+  },
+  "number": {
+   "TP": 97,
+   "TN": 98,
+   "FP": 12,
+   "FN": 13,
+   "scored": 220,
+   "accuracy": 88.64,
+   "precision": 88.99,
+   "recall": 88.18,
+   "f1": 88.58
+  },
+  "place": {
+   "TP": 90,
+   "TN": 102,
+   "FP": 3,
+   "FN": 15,
+   "scored": 210,
+   "accuracy": 91.43,
+   "precision": 96.77,
+   "recall": 85.71,
+   "f1": 90.91
+  }
+ },
+ "false_claim_detection_rate": {
+  "date": 83.53,
+  "department": 92.24,
+  "name": 90.0,
+  "negation": 90.83,
+  "number": 89.09,
+  "place": 97.14
+ },
+ "agreement_with_full_replay": {
+  "compared_on": 566,
+  "agree": 544,
+  "agreement_rate": 96.11,
+  "accuracy_verdict_only": 87.81,
+  "accuracy_full_pipeline": 85.69
+ },
+ "per_item": [
+  {
+   "pair_id": 563,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 512,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 256,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 421,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 235,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 97,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 533,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 546,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 212,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 616,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 319,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 212,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 579,
+   "type": "date",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "pair_id": 246,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 144,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 273,
+   "type": "number",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "pair_id": 357,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 147,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 405,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 568,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 277,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 418,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 56,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 38,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 508,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 278,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 28,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 615,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 635,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 513,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 90,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 79,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 302,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 225,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 306,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 218,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 23,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 5,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 470,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 152,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 313,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 37,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 160,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 406,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 545,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 70,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 305,
+   "type": "department",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "pair_id": 419,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 278,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 99,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 339,
+   "type": "number",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "pair_id": 473,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 471,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 377,
+   "type": "negation",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "pair_id": 87,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 228,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 241,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 552,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 288,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 34,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 455,
+   "type": "date",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 334,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 85,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 506,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 157,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 569,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 369,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 507,
+   "type": "date",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 350,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 504,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 291,
+   "type": "department",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "pair_id": 317,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 119,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 7,
+   "type": "department",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "pair_id": 472,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 532,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 426,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 399,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 315,
+   "type": "negation",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 345,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 203,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 547,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 71,
+   "type": "number",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "pair_id": 298,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 437,
+   "type": "place",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "pair_id": 249,
+   "type": "name",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 132,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 412,
+   "type": "negation",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "pair_id": 596,
+   "type": "number",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 536,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 228,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 325,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 484,
+   "type": "date",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 348,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 499,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 230,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 354,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 17,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 475,
+   "type": "date",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 324,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 191,
+   "type": "department",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 360,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 451,
+   "type": "place",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 556,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 549,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 436,
+   "type": "date",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "pair_id": 213,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 502,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 357,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 362,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 488,
+   "type": "date",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 242,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 16,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 89,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 380,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 519,
+   "type": "date",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 391,
+   "type": "name",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 427,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 145,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 15,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 374,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 165,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 387,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 179,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 396,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 105,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 222,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 515,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 86,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 366,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 570,
+   "type": "date",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 422,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 256,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 327,
+   "type": "negation",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "pair_id": 271,
+   "type": "department",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 209,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 520,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 234,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 437,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 400,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 363,
+   "type": "negation",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 217,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 540,
+   "type": "date",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 282,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 461,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 59,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 210,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 42,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 31,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 557,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 175,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 2,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 204,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 177,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 603,
+   "type": "number",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "pair_id": 153,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 429,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 577,
+   "type": "date",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 349,
+   "type": "department",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "pair_id": 173,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 614,
+   "type": "date",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 215,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 597,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 4,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 90,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 266,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 544,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 592,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 244,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 416,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 41,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 385,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 181,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 510,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 542,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 35,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 440,
+   "type": "date",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 607,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 533,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 92,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 161,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 221,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 163,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 335,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 380,
+   "type": "negation",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "pair_id": 117,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 125,
+   "type": "negation",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "pair_id": 560,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 201,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 81,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 458,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 140,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 290,
+   "type": "negation",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 4,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 292,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 267,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 329,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 627,
+   "type": "date",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 25,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 386,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 188,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 385,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 164,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 282,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 91,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 608,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 12,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 189,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 331,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 117,
+   "type": "department",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 269,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 328,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 241,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 27,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 582,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 248,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 194,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 197,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 610,
+   "type": "date",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "pair_id": 309,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 522,
+   "type": "place",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 378,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 159,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 290,
+   "type": "negation",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "pair_id": 582,
+   "type": "date",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 618,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 618,
+   "type": "date",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 175,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 395,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 420,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 378,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 516,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 442,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 572,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 607,
+   "type": "date",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 245,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 477,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 552,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 586,
+   "type": "date",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 25,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 43,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 310,
+   "type": "number",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 137,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 397,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 132,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 335,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 593,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 114,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 369,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 178,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 622,
+   "type": "date",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 449,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 189,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 366,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 91,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 466,
+   "type": "date",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 224,
+   "type": "name",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "pair_id": 595,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 411,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 55,
+   "type": "department",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "pair_id": 14,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 439,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 389,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 253,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 107,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 445,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 537,
+   "type": "date",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 619,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 577,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 611,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 76,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 321,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 57,
+   "type": "department",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "pair_id": 323,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 631,
+   "type": "date",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 518,
+   "type": "date",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 233,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 52,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 438,
+   "type": "date",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 489,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 18,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 299,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 566,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 456,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 307,
+   "type": "number",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 102,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 632,
+   "type": "number",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 455,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 521,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 478,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 127,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 612,
+   "type": "date",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 472,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 183,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 59,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 66,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 420,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 301,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 602,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 50,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 184,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 592,
+   "type": "date",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 79,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 558,
+   "type": "place",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 283,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 622,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 415,
+   "type": "department",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 580,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 583,
+   "type": "date",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 122,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 505,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 242,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 209,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 311,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 389,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 276,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 329,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 171,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 154,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 198,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 315,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 100,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 207,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 614,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 621,
+   "type": "date",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 318,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 19,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 26,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 524,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 280,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 439,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 179,
+   "type": "department",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 610,
+   "type": "date",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 161,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 184,
+   "type": "number",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 589,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 186,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 320,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 421,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 60,
+   "type": "department",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "pair_id": 192,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 180,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 11,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 142,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 450,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 403,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 361,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 262,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 134,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 39,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 313,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 58,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 599,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 370,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 417,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 581,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 190,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 469,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 367,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 550,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 305,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 346,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 122,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 182,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 428,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 499,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 465,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 382,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 493,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 111,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 115,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 537,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 296,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 276,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 635,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 578,
+   "type": "date",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 394,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 560,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 162,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 304,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 483,
+   "type": "place",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 176,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 446,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 252,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 293,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 444,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 128,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 310,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 434,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 514,
+   "type": "date",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 70,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 632,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 308,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 490,
+   "type": "date",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 191,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 199,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 99,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 613,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 192,
+   "type": "negation",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "pair_id": 6,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 52,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 146,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 352,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 95,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 219,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 82,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 206,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 143,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 624,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 45,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 606,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 383,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 634,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 573,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 302,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 110,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 588,
+   "type": "date",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 195,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 86,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 116,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 377,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 558,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 330,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 526,
+   "type": "date",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 425,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 54,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 20,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 42,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 341,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 333,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 31,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 609,
+   "type": "date",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "pair_id": 532,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 332,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 124,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 543,
+   "type": "date",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 331,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 168,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 625,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 469,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 392,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 360,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 190,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 594,
+   "type": "date",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "pair_id": 395,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 316,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 540,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 557,
+   "type": "date",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 623,
+   "type": "date",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 359,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 404,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 343,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 441,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 430,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 294,
+   "type": "department",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 598,
+   "type": "number",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "pair_id": 165,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 36,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 467,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 158,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 116,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 297,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 508,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 267,
+   "type": "name",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 21,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 605,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 53,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 141,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 573,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 225,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 500,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 542,
+   "type": "place",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 261,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 195,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 394,
+   "type": "number",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "pair_id": 539,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 432,
+   "type": "date",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 251,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 594,
+   "type": "date",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 588,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 198,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 49,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 342,
+   "type": "negation",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 612,
+   "type": "date",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "pair_id": 336,
+   "type": "name",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 564,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 555,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 274,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 240,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 163,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 423,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 170,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 381,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 14,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 548,
+   "type": "date",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "pair_id": 354,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 566,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 219,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 422,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 194,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 110,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 237,
+   "type": "name",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "pair_id": 93,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 20,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 151,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 223,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 504,
+   "type": "date",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 101,
+   "type": "negation",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "pair_id": 17,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 96,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 65,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 279,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 289,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 498,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 609,
+   "type": "date",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 419,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 462,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 553,
+   "type": "date",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 334,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 291,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 459,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 431,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 601,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 177,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 433,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 461,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 550,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 449,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 231,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 252,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 303,
+   "type": "number",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "pair_id": 502,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 13,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 571,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 452,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 255,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 296,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 565,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 403,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 144,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 440,
+   "type": "date",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "pair_id": 68,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 603,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 376,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 497,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 73,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 47,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 298,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 108,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 108,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 522,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 436,
+   "type": "date",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 231,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 517,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 294,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 409,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 371,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 388,
+   "type": "name",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 474,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 443,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 630,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 442,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 625,
+   "type": "date",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 525,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 567,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 567,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 147,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 265,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 149,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 304,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 112,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 620,
+   "type": "date",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "pair_id": 347,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 249,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 476,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 247,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 7,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 309,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 324,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 131,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 406,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 76,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 40,
+   "type": "department",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "pair_id": 355,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 536,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 148,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 528,
+   "type": "place",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 40,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 196,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 253,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 236,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 543,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 459,
+   "type": "place",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "pair_id": 121,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 401,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 629,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 130,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 495,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 34,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 626,
+   "type": "date",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 575,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 275,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 258,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 36,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 234,
+   "type": "name",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "pair_id": 340,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 328,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 251,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 516,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 559,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 410,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 375,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 286,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 232,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 193,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 454,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 185,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 69,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 326,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 16,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 44,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 584,
+   "type": "date",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 300,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 9,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 585,
+   "type": "date",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 424,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 467,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 487,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 365,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 630,
+   "type": "date",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 263,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 562,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 633,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 460,
+   "type": "date",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 146,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 462,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 393,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 628,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 200,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 541,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 425,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 271,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 300,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 348,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 120,
+   "type": "department",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 323,
+   "type": "negation",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 595,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 154,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 12,
+   "type": "negation",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "pair_id": 202,
+   "type": "name",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "pair_id": 22,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 480,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 526,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 74,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 494,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 384,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 47,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 3,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 546,
+   "type": "place",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 451,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 103,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 258,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 391,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 363,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 547,
+   "type": "place",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 397,
+   "type": "negation",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 172,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 1,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 446,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 413,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 112,
+   "type": "name",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "pair_id": 159,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 18,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 126,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 166,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 281,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 169,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 187,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 135,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 530,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 535,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 388,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 81,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 95,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 236,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 583,
+   "type": "date",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "pair_id": 535,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 125,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 604,
+   "type": "date",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 145,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 344,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 358,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 555,
+   "type": "date",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 341,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 427,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 29,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 602,
+   "type": "date",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 416,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 131,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 321,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 37,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 538,
+   "type": "place",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 475,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 534,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 368,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 208,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 627,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 590,
+   "type": "date",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 102,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 176,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 118,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 111,
+   "type": "number",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 570,
+   "type": "date",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "pair_id": 158,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 260,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 517,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 280,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 393,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 337,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 222,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 489,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 338,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 453,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 623,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 544,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 244,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 264,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 98,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 283,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 444,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 619,
+   "type": "date",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 8,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 19,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 129,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 407,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 178,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 139,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 511,
+   "type": "place",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 345,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 257,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 529,
+   "type": "date",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 149,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 106,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 511,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 157,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 606,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 160,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 104,
+   "type": "negation",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 400,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 26,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 135,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 417,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 57,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 123,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 364,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 488,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 23,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 463,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 319,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 138,
+   "type": "department",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 554,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 284,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 414,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 6,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 518,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 433,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 136,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 35,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 114,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 312,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 43,
+   "type": "department",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "pair_id": 134,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 46,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 325,
+   "type": "name",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "pair_id": 9,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 138,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 613,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 218,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 464,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 514,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 553,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 143,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 46,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 168,
+   "type": "department",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 590,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 254,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 293,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 415,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 275,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 77,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 208,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 579,
+   "type": "date",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 347,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 217,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 67,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 387,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 139,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 626,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 399,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 21,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 140,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 136,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 503,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 551,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 118,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 58,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 33,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 443,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 152,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 541,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 471,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 170,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 197,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 10,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 361,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 519,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 474,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 284,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 174,
+   "type": "name",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 476,
+   "type": "place",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 600,
+   "type": "date",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 581,
+   "type": "date",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 48,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 164,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 183,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 101,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 216,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 174,
+   "type": "name",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "pair_id": 207,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 264,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 221,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 362,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 576,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 115,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 342,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 84,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 250,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 204,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 49,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 383,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 113,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 240,
+   "type": "number",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 434,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 130,
+   "type": "name",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "pair_id": 74,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 188,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 339,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 330,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 367,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 593,
+   "type": "number",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 454,
+   "type": "place",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 63,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 402,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 156,
+   "type": "name",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 343,
+   "type": "number",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "pair_id": 482,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 435,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 220,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 481,
+   "type": "place",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 344,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 38,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 162,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 620,
+   "type": "date",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 201,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 586,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 214,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 601,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 230,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 431,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 633,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 524,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 487,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 268,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 521,
+   "type": "date",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 624,
+   "type": "date",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 448,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 512,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 414,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 274,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 261,
+   "type": "department",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 523,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 470,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 355,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 103,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 263,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 311,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 259,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 314,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 457,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 227,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 33,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 390,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 483,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 288,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 232,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 260,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 51,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 584,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 22,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 142,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 98,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 128,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 30,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 287,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 453,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 55,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 605,
+   "type": "date",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 559,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 248,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 285,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 272,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 523,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 350,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 479,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 32,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 574,
+   "type": "date",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 62,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 503,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 317,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 243,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 562,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 629,
+   "type": "date",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 77,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 490,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 398,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 3,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 312,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 94,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 513,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 226,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 447,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 10,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 262,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 269,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 78,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 273,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 587,
+   "type": "date",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 481,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 450,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 496,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 216,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 265,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 463,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 418,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 299,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 340,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 235,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 575,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 182,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 379,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 466,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 32,
+   "type": "name",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 492,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 428,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 215,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 279,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 133,
+   "type": "number",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "pair_id": 167,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 301,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 392,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 124,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 257,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 150,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 109,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 561,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 501,
+   "type": "date",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 109,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 448,
+   "type": "place",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 423,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 611,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 447,
+   "type": "date",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 510,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 72,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 479,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 384,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 270,
+   "type": "number",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "pair_id": 53,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 333,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 372,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 410,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 8,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 11,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 68,
+   "type": "negation",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 493,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 281,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 80,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 180,
+   "type": "number",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 480,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 337,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 243,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 534,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 424,
+   "type": "negation",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 314,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 598,
+   "type": "number",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 336,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 413,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 239,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 464,
+   "type": "date",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 303,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 78,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 15,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 66,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 88,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 82,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 372,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 44,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 485,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 381,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 206,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 238,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 203,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 370,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 498,
+   "type": "date",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 485,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 527,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 45,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 576,
+   "type": "date",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 326,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 634,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 223,
+   "type": "number",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 92,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 456,
+   "type": "place",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 245,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 205,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 398,
+   "type": "number",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "pair_id": 123,
+   "type": "name",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "pair_id": 87,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 353,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 491,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 2,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 495,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 210,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 346,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 202,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 482,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 527,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 539,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 226,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 83,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 374,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 358,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 458,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 353,
+   "type": "number",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "pair_id": 199,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 266,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 484,
+   "type": "date",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "pair_id": 287,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 29,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 30,
+   "type": "negation",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "pair_id": 531,
+   "type": "date",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 505,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 205,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 233,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 556,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 246,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 200,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 530,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 338,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 515,
+   "type": "place",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "pair_id": 229,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 365,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 172,
+   "type": "negation",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 376,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 531,
+   "type": "date",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "pair_id": 268,
+   "type": "department",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 94,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 306,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 28,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 151,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 604,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 211,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 24,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 529,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 166,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 491,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 272,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 351,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 551,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 617,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 88,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 320,
+   "type": "number",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 496,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 492,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 478,
+   "type": "date",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 500,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 119,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 126,
+   "type": "name",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "pair_id": 486,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 373,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 356,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 259,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 153,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 386,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 213,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 73,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 27,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 373,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 104,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 568,
+   "type": "date",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 1,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 105,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 54,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 591,
+   "type": "date",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 113,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 167,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 452,
+   "type": "date",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 214,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 69,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 196,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 64,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 411,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 494,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 107,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 404,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 409,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 408,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 402,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 468,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 56,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 528,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 129,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 327,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 379,
+   "type": "name",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 548,
+   "type": "date",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 617,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 150,
+   "type": "department",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 5,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 289,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 270,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 187,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 497,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 13,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 239,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 238,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 569,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 181,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 85,
+   "type": "name",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "pair_id": 155,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 237,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 390,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 368,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 426,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 286,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 564,
+   "type": "date",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 441,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 141,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 285,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 563,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 412,
+   "type": "negation",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 599,
+   "type": "date",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 171,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 83,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 608,
+   "type": "date",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 401,
+   "type": "negation",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 408,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 254,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 133,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 295,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 224,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 61,
+   "type": "negation",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 506,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 120,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 173,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 364,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 473,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 24,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 356,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 396,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 292,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 457,
+   "type": "date",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 318,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 63,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 67,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 486,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 277,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 96,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 71,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 468,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 509,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 359,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 349,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 322,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 587,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 572,
+   "type": "date",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 80,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 41,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 432,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 501,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 156,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 351,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 169,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 628,
+   "type": "date",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 525,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 616,
+   "type": "date",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 75,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 295,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 460,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 352,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 507,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 538,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 308,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 589,
+   "type": "date",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 84,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 250,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 185,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 255,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 307,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 371,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 465,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 621,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 477,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 322,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 438,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 545,
+   "type": "date",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 509,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 211,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 62,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 578,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 65,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 561,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 100,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 382,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 193,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 615,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 596,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 106,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 186,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 574,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 316,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 585,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 121,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 554,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 148,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 430,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 297,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 137,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 571,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 48,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 227,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 51,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 407,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 600,
+   "type": "date",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "pair_id": 591,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 64,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 631,
+   "type": "date",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 229,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 127,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 580,
+   "type": "date",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 61,
+   "type": "negation",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 435,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 565,
+   "type": "place",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 93,
+   "type": "department",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 247,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 72,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 429,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 445,
+   "type": "date",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 89,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 39,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 220,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 520,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 60,
+   "type": "department",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 597,
+   "type": "number",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 375,
+   "type": "name",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 97,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 549,
+   "type": "place",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "pair_id": 75,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 50,
+   "type": "number",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "pair_id": 405,
+   "type": "negation",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 155,
+   "type": "number",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "pair_id": 332,
+   "type": "name",
+   "label": 0,
+   "pred": 0
+  }
+ ]
+}

@@ -1,0 +1,215 @@
+{
+ "metadata": {
+  "date": "2026-10-13 15:46:30.692956",
+  "dataset": "ans",
+  "method": "simple",
+  "pilot": 20,
+  "tokens_this_session": [
+   4276,
+   2982
+  ],
+  "final": true
+ },
+ "per_item": [
+  {
+   "id": "ans-65",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "answer": "[removed: external dataset text]",
+   "error": null,
+   "parsed": "nei",
+   "pred": 0
+  },
+  {
+   "id": "ans-2",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "answer": "[removed: external dataset text]",
+   "error": null,
+   "parsed": "refuted",
+   "pred": 0
+  },
+  {
+   "id": "ans-98",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "answer": "[removed: external dataset text]",
+   "error": null,
+   "parsed": "nei",
+   "pred": 0
+  },
+  {
+   "id": "ans-9",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "answer": "[removed: external dataset text]",
+   "error": null,
+   "parsed": "supported",
+   "pred": 1
+  },
+  {
+   "id": "ans-113",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "answer": "[removed: external dataset text]",
+   "error": null,
+   "parsed": "supported",
+   "pred": 1
+  },
+  {
+   "id": "ans-369",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "answer": "[removed: external dataset text]",
+   "error": null,
+   "parsed": "refuted",
+   "pred": 0
+  },
+  {
+   "id": "ans-143",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "answer": "[removed: external dataset text]",
+   "error": null,
+   "parsed": "nei",
+   "pred": 0
+  },
+  {
+   "id": "ans-202",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "answer": "[removed: external dataset text]",
+   "error": null,
+   "parsed": "nei",
+   "pred": 0
+  },
+  {
+   "id": "ans-95",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "answer": "[removed: external dataset text]",
+   "error": null,
+   "parsed": "refuted",
+   "pred": 0
+  },
+  {
+   "id": "ans-124",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "answer": "[removed: external dataset text]",
+   "error": null,
+   "parsed": "refuted",
+   "pred": 0
+  },
+  {
+   "id": "ans-169",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "answer": "[removed: external dataset text]",
+   "error": null,
+   "parsed": "supported",
+   "pred": 1
+  },
+  {
+   "id": "ans-92",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "answer": "[removed: external dataset text]",
+   "error": null,
+   "parsed": "nei",
+   "pred": 0
+  },
+  {
+   "id": "ans-209",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "answer": "[removed: external dataset text]",
+   "error": null,
+   "parsed": "supported",
+   "pred": 1
+  },
+  {
+   "id": "ans-138",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "answer": "[removed: external dataset text]",
+   "error": null,
+   "parsed": "refuted",
+   "pred": 0
+  },
+  {
+   "id": "ans-302",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "answer": "[removed: external dataset text]",
+   "error": null,
+   "parsed": "supported",
+   "pred": 1
+  },
+  {
+   "id": "ans-321",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "answer": "[removed: external dataset text]",
+   "error": null,
+   "parsed": "refuted",
+   "pred": 0
+  },
+  {
+   "id": "ans-64",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "answer": "[removed: external dataset text]",
+   "error": null,
+   "parsed": "refuted",
+   "pred": 0
+  },
+  {
+   "id": "ans-28",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "answer": "[removed: external dataset text]",
+   "error": null,
+   "parsed": "refuted",
+   "pred": 0
+  },
+  {
+   "id": "ans-54",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "answer": "[removed: external dataset text]",
+   "error": null,
+   "parsed": "refuted",
+   "pred": 0
+  },
+  {
+   "id": "ans-89",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "answer": "[removed: external dataset text]",
+   "error": null,
+   "parsed": "supported",
+   "pred": 1
+  }
+ ]
+}

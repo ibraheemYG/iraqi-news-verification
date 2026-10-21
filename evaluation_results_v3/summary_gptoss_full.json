@@ -1,0 +1,143 @@
+{
+ "created": "2026-10-10 15:24:47.265997",
+ "setting": {
+  "date": "2026-10-10 15:24:05.017917",
+  "model": "openai/gpt-oss-120b",
+  "provider": "groq",
+  "fallback_models": "disabled",
+  "self_verification": false,
+  "max_output_tokens": 2000,
+  "temperature": 0.08,
+  "top_p": 0.85,
+  "knowledge_base": "vectors_sbert_evalfreeze.db",
+  "clock_pinned_to": "2026-09-07 04:39:00.249417",
+  "claims_file": "Mendeley Data V3 claims.json",
+  "pairs": 536,
+  "claims": 1072,
+  "final": true
+ },
+ "gpt_oss_120b_full_pipeline": {
+  "overall": {
+   "claims": 1072,
+   "TP": 437,
+   "TN": 519,
+   "FP": 17,
+   "FN": 99,
+   "accuracy": 89.18,
+   "precision": 96.26,
+   "recall": 81.53,
+   "f1": 88.28,
+   "false_claim_detection": 96.83
+  },
+  "by_verified_type": {
+   "date": {
+    "claims": 160,
+    "TP": 48,
+    "TN": 79,
+    "FP": 1,
+    "FN": 32,
+    "accuracy": 79.38,
+    "precision": 97.96,
+    "recall": 60.0,
+    "f1": 74.42,
+    "false_claim_detection": 98.75
+   },
+   "department": {
+    "claims": 196,
+    "TP": 83,
+    "TN": 97,
+    "FP": 1,
+    "FN": 15,
+    "accuracy": 91.84,
+    "precision": 98.81,
+    "recall": 84.69,
+    "f1": 91.21,
+    "false_claim_detection": 98.98
+   },
+   "multi_edit": {
+    "claims": 12,
+    "TP": 4,
+    "TN": 6,
+    "FP": 0,
+    "FN": 2,
+    "accuracy": 83.33,
+    "precision": 100.0,
+    "recall": 66.67,
+    "f1": 80.0,
+    "false_claim_detection": 100.0
+   },
+   "name": {
+    "claims": 138,
+    "TP": 64,
+    "TN": 66,
+    "FP": 3,
+    "FN": 5,
+    "accuracy": 94.2,
+    "precision": 95.52,
+    "recall": 92.75,
+    "f1": 94.12,
+    "false_claim_detection": 95.65
+   },
+   "negation": {
+    "claims": 242,
+    "TP": 108,
+    "TN": 113,
+    "FP": 8,
+    "FN": 13,
+    "accuracy": 91.32,
+    "precision": 93.1,
+    "recall": 89.26,
+    "f1": 91.14,
+    "false_claim_detection": 93.39
+   },
+   "number": {
+    "claims": 74,
+    "TP": 28,
+    "TN": 36,
+    "FP": 1,
+    "FN": 9,
+    "accuracy": 86.49,
+    "precision": 96.55,
+    "recall": 75.68,
+    "f1": 84.85,
+    "false_claim_detection": 97.3
+   },
+   "place": {
+    "claims": 240,
+    "TP": 98,
+    "TN": 117,
+    "FP": 3,
+    "FN": 22,
+    "accuracy": 89.58,
+    "precision": 97.03,
+    "recall": 81.67,
+    "f1": 88.69,
+    "false_claim_detection": 97.5
+   },
+   "unclear": {
+    "claims": 10,
+    "TP": 4,
+    "TN": 5,
+    "FP": 0,
+    "FN": 1,
+    "accuracy": 90.0,
+    "precision": 100.0,
+    "recall": 80.0,
+    "f1": 88.89,
+    "false_claim_detection": 100.0
+   }
+  }
+ },
+ "haiku_verdict_same_claims_accuracy": 89.09,
+ "agreement_with_haiku": {
+  "agree": 979,
+  "of": 1072
+ },
+ "usage": {
+  "calls": 1072,
+  "prompt_tokens": 2999893,
+  "completion_tokens": 606717,
+  "max_completion_tokens": 1459,
+  "calls_over_700_completion_tokens": 196
+ }
+}

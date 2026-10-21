@@ -1,0 +1,961 @@
+{
+ "method": "The two claims of a pair share one source post, so they are not independent.\nEvery interval and test here resamples or permutes whole pairs:",
+ "bootstrap_resamples": 10000,
+ "seed": 2026,
+ "intervals": {
+  "system_main": {
+   "accuracy": {
+    "value": 89.18,
+    "ci95": [
+     87.31,
+     90.95
+    ]
+   },
+   "precision": {
+    "value": 96.26,
+    "ci95": [
+     94.54,
+     97.9
+    ]
+   },
+   "recall": {
+    "value": 81.53,
+    "ci95": [
+     78.17,
+     84.89
+    ]
+   },
+   "f1": {
+    "value": 88.28,
+    "ci95": [
+     86.1,
+     90.31
+    ]
+   },
+   "contradicted_not_verified": {
+    "value": 96.83,
+    "ci95": [
+     95.34,
+     98.32
+    ]
+   },
+   "n": 1072,
+   "TP": 437,
+   "TN": 519,
+   "FP": 17,
+   "FN": 99
+  },
+  "system_rerun": {
+   "accuracy": {
+    "value": 89.55,
+    "ci95": [
+     87.78,
+     91.32
+    ]
+   },
+   "precision": {
+    "value": 95.89,
+    "ci95": [
+     94.06,
+     97.57
+    ]
+   },
+   "recall": {
+    "value": 82.65,
+    "ci95": [
+     79.48,
+     85.82
+    ]
+   },
+   "f1": {
+    "value": 88.78,
+    "ci95": [
+     86.69,
+     90.8
+    ]
+   },
+   "contradicted_not_verified": {
+    "value": 96.46,
+    "ci95": [
+     94.78,
+     97.95
+    ]
+   },
+   "n": 1072,
+   "TP": 443,
+   "TN": 517,
+   "FP": 19,
+   "FN": 93
+  },
+  "gptoss_evidence_no_postprocessing": {
+   "accuracy": {
+    "value": 90.58,
+    "ci95": [
+     88.81,
+     92.26
+    ]
+   },
+   "precision": {
+    "value": 95.41,
+    "ci95": [
+     93.52,
+     97.16
+    ]
+   },
+   "recall": {
+    "value": 85.26,
+    "ci95": [
+     82.09,
+     88.25
+    ]
+   },
+   "f1": {
+    "value": 90.05,
+    "ci95": [
+     88.06,
+     91.91
+    ]
+   },
+   "contradicted_not_verified": {
+    "value": 95.9,
+    "ci95": [
+     94.22,
+     97.57
+    ]
+   },
+   "n": 1072,
+   "TP": 457,
+   "TN": 514,
+   "FP": 22,
+   "FN": 79
+  },
+  "system_main_on_closedbook_scorable": {
+   "accuracy": {
+    "value": 89.12,
+    "ci95": [
+     87.28,
+     90.89
+    ]
+   },
+   "precision": {
+    "value": 96.23,
+    "ci95": [
+     94.46,
+     97.91
+    ]
+   },
+   "recall": {
+    "value": 81.43,
+    "ci95": [
+     78.01,
+     84.64
+    ]
+   },
+   "f1": {
+    "value": 88.21,
+    "ci95": [
+     86.04,
+     90.25
+    ]
+   },
+   "contradicted_not_verified": {
+    "value": 96.81,
+    "ci95": [
+     95.28,
+     98.31
+    ]
+   },
+   "n": 1066,
+   "TP": 434,
+   "TN": 516,
+   "FP": 17,
+   "FN": 99
+  },
+  "closedbook": {
+   "accuracy": {
+    "value": 54.88,
+    "ci95": [
+     53.28,
+     56.5
+    ]
+   },
+   "precision": {
+    "value": 72.41,
+    "ci95": [
+     65.49,
+     79.28
+    ]
+   },
+   "recall": {
+    "value": 15.76,
+    "ci95": [
+     12.83,
+     18.8
+    ]
+   },
+   "f1": {
+    "value": 25.89,
+    "ci95": [
+     21.7,
+     30.08
+    ]
+   },
+   "contradicted_not_verified": {
+    "value": 94.0,
+    "ci95": [
+     91.9,
+     95.88
+    ]
+   },
+   "n": 1066,
+   "TP": 84,
+   "TN": 501,
+   "FP": 32,
+   "FN": 449
+  },
+  "gptoss_verdict_line": {
+   "accuracy": {
+    "value": 90.58,
+    "ci95": [
+     88.81,
+     92.26
+    ]
+   },
+   "precision": {
+    "value": 95.41,
+    "ci95": [
+     93.56,
+     97.11
+    ]
+   },
+   "recall": {
+    "value": 85.26,
+    "ci95": [
+     82.09,
+     88.25
+    ]
+   },
+   "f1": {
+    "value": 90.05,
+    "ci95": [
+     88.03,
+     91.9
+    ]
+   },
+   "contradicted_not_verified": {
+    "value": 95.9,
+    "ci95": [
+     94.22,
+     97.39
+    ]
+   },
+   "n": 1072,
+   "TP": 457,
+   "TN": 514,
+   "FP": 22,
+   "FN": 79
+  },
+  "haiku_verdict_line": {
+   "accuracy": {
+    "value": 89.09,
+    "ci95": [
+     87.22,
+     90.86
+    ]
+   },
+   "precision": {
+    "value": 91.32,
+    "ci95": [
+     89.09,
+     93.55
+    ]
+   },
+   "recall": {
+    "value": 86.38,
+    "ci95": [
+     83.4,
+     89.18
+    ]
+   },
+   "f1": {
+    "value": 88.78,
+    "ci95": [
+     86.81,
+     90.67
+    ]
+   },
+   "contradicted_not_verified": {
+    "value": 91.79,
+    "ci95": [
+     89.37,
+     94.03
+    ]
+   },
+   "n": 1072,
+   "TP": 463,
+   "TN": 492,
+   "FP": 44,
+   "FN": 73
+  },
+  "gptoss_verdict_line_same_sources": {
+   "accuracy": {
+    "value": 90.28,
+    "ci95": [
+     86.96,
+     93.33
+    ]
+   },
+   "precision": {
+    "value": 95.56,
+    "ci95": [
+     92.09,
+     98.52
+    ]
+   },
+   "recall": {
+    "value": 83.77,
+    "ci95": [
+     77.71,
+     89.38
+    ]
+   },
+   "f1": {
+    "value": 89.27,
+    "ci95": [
+     85.4,
+     92.78
+    ]
+   },
+   "contradicted_not_verified": {
+    "value": 96.36,
+    "ci95": [
+     93.29,
+     98.81
+    ]
+   },
+   "n": 319,
+   "TP": 129,
+   "TN": 159,
+   "FP": 6,
+   "FN": 25
+  },
+  "haiku_verdict_line_same_sources": {
+   "accuracy": {
+    "value": 88.71,
+    "ci95": [
+     85.27,
+     91.99
+    ]
+   },
+   "precision": {
+    "value": 94.03,
+    "ci95": [
+     90.07,
+     97.64
+    ]
+   },
+   "recall": {
+    "value": 81.82,
+    "ci95": [
+     75.64,
+     87.74
+    ]
+   },
+   "f1": {
+    "value": 87.5,
+    "ci95": [
+     83.39,
+     91.33
+    ]
+   },
+   "contradicted_not_verified": {
+    "value": 95.15,
+    "ci95": [
+     91.62,
+     98.16
+    ]
+   },
+   "n": 319,
+   "TP": 126,
+   "TN": 157,
+   "FP": 8,
+   "FN": 28
+  },
+  "gptoss_on_haiku_prompts": {
+   "accuracy": {
+    "value": 90.3,
+    "ci95": [
+     88.53,
+     91.98
+    ]
+   },
+   "precision": {
+    "value": 94.81,
+    "ci95": [
+     92.87,
+     96.65
+    ]
+   },
+   "recall": {
+    "value": 85.26,
+    "ci95": [
+     82.28,
+     88.25
+    ]
+   },
+   "f1": {
+    "value": 89.78,
+    "ci95": [
+     87.77,
+     91.68
+    ]
+   },
+   "contradicted_not_verified": {
+    "value": 95.34,
+    "ci95": [
+     93.47,
+     97.01
+    ]
+   },
+   "n": 1072,
+   "TP": 457,
+   "TN": 511,
+   "FP": 25,
+   "FN": 79
+  },
+  "haiku_on_own_prompts": {
+   "accuracy": {
+    "value": 89.09,
+    "ci95": [
+     87.22,
+     90.95
+    ]
+   },
+   "precision": {
+    "value": 91.32,
+    "ci95": [
+     88.98,
+     93.52
+    ]
+   },
+   "recall": {
+    "value": 86.38,
+    "ci95": [
+     83.4,
+     89.18
+    ]
+   },
+   "f1": {
+    "value": 88.78,
+    "ci95": [
+     86.77,
+     90.72
+    ]
+   },
+   "contradicted_not_verified": {
+    "value": 91.79,
+    "ci95": [
+     89.37,
+     94.03
+    ]
+   },
+   "n": 1072,
+   "TP": 463,
+   "TN": 492,
+   "FP": 44,
+   "FN": 73
+  },
+  "nli_sys_any_entail": {
+   "accuracy": {
+    "value": 68.0,
+    "ci95": [
+     65.58,
+     70.34
+    ]
+   },
+   "precision": {
+    "value": 65.44,
+    "ci95": [
+     63.18,
+     67.8
+    ]
+   },
+   "recall": {
+    "value": 76.31,
+    "ci95": [
+     72.57,
+     79.85
+    ]
+   },
+   "f1": {
+    "value": 70.46,
+    "ci95": [
+     68.19,
+     72.64
+    ]
+   },
+   "contradicted_not_verified": {
+    "value": 59.7,
+    "ci95": [
+     55.6,
+     63.81
+    ]
+   },
+   "n": 1072,
+   "TP": 409,
+   "TN": 320,
+   "FP": 216,
+   "FN": 127
+  },
+  "nli_sys_max_prob": {
+   "accuracy": {
+    "value": 67.72,
+    "ci95": [
+     65.49,
+     69.96
+    ]
+   },
+   "precision": {
+    "value": 80.84,
+    "ci95": [
+     77.07,
+     84.56
+    ]
+   },
+   "recall": {
+    "value": 46.46,
+    "ci95": [
+     42.35,
+     50.56
+    ]
+   },
+   "f1": {
+    "value": 59.0,
+    "ci95": [
+     55.21,
+     62.63
+    ]
+   },
+   "contradicted_not_verified": {
+    "value": 88.99,
+    "ci95": [
+     86.19,
+     91.6
+    ]
+   },
+   "n": 1072,
+   "TP": 249,
+   "TN": 477,
+   "FP": 59,
+   "FN": 287
+  },
+  "nli_oracle_any_entail": {
+   "accuracy": {
+    "value": 78.54,
+    "ci95": [
+     76.4,
+     80.69
+    ]
+   },
+   "precision": {
+    "value": 91.35,
+    "ci95": [
+     88.74,
+     93.93
+    ]
+   },
+   "recall": {
+    "value": 63.06,
+    "ci95": [
+     58.96,
+     67.16
+    ]
+   },
+   "f1": {
+    "value": 74.61,
+    "ci95": [
+     71.49,
+     77.55
+    ]
+   },
+   "contradicted_not_verified": {
+    "value": 94.03,
+    "ci95": [
+     91.98,
+     95.9
+    ]
+   },
+   "n": 1072,
+   "TP": 338,
+   "TN": 504,
+   "FP": 32,
+   "FN": 198
+  },
+  "nli_oracle_max_prob": {
+   "accuracy": {
+    "value": 86.19,
+    "ci95": [
+     84.24,
+     88.15
+    ]
+   },
+   "precision": {
+    "value": 88.8,
+    "ci95": [
+     86.36,
+     91.23
+    ]
+   },
+   "recall": {
+    "value": 82.84,
+    "ci95": [
+     79.66,
+     85.82
+    ]
+   },
+   "f1": {
+    "value": 85.71,
+    "ci95": [
+     83.58,
+     87.79
+    ]
+   },
+   "contradicted_not_verified": {
+    "value": 89.55,
+    "ci95": [
+     86.94,
+     91.98
+    ]
+   },
+   "n": 1072,
+   "TP": 444,
+   "TN": 480,
+   "FP": 56,
+   "FN": 92
+  },
+  "simple_rag": {
+   "accuracy": {
+    "value": 88.34,
+    "ci95": [
+     86.38,
+     90.21
+    ]
+   },
+   "precision": {
+    "value": 91.35,
+    "ci95": [
+     89.0,
+     93.57
+    ]
+   },
+   "recall": {
+    "value": 84.7,
+    "ci95": [
+     81.53,
+     87.69
+    ]
+   },
+   "f1": {
+    "value": 87.9,
+    "ci95": [
+     85.8,
+     89.89
+    ]
+   },
+   "contradicted_not_verified": {
+    "value": 91.98,
+    "ci95": [
+     89.55,
+     94.22
+    ]
+   },
+   "n": 1072,
+   "TP": 454,
+   "TN": 493,
+   "FP": 43,
+   "FN": 82
+  },
+  "system_main_on_simple_rag_scorable": {
+   "accuracy": {
+    "value": 89.18,
+    "ci95": [
+     87.41,
+     90.95
+    ]
+   },
+   "precision": {
+    "value": 96.26,
+    "ci95": [
+     94.51,
+     97.86
+    ]
+   },
+   "recall": {
+    "value": 81.53,
+    "ci95": [
+     78.36,
+     84.7
+    ]
+   },
+   "f1": {
+    "value": 88.28,
+    "ci95": [
+     86.15,
+     90.33
+    ]
+   },
+   "contradicted_not_verified": {
+    "value": 96.83,
+    "ci95": [
+     95.34,
+     98.13
+    ]
+   },
+   "n": 1072,
+   "TP": 437,
+   "TN": 519,
+   "FP": 17,
+   "FN": 99
+  }
+ },
+ "comparisons": [
+  {
+   "comparison": "main run vs rerun (same system)",
+   "claims": 1072,
+   "pairs": 536,
+   "accuracy_a": 89.18,
+   "accuracy_b": 89.55,
+   "diff_points": -0.37,
+   "diff_ci95": [
+    -1.31,
+    0.56
+   ],
+   "p_pair_permutation": 0.5607,
+   "only_a_correct": 11,
+   "only_b_correct": 15,
+   "p_mcnemar_exact_claims_independent": 0.5572,
+   "note": ""
+  },
+  {
+   "comparison": "rerun: full system vs evidence verdict without post-processing",
+   "claims": 1072,
+   "pairs": 536,
+   "accuracy_a": 89.55,
+   "accuracy_b": 90.58,
+   "diff_points": -1.03,
+   "diff_ci95": [
+    -1.77,
+    -0.37
+   ],
+   "p_pair_permutation": 0.0036,
+   "only_a_correct": 3,
+   "only_b_correct": 14,
+   "p_mcnemar_exact_claims_independent": 0.0127,
+   "note": "same stored model answers; only the post-generation checks differ"
+  },
+  {
+   "comparison": "full system (main) vs same model without evidence",
+   "claims": 1066,
+   "pairs": 536,
+   "accuracy_a": 89.12,
+   "accuracy_b": 54.88,
+   "diff_points": 34.24,
+   "diff_ci95": [
+    31.87,
+    36.53
+   ],
+   "p_pair_permutation": 0.0001,
+   "only_a_correct": 390,
+   "only_b_correct": 25,
+   "p_mcnemar_exact_claims_independent": 0.0,
+   "note": "differs in prompt, evidence, decision policy and post-processing, not retrieval alone"
+  },
+  {
+   "comparison": "gpt-oss-120b vs Claude Haiku 4.5, verdict line, same parser",
+   "claims": 1072,
+   "pairs": 536,
+   "accuracy_a": 90.58,
+   "accuracy_b": 89.09,
+   "diff_points": 1.49,
+   "diff_ci95": [
+    0.0,
+    3.08
+   ],
+   "p_pair_permutation": 0.077,
+   "only_a_correct": 44,
+   "only_b_correct": 28,
+   "p_mcnemar_exact_claims_independent": 0.0764,
+   "note": "Haiku answers are from the 7 Sep 2026 batch"
+  },
+  {
+   "comparison": "gpt-oss-120b vs Claude Haiku 4.5, claims with the same retrieved sources",
+   "claims": 319,
+   "pairs": 185,
+   "accuracy_a": 90.28,
+   "accuracy_b": 88.71,
+   "diff_points": 1.57,
+   "diff_ci95": [
+    -1.25,
+    4.42
+   ],
+   "p_pair_permutation": 0.3835,
+   "only_a_correct": 13,
+   "only_b_correct": 8,
+   "p_mcnemar_exact_claims_independent": 0.3833,
+   "note": "same set of source links; the prompt template still differs"
+  },
+  {
+   "comparison": "CONTROLLED gpt-oss-120b vs Claude Haiku 4.5, byte-identical prompts",
+   "claims": 1072,
+   "pairs": 536,
+   "accuracy_a": 90.3,
+   "accuracy_b": 89.09,
+   "diff_points": 1.21,
+   "diff_ci95": [
+    -0.37,
+    2.8
+   ],
+   "p_pair_permutation": 0.1581,
+   "only_a_correct": 43,
+   "only_b_correct": 30,
+   "p_mcnemar_exact_claims_independent": 0.1597,
+   "note": "gpt-oss given the exact system and user prompts Haiku received on 7 Sep; same parser"
+  },
+  {
+   "comparison": "gpt-oss-120b: Sep 7 prompts vs today's prompts (same model, verdict line)",
+   "claims": 1072,
+   "pairs": 536,
+   "accuracy_a": 90.3,
+   "accuracy_b": 90.58,
+   "diff_points": -0.28,
+   "diff_ci95": [
+    -1.31,
+    0.65
+   ],
+   "p_pair_permutation": 0.7072,
+   "only_a_correct": 14,
+   "only_b_correct": 17,
+   "p_mcnemar_exact_claims_independent": 0.7201,
+   "note": "effect of the prompt template and retrieval changes since 7 Sep"
+  },
+  {
+   "comparison": "full system (main) vs NLI sys_any_entail",
+   "claims": 1072,
+   "pairs": 536,
+   "accuracy_a": 89.18,
+   "accuracy_b": 68.0,
+   "diff_points": 21.18,
+   "diff_ci95": [
+    18.47,
+    23.79
+   ],
+   "p_pair_permutation": 0.0001,
+   "only_a_correct": 275,
+   "only_b_correct": 48,
+   "p_mcnemar_exact_claims_independent": 0.0,
+   "note": "mDeBERTa-v3 XNLI, no fine-tuning; any_entail is the pre-declared primary rule"
+  },
+  {
+   "comparison": "full system (main) vs NLI oracle_max_prob",
+   "claims": 1072,
+   "pairs": 536,
+   "accuracy_a": 89.18,
+   "accuracy_b": 86.19,
+   "diff_points": 2.99,
+   "diff_ci95": [
+    0.75,
+    5.22
+   ],
+   "p_pair_permutation": 0.0125,
+   "only_a_correct": 103,
+   "only_b_correct": 71,
+   "p_mcnemar_exact_claims_independent": 0.0185,
+   "note": "mDeBERTa-v3 XNLI, no fine-tuning; any_entail is the pre-declared primary rule"
+  },
+  {
+   "comparison": "full system (main) vs simple RAG (same model, same evidence, generic prompt)",
+   "claims": 1072,
+   "pairs": 536,
+   "accuracy_a": 89.18,
+   "accuracy_b": 88.34,
+   "diff_points": 0.84,
+   "diff_ci95": [
+    -0.56,
+    2.33
+   ],
+   "p_pair_permutation": 0.3257,
+   "only_a_correct": 41,
+   "only_b_correct": 32,
+   "p_mcnemar_exact_claims_independent": 0.3492,
+   "note": "simple RAG: three-way generic prompt, no policy or checks"
+  },
+  {
+   "comparison": "evidence verdict without post-processing (rerun) vs simple RAG",
+   "claims": 1072,
+   "pairs": 536,
+   "accuracy_a": 90.58,
+   "accuracy_b": 88.34,
+   "diff_points": 2.24,
+   "diff_ci95": [
+    0.84,
+    3.64
+   ],
+   "p_pair_permutation": 0.0019,
+   "only_a_correct": 41,
+   "only_b_correct": 17,
+   "p_mcnemar_exact_claims_independent": 0.0022,
+   "note": "isolates the system prompt from the post-generation checks"
+  }
+ ],
+ "closedbook_excluded": [
+  {
+   "pair_id": 23,
+   "side": "supported"
+  },
+  {
+   "pair_id": 79,
+   "side": "contradicted"
+  },
+  {
+   "pair_id": 313,
+   "side": "contradicted"
+  },
+  {
+   "pair_id": 505,
+   "side": "supported"
+  },
+  {
+   "pair_id": 578,
+   "side": "supported"
+  },
+  {
+   "pair_id": 604,
+   "side": "contradicted"
+  }
+ ],
+ "prompt_parity": {
+  "identical": 2,
+  "of": 1072
+ },
+ "source_parity": {
+  "same_source_set": 319,
+  "same_top_source": 983,
+  "of": 1072
+ },
+ "controlled": {
+  "errors": 0,
+  "settings": {
+   "date": "2026-10-10 19:05:20.504459",
+   "model": "openai/gpt-oss-120b",
+   "input": "Haiku 7 Sep 2026 prompts, byte-identical",
+   "temperature": 0.08,
+   "top_p": 0.85,
+   "max_tokens": 2000,
+   "tokens_this_session": [
+    2751336,
+    606735
+   ],
+   "final": true
+  }
+ }
+}

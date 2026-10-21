@@ -1,0 +1,205 @@
+{
+ "created": "2026-10-10 18:49:54.800846",
+ "knowledge_base": "vectors_sbert_evalfreeze.db",
+ "kb_articles": 8917,
+ "queries": 1072,
+ "queries_without_gold": 0,
+ "weights": "unchanged from the development study",
+ "caveat": "V3 claims are written from their source posts; wording is close to the source",
+ "results": {
+  "all": [
+   {
+    "retriever": "TF-IDF",
+    "n": 1072,
+    "MRR": 0.8363,
+    "median_rank": 1,
+    "R@1": 77.71,
+    "R@5": 91.14,
+    "R@8": 93.1,
+    "R@20": 95.9
+   },
+   {
+    "retriever": "AraBERT raw",
+    "n": 1072,
+    "MRR": 0.3623,
+    "median_rank": 32,
+    "R@1": 32.09,
+    "R@5": 39.93,
+    "R@8": 43.47,
+    "R@20": 47.48
+   },
+   {
+    "retriever": "Arabic SBERT",
+    "n": 1072,
+    "MRR": 0.6595,
+    "median_rank": 1,
+    "R@1": 58.12,
+    "R@5": 75.56,
+    "R@8": 80.04,
+    "R@20": 85.17
+   },
+   {
+    "retriever": "old hybrid 0.8 AraBERT + 0.2 Jaccard (raw sum)",
+    "n": 1072,
+    "MRR": 0.5515,
+    "median_rank": 1,
+    "R@1": 50.47,
+    "R@5": 60.54,
+    "R@8": 63.71,
+    "R@20": 66.6
+   },
+   {
+    "retriever": "minmax 0.5 SBERT + 0.5 TF-IDF (deployed)",
+    "n": 1072,
+    "MRR": 0.8338,
+    "median_rank": 1,
+    "R@1": 76.59,
+    "R@5": 92.54,
+    "R@8": 94.68,
+    "R@20": 97.01
+   },
+   {
+    "retriever": "minmax 0.3 SBERT + 0.7 TF-IDF (alternative considered)",
+    "n": 1072,
+    "MRR": 0.8367,
+    "median_rank": 1,
+    "R@1": 77.24,
+    "R@5": 92.16,
+    "R@8": 94.03,
+    "R@20": 96.46
+   }
+  ],
+  "supported": [
+   {
+    "retriever": "TF-IDF",
+    "n": 536,
+    "MRR": 0.8678,
+    "median_rank": 1,
+    "R@1": 81.16,
+    "R@5": 94.03,
+    "R@8": 95.9,
+    "R@20": 97.57
+   },
+   {
+    "retriever": "AraBERT raw",
+    "n": 536,
+    "MRR": 0.3878,
+    "median_rank": 24,
+    "R@1": 34.7,
+    "R@5": 43.47,
+    "R@8": 45.34,
+    "R@20": 49.25
+   },
+   {
+    "retriever": "Arabic SBERT",
+    "n": 536,
+    "MRR": 0.7119,
+    "median_rank": 1,
+    "R@1": 63.06,
+    "R@5": 81.53,
+    "R@8": 86.19,
+    "R@20": 90.86
+   },
+   {
+    "retriever": "old hybrid 0.8 AraBERT + 0.2 Jaccard (raw sum)",
+    "n": 536,
+    "MRR": 0.5728,
+    "median_rank": 1,
+    "R@1": 52.24,
+    "R@5": 62.87,
+    "R@8": 66.6,
+    "R@20": 69.59
+   },
+   {
+    "retriever": "minmax 0.5 SBERT + 0.5 TF-IDF (deployed)",
+    "n": 536,
+    "MRR": 0.862,
+    "median_rank": 1,
+    "R@1": 79.66,
+    "R@5": 95.34,
+    "R@8": 97.2,
+    "R@20": 98.13
+   },
+   {
+    "retriever": "minmax 0.3 SBERT + 0.7 TF-IDF (alternative considered)",
+    "n": 536,
+    "MRR": 0.8654,
+    "median_rank": 1,
+    "R@1": 80.22,
+    "R@5": 94.78,
+    "R@8": 96.64,
+    "R@20": 97.95
+   }
+  ],
+  "contradicted": [
+   {
+    "retriever": "TF-IDF",
+    "n": 536,
+    "MRR": 0.8048,
+    "median_rank": 1,
+    "R@1": 74.25,
+    "R@5": 88.25,
+    "R@8": 90.3,
+    "R@20": 94.22
+   },
+   {
+    "retriever": "AraBERT raw",
+    "n": 536,
+    "MRR": 0.3368,
+    "median_rank": 43,
+    "R@1": 29.48,
+    "R@5": 36.38,
+    "R@8": 41.6,
+    "R@20": 45.71
+   },
+   {
+    "retriever": "Arabic SBERT",
+    "n": 536,
+    "MRR": 0.6071,
+    "median_rank": 1,
+    "R@1": 53.17,
+    "R@5": 69.59,
+    "R@8": 73.88,
+    "R@20": 79.48
+   },
+   {
+    "retriever": "old hybrid 0.8 AraBERT + 0.2 Jaccard (raw sum)",
+    "n": 536,
+    "MRR": 0.5302,
+    "median_rank": 2,
+    "R@1": 48.69,
+    "R@5": 58.21,
+    "R@8": 60.82,
+    "R@20": 63.62
+   },
+   {
+    "retriever": "minmax 0.5 SBERT + 0.5 TF-IDF (deployed)",
+    "n": 536,
+    "MRR": 0.8057,
+    "median_rank": 1,
+    "R@1": 73.51,
+    "R@5": 89.74,
+    "R@8": 92.16,
+    "R@20": 95.9
+   },
+   {
+    "retriever": "minmax 0.3 SBERT + 0.7 TF-IDF (alternative considered)",
+    "n": 536,
+    "MRR": 0.808,
+    "median_rank": 1,
+    "R@1": 74.25,
+    "R@5": 89.55,
+    "R@8": 91.42,
+    "R@20": 94.96
+   }
+  ]
+ },
+ "system_passages": {
+  "source_in_passages": 1006,
+  "of": 1072,
+  "pct": 93.84,
+  "source_first": 790,
+  "note": "passages given to the model by the deployed pipeline; their order is the pipeline's, after re-ranking"
+ },
+ "runtime_seconds": 240.4
+}

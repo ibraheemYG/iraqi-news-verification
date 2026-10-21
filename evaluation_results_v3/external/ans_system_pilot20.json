@@ -1,0 +1,259 @@
+{
+ "metadata": {
+  "date": "2026-10-13 15:46:10.636701",
+  "dataset": "ans",
+  "method": "system",
+  "pilot": 20,
+  "tokens_this_session": [
+   13164,
+   7116
+  ],
+  "final": true
+ },
+ "per_item": [
+  {
+   "id": "ans-65",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "answer": "[removed: external dataset text]",
+   "error": null,
+   "pred_prompt": 0,
+   "pred": 0,
+   "consistency": null
+  },
+  {
+   "id": "ans-2",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "answer": "[removed: external dataset text]",
+   "error": null,
+   "pred_prompt": 0,
+   "pred": 0,
+   "consistency": null
+  },
+  {
+   "id": "ans-98",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "answer": "[removed: external dataset text]",
+   "error": null,
+   "pred_prompt": 1,
+   "pred": 1,
+   "consistency": {
+    "best_sim": 0.9583,
+    "consistent": true,
+    "conflicts": []
+   }
+  },
+  {
+   "id": "ans-9",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "answer": "[removed: external dataset text]",
+   "error": null,
+   "pred_prompt": 0,
+   "pred": 0,
+   "consistency": null
+  },
+  {
+   "id": "ans-113",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "answer": "[removed: external dataset text]",
+   "error": null,
+   "pred_prompt": 1,
+   "pred": 1,
+   "consistency": {
+    "best_sim": 0.8341,
+    "consistent": true,
+    "conflicts": []
+   }
+  },
+  {
+   "id": "ans-369",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "answer": "[removed: external dataset text]",
+   "error": null,
+   "pred_prompt": 0,
+   "pred": 0,
+   "consistency": null
+  },
+  {
+   "id": "ans-143",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "answer": "[removed: external dataset text]",
+   "error": null,
+   "pred_prompt": 0,
+   "pred": 0,
+   "consistency": null
+  },
+  {
+   "id": "ans-202",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "answer": "[removed: external dataset text]",
+   "error": null,
+   "pred_prompt": 0,
+   "pred": 0,
+   "consistency": null
+  },
+  {
+   "id": "ans-95",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "answer": "[removed: external dataset text]",
+   "error": null,
+   "pred_prompt": 0,
+   "pred": 0,
+   "consistency": null
+  },
+  {
+   "id": "ans-124",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "answer": "[removed: external dataset text]",
+   "error": null,
+   "pred_prompt": 0,
+   "pred": 0,
+   "consistency": null
+  },
+  {
+   "id": "ans-169",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "answer": "[removed: external dataset text]",
+   "error": null,
+   "pred_prompt": 1,
+   "pred": 1,
+   "consistency": {
+    "best_sim": 0.9512,
+    "consistent": true,
+    "conflicts": []
+   }
+  },
+  {
+   "id": "ans-92",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "answer": "[removed: external dataset text]",
+   "error": null,
+   "pred_prompt": 0,
+   "pred": 0,
+   "consistency": null
+  },
+  {
+   "id": "ans-209",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "answer": "[removed: external dataset text]",
+   "error": null,
+   "pred_prompt": 1,
+   "pred": 1,
+   "consistency": {
+    "best_sim": 0.8845,
+    "consistent": true,
+    "conflicts": []
+   }
+  },
+  {
+   "id": "ans-138",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "answer": "[removed: external dataset text]",
+   "error": null,
+   "pred_prompt": 0,
+   "pred": 0,
+   "consistency": null
+  },
+  {
+   "id": "ans-302",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "answer": "[removed: external dataset text]",
+   "error": null,
+   "pred_prompt": 1,
+   "pred": 1,
+   "consistency": {
+    "best_sim": 0.923,
+    "consistent": true,
+    "conflicts": []
+   }
+  },
+  {
+   "id": "ans-321",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "answer": "[removed: external dataset text]",
+   "error": null,
+   "pred_prompt": 0,
+   "pred": 0,
+   "consistency": null
+  },
+  {
+   "id": "ans-64",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "answer": "[removed: external dataset text]",
+   "error": null,
+   "pred_prompt": 0,
+   "pred": 0,
+   "consistency": null
+  },
+  {
+   "id": "ans-28",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "answer": "[removed: external dataset text]",
+   "error": null,
+   "pred_prompt": 0,
+   "pred": 0,
+   "consistency": null
+  },
+  {
+   "id": "ans-54",
+   "label": 0,
+   "orig_label": "disagree",
+   "claim": "[removed: external dataset text]",
+   "answer": "[removed: external dataset text]",
+   "error": null,
+   "pred_prompt": 0,
+   "pred": 0,
+   "consistency": null
+  },
+  {
+   "id": "ans-89",
+   "label": 1,
+   "orig_label": "agree",
+   "claim": "[removed: external dataset text]",
+   "answer": "[removed: external dataset text]",
+   "error": null,
+   "pred_prompt": 1,
+   "pred": 1,
+   "consistency": {
+    "best_sim": 0.9419,
+    "consistent": true,
+    "conflicts": []
+   }
+  }
+ ]
+}

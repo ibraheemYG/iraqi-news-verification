@@ -1,0 +1,82 @@
+{
+ "created": "2026-10-10 16:51:00.642795",
+ "pinned_clock": "2026-09-07 04:39:00.249417",
+ "results": {
+  "full": {
+   "scored": 1072,
+   "TP": 443,
+   "TN": 517,
+   "FP": 19,
+   "FN": 93,
+   "accuracy": 89.55,
+   "precision": 95.89,
+   "recall": 82.65,
+   "f1": 88.78,
+   "false_claim_detection": 96.46
+  },
+  "full_matches_capture": 1072,
+  "no_grounding": {
+   "scored": 1072,
+   "TP": 443,
+   "TN": 517,
+   "FP": 19,
+   "FN": 93,
+   "accuracy": 89.55,
+   "precision": 95.89,
+   "recall": 82.65,
+   "f1": 88.78,
+   "false_claim_detection": 96.46
+  },
+  "no_consistency": {
+   "scored": 1072,
+   "TP": 457,
+   "TN": 514,
+   "FP": 22,
+   "FN": 79,
+   "accuracy": 90.58,
+   "precision": 95.41,
+   "recall": 85.26,
+   "f1": 90.05,
+   "false_claim_detection": 95.9
+  },
+  "llm_only": {
+   "scored": 1072,
+   "TP": 457,
+   "TN": 514,
+   "FP": 22,
+   "FN": 79,
+   "accuracy": 90.58,
+   "precision": 95.41,
+   "recall": 85.26,
+   "f1": 90.05,
+   "false_claim_detection": 95.9
+  },
+  "retrieval_only_at_0.40": {
+   "scored": 1072,
+   "TP": 533,
+   "TN": 19,
+   "FP": 517,
+   "FN": 3,
+   "accuracy": 51.49,
+   "precision": 50.76,
+   "recall": 99.44,
+   "f1": 67.21,
+   "false_claim_detection": 3.54
+  },
+  "retrieval_only_best_threshold": {
+   "scored": 1072,
+   "TP": 463,
+   "TN": 203,
+   "FP": 333,
+   "FN": 73,
+   "accuracy": 62.13,
+   "precision": 58.17,
+   "recall": 86.38,
+   "f1": 69.52,
+   "false_claim_detection": 37.87,
+   "threshold": 0.66,
+   "note": "threshold chosen on these claims: an upper bound"
+  },
+  "retrieval_pairs_where_contradicted_scores_at_least_supported": 38
+ }
+}

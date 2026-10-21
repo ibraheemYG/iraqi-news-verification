@@ -1,0 +1,523 @@
+{
+ "method": "Items that share evidence or a claim are not independent: in ANS several\nclaims are written from one headline, in AraStance one claim comes with\nseveral articles. Intervals and paired tests therefore resample or permute\nwhole clusters (ANS: the headline s1; AraStance: the claim), 10,000 draws,\nseed 2026.",
+ "datasets": {
+  "ans": {
+   "items_scored_by_all": 379,
+   "unscored": {
+    "system": 0,
+    "simple": 0,
+    "nli": 0,
+    "system_v2": 0
+   },
+   "primary_items": 379,
+   "methods": {
+    "system:pred": {
+     "n": 379,
+     "TP": 113,
+     "TN": 245,
+     "FP": 4,
+     "FN": 17,
+     "accuracy": 94.46,
+     "precision": 96.58,
+     "recall": 86.92,
+     "f1": 91.5,
+     "label": "النظام (مع فحص الاتساق)",
+     "accuracy_ci95": [
+      92.17,
+      96.58
+     ],
+     "contradicted_wrongly_verified": 4,
+     "contradicted_total": 242,
+     "by_orig_label": {
+      "agree": {
+       "n": 130,
+       "verified": 113
+      },
+      "disagree": {
+       "n": 242,
+       "verified": 4
+      },
+      "other": {
+       "n": 7,
+       "verified": 0
+      }
+     }
+    },
+    "system:pred_prompt": {
+     "n": 379,
+     "TP": 113,
+     "TN": 245,
+     "FP": 4,
+     "FN": 17,
+     "accuracy": 94.46,
+     "precision": 96.58,
+     "recall": 86.92,
+     "f1": 91.5,
+     "label": "النظام دون فحص الاتساق",
+     "accuracy_ci95": [
+      92.15,
+      96.61
+     ],
+     "contradicted_wrongly_verified": 4,
+     "contradicted_total": 242,
+     "by_orig_label": {
+      "agree": {
+       "n": 130,
+       "verified": 113
+      },
+      "disagree": {
+       "n": 242,
+       "verified": 4
+      },
+      "other": {
+       "n": 7,
+       "verified": 0
+      }
+     }
+    },
+    "simple:pred": {
+     "n": 379,
+     "TP": 114,
+     "TN": 242,
+     "FP": 7,
+     "FN": 16,
+     "accuracy": 93.93,
+     "precision": 94.21,
+     "recall": 87.69,
+     "f1": 90.84,
+     "label": "RAG بسيط",
+     "accuracy_ci95": [
+      91.53,
+      96.16
+     ],
+     "contradicted_wrongly_verified": 7,
+     "contradicted_total": 242,
+     "by_orig_label": {
+      "agree": {
+       "n": 130,
+       "verified": 114
+      },
+      "disagree": {
+       "n": 242,
+       "verified": 7
+      },
+      "other": {
+       "n": 7,
+       "verified": 0
+      }
+     }
+    },
+    "nli:pred_any_entail": {
+     "n": 379,
+     "TP": 105,
+     "TN": 229,
+     "FP": 20,
+     "FN": 25,
+     "accuracy": 88.13,
+     "precision": 84.0,
+     "recall": 80.77,
+     "f1": 82.35,
+     "label": "NLI، القاعدة الأساسية",
+     "accuracy_ci95": [
+      84.66,
+      91.56
+     ],
+     "contradicted_wrongly_verified": 20,
+     "contradicted_total": 242,
+     "by_orig_label": {
+      "agree": {
+       "n": 130,
+       "verified": 105
+      },
+      "disagree": {
+       "n": 242,
+       "verified": 20
+      },
+      "other": {
+       "n": 7,
+       "verified": 0
+      }
+     }
+    },
+    "nli:pred_max_prob": {
+     "n": 379,
+     "TP": 123,
+     "TN": 216,
+     "FP": 33,
+     "FN": 7,
+     "accuracy": 89.45,
+     "precision": 78.85,
+     "recall": 94.62,
+     "f1": 86.01,
+     "label": "NLI، القاعدة الثانوية",
+     "accuracy_ci95": [
+      86.09,
+      92.53
+     ],
+     "contradicted_wrongly_verified": 32,
+     "contradicted_total": 242,
+     "by_orig_label": {
+      "agree": {
+       "n": 130,
+       "verified": 123
+      },
+      "disagree": {
+       "n": 242,
+       "verified": 32
+      },
+      "other": {
+       "n": 7,
+       "verified": 1
+      }
+     }
+    },
+    "system_v2:pred": {
+     "n": 379,
+     "TP": 108,
+     "TN": 244,
+     "FP": 5,
+     "FN": 22,
+     "accuracy": 92.88,
+     "precision": 95.58,
+     "recall": 83.08,
+     "f1": 88.89,
+     "label": "النظام v2 (قاعدة النقل وحكم ثلاثي)",
+     "accuracy_ci95": [
+      90.27,
+      95.26
+     ],
+     "contradicted_wrongly_verified": 5,
+     "contradicted_total": 242,
+     "by_orig_label": {
+      "agree": {
+       "n": 130,
+       "verified": 108
+      },
+      "disagree": {
+       "n": 242,
+       "verified": 5
+      },
+      "other": {
+       "n": 7,
+       "verified": 0
+      }
+     }
+    }
+   },
+   "paired": {
+    "system_v2 vs system": {
+     "n": 379,
+     "clusters": 276,
+     "diff": -1.58,
+     "ci95": [
+      -3.55,
+      0.27
+     ],
+     "p": 0.1684
+    },
+    "system vs simple:pred": {
+     "n": 379,
+     "clusters": 276,
+     "diff": 0.53,
+     "ci95": [
+      -1.05,
+      2.14
+     ],
+     "p": 0.7564
+    },
+    "system vs nli:pred_any_entail": {
+     "n": 379,
+     "clusters": 276,
+     "diff": 6.33,
+     "ci95": [
+      2.94,
+      9.7
+     ],
+     "p": 0.0004
+    }
+   },
+   "v2_three_way": {
+    "agree": {
+     "supported": 108,
+     "contradicted": 4,
+     "unconfirmed": 18
+    },
+    "disagree": {
+     "supported": 5,
+     "contradicted": 146,
+     "unconfirmed": 91
+    },
+    "other": {
+     "supported": 0,
+     "contradicted": 0,
+     "unconfirmed": 7
+    }
+   }
+  },
+  "arastance": {
+   "items_scored_by_all": 646,
+   "unscored": {
+    "system": 0,
+    "simple": 0,
+    "nli": 0,
+    "system_v2": 0
+   },
+   "primary_items": 288,
+   "methods": {
+    "system:pred": {
+     "n": 288,
+     "TP": 82,
+     "TN": 120,
+     "FP": 14,
+     "FN": 72,
+     "accuracy": 70.14,
+     "precision": 85.42,
+     "recall": 53.25,
+     "f1": 65.6,
+     "label": "النظام (مع فحص الاتساق)",
+     "accuracy_ci95": [
+      62.14,
+      78.23
+     ],
+     "contradicted_wrongly_verified": 9,
+     "contradicted_total": 64,
+     "by_orig_label": {
+      "Agree": {
+       "n": 154,
+       "verified": 82
+      },
+      "Disagree": {
+       "n": 64,
+       "verified": 9
+      },
+      "Discuss": {
+       "n": 70,
+       "verified": 5
+      }
+     },
+     "unrelated_wrongly_verified": 5,
+     "unrelated_total": 358
+    },
+    "system:pred_prompt": {
+     "n": 288,
+     "TP": 82,
+     "TN": 120,
+     "FP": 14,
+     "FN": 72,
+     "accuracy": 70.14,
+     "precision": 85.42,
+     "recall": 53.25,
+     "f1": 65.6,
+     "label": "النظام دون فحص الاتساق",
+     "accuracy_ci95": [
+      62.17,
+      78.09
+     ],
+     "contradicted_wrongly_verified": 9,
+     "contradicted_total": 64,
+     "by_orig_label": {
+      "Agree": {
+       "n": 154,
+       "verified": 82
+      },
+      "Disagree": {
+       "n": 64,
+       "verified": 9
+      },
+      "Discuss": {
+       "n": 70,
+       "verified": 5
+      }
+     },
+     "unrelated_wrongly_verified": 5,
+     "unrelated_total": 358
+    },
+    "simple:pred": {
+     "n": 288,
+     "TP": 82,
+     "TN": 127,
+     "FP": 7,
+     "FN": 72,
+     "accuracy": 72.57,
+     "precision": 92.13,
+     "recall": 53.25,
+     "f1": 67.49,
+     "label": "RAG بسيط",
+     "accuracy_ci95": [
+      64.29,
+      80.63
+     ],
+     "contradicted_wrongly_verified": 4,
+     "contradicted_total": 64,
+     "by_orig_label": {
+      "Agree": {
+       "n": 154,
+       "verified": 82
+      },
+      "Disagree": {
+       "n": 64,
+       "verified": 4
+      },
+      "Discuss": {
+       "n": 70,
+       "verified": 3
+      }
+     },
+     "unrelated_wrongly_verified": 6,
+     "unrelated_total": 358
+    },
+    "nli:pred_any_entail": {
+     "n": 288,
+     "TP": 81,
+     "TN": 94,
+     "FP": 40,
+     "FN": 73,
+     "accuracy": 60.76,
+     "precision": 66.94,
+     "recall": 52.6,
+     "f1": 58.91,
+     "label": "NLI، القاعدة الأساسية",
+     "accuracy_ci95": [
+      53.05,
+      68.21
+     ],
+     "contradicted_wrongly_verified": 29,
+     "contradicted_total": 64,
+     "by_orig_label": {
+      "Agree": {
+       "n": 154,
+       "verified": 81
+      },
+      "Disagree": {
+       "n": 64,
+       "verified": 29
+      },
+      "Discuss": {
+       "n": 70,
+       "verified": 11
+      }
+     },
+     "unrelated_wrongly_verified": 49,
+     "unrelated_total": 358
+    },
+    "nli:pred_max_prob": {
+     "n": 288,
+     "TP": 114,
+     "TN": 65,
+     "FP": 69,
+     "FN": 40,
+     "accuracy": 62.15,
+     "precision": 62.3,
+     "recall": 74.03,
+     "f1": 67.66,
+     "label": "NLI، القاعدة الثانوية",
+     "accuracy_ci95": [
+      53.98,
+      69.83
+     ],
+     "contradicted_wrongly_verified": 40,
+     "contradicted_total": 64,
+     "by_orig_label": {
+      "Agree": {
+       "n": 154,
+       "verified": 114
+      },
+      "Disagree": {
+       "n": 64,
+       "verified": 40
+      },
+      "Discuss": {
+       "n": 70,
+       "verified": 29
+      }
+     },
+     "unrelated_wrongly_verified": 168,
+     "unrelated_total": 358
+    },
+    "system_v2:pred": {
+     "n": 288,
+     "TP": 78,
+     "TN": 125,
+     "FP": 9,
+     "FN": 76,
+     "accuracy": 70.49,
+     "precision": 89.66,
+     "recall": 50.65,
+     "f1": 64.73,
+     "label": "النظام v2 (قاعدة النقل وحكم ثلاثي)",
+     "accuracy_ci95": [
+      62.06,
+      78.59
+     ],
+     "contradicted_wrongly_verified": 5,
+     "contradicted_total": 64,
+     "by_orig_label": {
+      "Agree": {
+       "n": 154,
+       "verified": 78
+      },
+      "Disagree": {
+       "n": 64,
+       "verified": 5
+      },
+      "Discuss": {
+       "n": 70,
+       "verified": 4
+      }
+     },
+     "unrelated_wrongly_verified": 5,
+     "unrelated_total": 358
+    }
+   },
+   "paired": {
+    "system_v2 vs system": {
+     "n": 288,
+     "clusters": 80,
+     "diff": 0.35,
+     "ci95": [
+      -2.55,
+      3.44
+     ],
+     "p": 1.0
+    },
+    "system vs simple:pred": {
+     "n": 288,
+     "clusters": 80,
+     "diff": -2.43,
+     "ci95": [
+      -5.83,
+      1.1
+     ],
+     "p": 0.2556
+    },
+    "system vs nli:pred_any_entail": {
+     "n": 288,
+     "clusters": 80,
+     "diff": 9.38,
+     "ci95": [
+      2.84,
+      16.19
+     ],
+     "p": 0.0116
+    }
+   },
+   "v2_three_way": {
+    "Agree": {
+     "supported": 78,
+     "contradicted": 14,
+     "unconfirmed": 62
+    },
+    "Disagree": {
+     "supported": 5,
+     "contradicted": 38,
+     "unconfirmed": 21
+    },
+    "Discuss": {
+     "supported": 4,
+     "contradicted": 19,
+     "unconfirmed": 47
+    }
+   }
+  }
+ }
+}

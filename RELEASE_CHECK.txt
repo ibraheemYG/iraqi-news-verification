@@ -1,0 +1,4 @@
+files: 86, total 6.9 MB
+copy notes:
+  local paths replaced in tfidf_factorial.py
+scan hits (review each):

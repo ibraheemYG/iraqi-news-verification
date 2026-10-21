@@ -1,0 +1,108 @@
+{
+ "dataset": {
+  "total": 5203,
+  "real": 3642,
+  "fake": 1561
+ },
+ "L0_structural_selfmatch": {
+  "description": "evaluate_system.py and ablation_study.py use ALL real articles as both KB and test",
+  "affected_records": 3642,
+  "affected_pct": 70.0,
+  "affected_files": [
+   "evaluation_results/summary_report.txt",
+   "evaluation_results/ablation_results.json"
+  ],
+  "verdict": "INVALID -- results completely unreliable due to self-match"
+ },
+ "L2_synthetic_negatives": {
+  "description": "All fake articles are AI-generated, not real fake news",
+  "ai_generated_count": 1561,
+  "ai_generated_pct": 100.0,
+  "fake_with_url": 0,
+  "source_distribution": {
+   "ai_generated": 1561
+  },
+  "verdict": "MISLEADING -- system detects AI text, not fake news; Precision=100% is an artifact"
+ },
+ "L1_heldout_near_duplicate": {
+  "description": "heldout split may have near-duplicates between KB and test real articles",
+  "kb_size": 2913,
+  "test_real_size": 729,
+  "test_fake_size": 1561,
+  "duplicate_title_groups_split": 12,
+  "real_sim_distribution": {
+   "real_sim_gte_70": {
+    "count": 729,
+    "pct": 100.0
+   },
+   "real_sim_gte_75": {
+    "count": 725,
+    "pct": 99.45
+   },
+   "real_sim_gte_80": {
+    "count": 720,
+    "pct": 98.77
+   },
+   "real_sim_gte_85": {
+    "count": 662,
+    "pct": 90.81
+   },
+   "real_sim_gte_90": {
+    "count": 295,
+    "pct": 40.47
+   },
+   "real_sim_gte_95": {
+    "count": 56,
+    "pct": 7.68
+   },
+   "real_sim_gte_99": {
+    "count": 21,
+    "pct": 2.88
+   }
+  },
+  "fake_sim_distribution": {
+   "fake_sim_gte_70": {
+    "count": 1552,
+    "pct": 99.42
+   },
+   "fake_sim_gte_75": {
+    "count": 1096,
+    "pct": 70.21
+   },
+   "fake_sim_gte_80": {
+    "count": 875,
+    "pct": 56.05
+   },
+   "fake_sim_gte_85": {
+    "count": 40,
+    "pct": 2.56
+   },
+   "fake_sim_gte_90": {
+    "count": 0,
+    "pct": 0.0
+   },
+   "fake_sim_gte_95": {
+    "count": 0,
+    "pct": 0.0
+   },
+   "fake_sim_gte_99": {
+    "count": 0,
+    "pct": 0.0
+   }
+  },
+  "suggested_dedup_threshold": 0.85,
+  "real_sim_stats": {
+   "mean": 0.8945,
+   "std": 0.0397,
+   "min": 0.7048,
+   "max": 1.0
+  },
+  "fake_sim_stats": {
+   "mean": 0.7898,
+   "std": 0.0464,
+   "min": 0.6903,
+   "max": 0.8547
+  }
+ },
+ "total_time_seconds": 461.0
+}
