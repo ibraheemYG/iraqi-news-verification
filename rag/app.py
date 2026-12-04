@@ -119,7 +119,7 @@ with st.sidebar:
         st.error("❌ خطأ في النظام")
         
     st.markdown("---")
-    st.markdown("Powered by RAG (AraBERT + Groq Llama 3.3), and Telethon.")
+    st.markdown("Powered by hybrid retrieval (Arabic sentence embeddings + TF-IDF), gpt-oss-120b on Groq, and Telethon.")
     
     # --- Memory Stats ---
     st.markdown("---")
