@@ -1,0 +1,6833 @@
+{
+ "summary": {
+  "created": "2026-11-07 17:24:16.729696",
+  "claims": 1072,
+  "grounding_called": 436,
+  "grounding_low": 107,
+  "grounding_override": 93,
+  "override_by_model_reading": {
+   "reject": 93
+  },
+  "override_by_side": {
+   "contradicted": 81,
+   "supported": 12
+  },
+  "override_final_status": {
+   "unverified": 93
+  },
+  "grounding_called_by_reading": {
+   "reject": 321,
+   "affirm": 115
+  },
+  "consistency_called": 479,
+  "consistency_flip": 17,
+  "consistency_flip_by_side": {
+   "contradicted": 3,
+   "supported": 14
+  },
+  "final_status": {
+   "verified": 462,
+   "unverified": 610
+  }
+ },
+ "events": [
+  {
+   "pair_id": 1,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 1,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.45,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 2,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 4,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 4,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.36,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 5,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 5,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.34,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 6,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.6,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 6,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 7,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 7,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.34,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 9,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 10,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 11,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 13,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 14,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 14,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.62,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 15,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 15,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.5,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 16,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 17,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 18,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 18,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.6,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 19,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 19,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.4,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 20,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 21,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 21,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.07,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 22,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 22,
+   "side": "contradicted",
+   "branch": "consistency_called",
+   "flip": true
+  },
+  {
+   "pair_id": 23,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 24,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 26,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 26,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.33,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 27,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 27,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.43,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 28,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 29,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 30,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 30,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.33,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 31,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 32,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.59,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 32,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.51,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 33,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 34,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 34,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.53,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 35,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.5,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 35,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 36,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 37,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.62,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 38,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 39,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.6,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 39,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 39,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.5,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 40,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 40,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.48,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 41,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 42,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 43,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 44,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.5,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 44,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 44,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.55,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 45,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.6,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 45,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 46,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 47,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 47,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.32,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 48,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 49,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 49,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.44,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 51,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 51,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.43,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 52,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 53,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.49,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 53,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 53,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.47,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 54,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.42,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 54,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 54,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.64,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 55,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.47,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 55,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 55,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.53,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 56,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.61,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 56,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 56,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.57,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 57,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 57,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.47,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 58,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 58,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.5,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 59,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 59,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.58,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 60,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 60,
+   "side": "contradicted",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 61,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 61,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.38,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 62,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 62,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.38,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 63,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 63,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.38,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 64,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.61,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 64,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 64,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.29,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 65,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 66,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 68,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.48,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 68,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.44,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 69,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.48,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 69,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.59,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 70,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 70,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.6,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 71,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 71,
+   "side": "contradicted",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 72,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 72,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.4,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 73,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.58,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 73,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 73,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.59,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 74,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 74,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.53,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 75,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.65,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 75,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 75,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.55,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 76,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.71,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 76,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.65,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 77,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 78,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 78,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.61,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 79,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 79,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.17,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 80,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 80,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.55,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 81,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 81,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.3,
+   "reading": "reject",
+   "low": true,
+   "override": false
+  },
+  {
+   "pair_id": 82,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 82,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.37,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 83,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 84,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 84,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.48,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 85,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 85,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.23,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 86,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 86,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.29,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 87,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 87,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.37,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 88,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.64,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 88,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 88,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.57,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 90,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.5,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 90,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 90,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.29,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 91,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 93,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 93,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.29,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 94,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.52,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 94,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 94,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.79,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 95,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.37,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 95,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 95,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.41,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 96,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 97,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 97,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.17,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 98,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.52,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 98,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 99,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 100,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 100,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.33,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 101,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 101,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.27,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 103,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 103,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.63,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 104,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.54,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 105,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 106,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 106,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.57,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 107,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 107,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.41,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 108,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 108,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.46,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 109,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 109,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.33,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 110,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 110,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.21,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 112,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.47,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 112,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 112,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.28,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 113,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 113,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.46,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 114,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 116,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 118,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 118,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.31,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 119,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 121,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 121,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.6,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 122,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 122,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.43,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 123,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 124,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.43,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 124,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 124,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.26,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 126,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 126,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.34,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 127,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 128,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 128,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.3,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 129,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 131,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.34,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 131,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 131,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.28,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 133,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 133,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.33,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 134,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 134,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.37,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 135,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.35,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 135,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 136,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.38,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 136,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 137,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.56,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 137,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 137,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.37,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 139,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 139,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.36,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 141,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 141,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.49,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 142,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 143,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.29,
+   "reading": "affirm",
+   "low": true,
+   "override": false
+  },
+  {
+   "pair_id": 143,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 144,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 144,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.38,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 145,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 145,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.41,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 147,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.46,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 147,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 147,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.31,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 150,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.47,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 150,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.38,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 151,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.52,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 151,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 151,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.44,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 153,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 155,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 156,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.65,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 156,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.54,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 157,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 158,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 158,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.36,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 159,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.53,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 159,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.54,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 160,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 161,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 161,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.41,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 163,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 164,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 164,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.28,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 165,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 165,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.31,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 166,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 168,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.48,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 168,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.45,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 171,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 172,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 172,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.42,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 173,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.37,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 173,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 173,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.35,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 174,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.26,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 175,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 176,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 176,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.32,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 178,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 178,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.68,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 181,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 183,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 183,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.49,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 183,
+   "side": "contradicted",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 185,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.33,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 185,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 185,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.27,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 186,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 187,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 187,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.55,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 188,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 189,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 189,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.54,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 190,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 190,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.32,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 191,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.36,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 192,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.44,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 192,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 192,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.3,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 193,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": true
+  },
+  {
+   "pair_id": 194,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 194,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.38,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 195,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 196,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 196,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.3,
+   "reading": "reject",
+   "low": true,
+   "override": false
+  },
+  {
+   "pair_id": 198,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.31,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 198,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 198,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.22,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 199,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 199,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.4,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 200,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 200,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.48,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 201,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 203,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 203,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.24,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 204,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 204,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.31,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 205,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 206,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.26,
+   "reading": "affirm",
+   "low": true,
+   "override": false
+  },
+  {
+   "pair_id": 206,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 206,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.26,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 207,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 208,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 209,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 209,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.23,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 211,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 211,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.45,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 212,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.5,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 212,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 212,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.47,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 213,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 213,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.23,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 214,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 216,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.32,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 216,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 217,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 217,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.28,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 220,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.37,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 220,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 221,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.29,
+   "reading": "affirm",
+   "low": true,
+   "override": false
+  },
+  {
+   "pair_id": 221,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 221,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.17,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 222,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 222,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.26,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 223,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 223,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.25,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 224,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.4,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 224,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 224,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.37,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 224,
+   "side": "contradicted",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 225,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 225,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.23,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 227,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 228,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 228,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.31,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 229,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 229,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.21,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 231,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 231,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.37,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 232,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 232,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.23,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 233,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.41,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 233,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 233,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.24,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 235,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 236,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.41,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 236,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 236,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.33,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 238,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 239,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 239,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.37,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 240,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.19,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 240,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.2,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 242,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 242,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.29,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 244,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 244,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.31,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 245,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 247,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 248,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.51,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 248,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 248,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.4,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 249,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.25,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 249,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.29,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 250,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.42,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 250,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 251,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.42,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 251,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 252,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.5,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 252,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 252,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.32,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 253,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 254,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 254,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.07,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 255,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.3,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 255,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 256,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 256,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.3,
+   "reading": "reject",
+   "low": true,
+   "override": false
+  },
+  {
+   "pair_id": 258,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 258,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.18,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 259,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 260,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 262,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 263,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 263,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.77,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 264,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.59,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 264,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 264,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.44,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 265,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.41,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 265,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 265,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.44,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 266,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 267,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.43,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 267,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.31,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 269,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.45,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 269,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.26,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 272,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 272,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.38,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 274,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 276,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": true
+  },
+  {
+   "pair_id": 276,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.6,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 277,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 278,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 278,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.55,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 279,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 279,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.29,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 282,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.61,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 282,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 282,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.51,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 283,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 283,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.4,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 284,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.49,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 284,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 284,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.3,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 285,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.43,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 285,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 286,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 286,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.44,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 287,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.33,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 287,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 287,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.33,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 288,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 289,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 289,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.4,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 290,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.46,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 290,
+   "side": "contradicted",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 292,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 292,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.3,
+   "reading": "reject",
+   "low": true,
+   "override": false
+  },
+  {
+   "pair_id": 293,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.37,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 293,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.28,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 294,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.45,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 295,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.33,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 295,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 295,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.2,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 296,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 296,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.34,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 297,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.38,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 297,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 298,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.45,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 298,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 298,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.43,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 299,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 300,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 302,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 303,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 303,
+   "side": "contradicted",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 306,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.28,
+   "reading": "affirm",
+   "low": true,
+   "override": false
+  },
+  {
+   "pair_id": 306,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 307,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.38,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 308,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 309,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 310,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.39,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 310,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.24,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 312,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": true
+  },
+  {
+   "pair_id": 313,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 314,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 316,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.4,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 316,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 316,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.38,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 317,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.48,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 317,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 317,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.24,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 318,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 319,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 319,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.16,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 320,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.37,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 320,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.37,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 321,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 326,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 326,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.41,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 327,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 327,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.36,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 327,
+   "side": "contradicted",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 328,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 328,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.28,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 329,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 330,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 331,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.33,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 331,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 332,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.47,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 332,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 332,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.19,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 333,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.45,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 333,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 333,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.29,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 334,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 335,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.32,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 335,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 337,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 337,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.14,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 338,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 339,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.58,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 339,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 339,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.69,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 339,
+   "side": "contradicted",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 340,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.47,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 340,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 340,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.23,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 342,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.29,
+   "reading": "affirm",
+   "low": true,
+   "override": false
+  },
+  {
+   "pair_id": 342,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 342,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.19,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 344,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 344,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.4,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 345,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.22,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 345,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.21,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 346,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.33,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 346,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 346,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.35,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 347,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.59,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 347,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 347,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.77,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 347,
+   "side": "contradicted",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 348,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": true
+  },
+  {
+   "pair_id": 349,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.42,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 349,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 349,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.43,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 350,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 352,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 353,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.26,
+   "reading": "affirm",
+   "low": true,
+   "override": false
+  },
+  {
+   "pair_id": 353,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 353,
+   "side": "contradicted",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 354,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 356,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.5,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 356,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 357,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.46,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 357,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 357,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.4,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 358,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 358,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.49,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 359,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 360,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 362,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.51,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 362,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 362,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.53,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 363,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.38,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 365,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 366,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.34,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 366,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 367,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 367,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.3,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 368,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.6,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 368,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": true
+  },
+  {
+   "pair_id": 368,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.4,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 369,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 370,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 370,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.17,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 371,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 372,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.51,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 372,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 372,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.21,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 373,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 373,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.34,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 375,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 376,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 377,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.52,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 377,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 377,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.23,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 378,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 378,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.54,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 380,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 380,
+   "side": "contradicted",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 382,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.67,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 382,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 382,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.56,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 383,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 383,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.3,
+   "reading": "reject",
+   "low": true,
+   "override": false
+  },
+  {
+   "pair_id": 384,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 385,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 385,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.23,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 387,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 387,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.39,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 388,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.28,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 388,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.36,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 389,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 389,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.24,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 390,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 391,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.33,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 392,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 392,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.29,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 393,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 393,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.15,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 395,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.32,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 395,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 395,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.32,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 396,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 397,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 397,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.28,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 398,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 398,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.31,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 399,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 399,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.53,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 400,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 400,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.44,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 401,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 401,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.27,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 403,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.43,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 403,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 403,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.5,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 404,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.19,
+   "reading": "affirm",
+   "low": true,
+   "override": false
+  },
+  {
+   "pair_id": 404,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 404,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.12,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 405,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 407,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.46,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 407,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 407,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.45,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 408,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 411,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.3,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 411,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 411,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.18,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 412,
+   "side": "contradicted",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 415,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.22,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 415,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.19,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 416,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 417,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 417,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.26,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 421,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 422,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 422,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.18,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 423,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 423,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.43,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 424,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 426,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 427,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 427,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.27,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 428,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.29,
+   "reading": "affirm",
+   "low": true,
+   "override": false
+  },
+  {
+   "pair_id": 428,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 428,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.12,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 429,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 431,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.45,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 431,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 431,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.6,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 432,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 432,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.42,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 433,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 433,
+   "side": "contradicted",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 434,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 435,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 435,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.25,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 436,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 436,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.49,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 437,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 437,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.53,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 438,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": true
+  },
+  {
+   "pair_id": 439,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 440,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.4,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 440,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 440,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.51,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 441,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 442,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 442,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.47,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 443,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 444,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.29,
+   "reading": "affirm",
+   "low": true,
+   "override": false
+  },
+  {
+   "pair_id": 444,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 444,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.32,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 446,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 447,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": true
+  },
+  {
+   "pair_id": 448,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 449,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 450,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 452,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": true
+  },
+  {
+   "pair_id": 452,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.47,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 453,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 455,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.44,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 455,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 455,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.42,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 456,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.46,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 456,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.47,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 457,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.63,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 457,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.4,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 458,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 459,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 459,
+   "side": "contradicted",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 460,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.41,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 460,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 460,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.49,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 462,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 463,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 464,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.43,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 464,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.41,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 465,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 466,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.31,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 466,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.38,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 468,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 469,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 470,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 472,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.51,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 472,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 472,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.41,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 473,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 473,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.4,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 474,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.44,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 474,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 474,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.24,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 475,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 476,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.72,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 476,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 476,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.59,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 477,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 477,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.51,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 479,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 480,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 481,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.28,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 481,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.2,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 482,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 483,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 484,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.36,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 484,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 484,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.32,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 484,
+   "side": "contradicted",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 486,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 487,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 487,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.21,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 488,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.24,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 488,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.3,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 489,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 490,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.24,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 491,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 493,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 493,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.25,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 494,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 495,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 496,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 497,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 498,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.62,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 498,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 498,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.71,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 499,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 500,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 501,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.35,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 501,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.39,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 502,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.5,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 502,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 502,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.4,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 503,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 503,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.53,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 504,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.21,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 504,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.27,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 505,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 506,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 507,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 508,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 509,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.7,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 509,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 509,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.71,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 511,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.43,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 511,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.35,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 512,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.32,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 512,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 512,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.26,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 513,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 513,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.16,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 514,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 515,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.37,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 515,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 515,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.38,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 515,
+   "side": "contradicted",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 516,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 517,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 517,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.43,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 518,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.44,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 518,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": true
+  },
+  {
+   "pair_id": 518,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.52,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 519,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 520,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 520,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.42,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 521,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 521,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.57,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 522,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.74,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 522,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.75,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 523,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 524,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 525,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 527,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 527,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.34,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 528,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 530,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 532,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 533,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 533,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.35,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 534,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 535,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 537,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.48,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 537,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 537,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.49,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 538,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.42,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 539,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 540,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 541,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.6,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 541,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 541,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.52,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 542,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 543,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 544,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.36,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 544,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 544,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.34,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 545,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 546,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.15,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 548,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 548,
+   "side": "contradicted",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 549,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 550,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.33,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 550,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 550,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.38,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 551,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 552,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 553,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 554,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 554,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.54,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 555,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.28,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 556,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 559,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.74,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 559,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": true
+  },
+  {
+   "pair_id": 559,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.61,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 560,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 560,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.44,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 561,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.35,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 561,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 561,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.35,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 562,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 564,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 565,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 566,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 566,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.29,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 567,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 568,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.44,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 568,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.51,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 569,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 569,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.28,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 570,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 571,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 574,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 575,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.37,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 575,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 575,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.37,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 576,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 576,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.58,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 578,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 579,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.6,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 579,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": true
+  },
+  {
+   "pair_id": 579,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.55,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 579,
+   "side": "contradicted",
+   "branch": "consistency_called",
+   "flip": true
+  },
+  {
+   "pair_id": 580,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 582,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 583,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 583,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.53,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 584,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.48,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 584,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 584,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.53,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 585,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.68,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 585,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 585,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.5,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 586,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 586,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.4,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 588,
+   "side": "contradicted",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 591,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.43,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 591,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.37,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 592,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 593,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 593,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.24,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 594,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": true
+  },
+  {
+   "pair_id": 596,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.5,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 596,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.49,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 597,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 598,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.41,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 598,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.44,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 599,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 601,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 601,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.33,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 602,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.52,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 602,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 603,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 603,
+   "side": "contradicted",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 604,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 604,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.31,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 609,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.17,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 609,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.31,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 610,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": true
+  },
+  {
+   "pair_id": 610,
+   "side": "contradicted",
+   "branch": "consistency_called",
+   "flip": true
+  },
+  {
+   "pair_id": 611,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 612,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 612,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.57,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 613,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 614,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.38,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 614,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.21,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 615,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 616,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.21,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 616,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.12,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 621,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 621,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.23,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 622,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 624,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 626,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": true
+  },
+  {
+   "pair_id": 627,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.47,
+   "reading": "affirm",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 627,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 627,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.36,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 628,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 629,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.45,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 630,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 631,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.53,
+   "reading": "reject",
+   "low": false,
+   "override": false
+  },
+  {
+   "pair_id": 632,
+   "side": "supported",
+   "branch": "grounding_called",
+   "score": 0.25,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 632,
+   "side": "contradicted",
+   "branch": "grounding_called",
+   "score": 0.26,
+   "reading": "reject",
+   "low": true,
+   "override": true
+  },
+  {
+   "pair_id": 633,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  },
+  {
+   "pair_id": 634,
+   "side": "supported",
+   "branch": "consistency_called",
+   "flip": false
+  }
+ ]
+}

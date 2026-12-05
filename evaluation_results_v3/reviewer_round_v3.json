@@ -1,0 +1,566 @@
+{
+ "method": "pair bootstrap and sign-flip permutation, 10000 draws, seed 2026",
+ "by_generator": {
+  "allam-2-7b": {
+   "pairs": 254,
+   "system": {
+    "accuracy": {
+     "value": 87.2,
+     "ci95": [
+      84.45,
+      89.96
+     ]
+    },
+    "contradicted_not_verified": {
+     "value": 96.06,
+     "ci95": [
+      93.69,
+      98.43
+     ]
+    },
+    "n": 508,
+    "TP": 199,
+    "TN": 244,
+    "FP": 10,
+    "FN": 55
+   },
+   "standard_prompt": {
+    "accuracy": {
+     "value": 87.99,
+     "ci95": [
+      85.04,
+      90.75
+     ]
+    },
+    "contradicted_not_verified": {
+     "value": 92.91,
+     "ci95": [
+      89.76,
+      96.06
+     ]
+    },
+    "n": 508,
+    "TP": 211,
+    "TN": 236,
+    "FP": 18,
+    "FN": 43
+   },
+   "nli_primary": {
+    "accuracy": {
+     "value": 68.11,
+     "ci95": [
+      64.37,
+      71.65
+     ]
+    },
+    "contradicted_not_verified": {
+     "value": 59.45,
+     "ci95": [
+      53.54,
+      65.35
+     ]
+    },
+    "n": 508,
+    "TP": 195,
+    "TN": 151,
+    "FP": 103,
+    "FN": 59
+   }
+  },
+  "openai/gpt-oss-120b": {
+   "pairs": 118,
+   "system": {
+    "accuracy": {
+     "value": 87.71,
+     "ci95": [
+      83.9,
+      91.53
+     ]
+    },
+    "contradicted_not_verified": {
+     "value": 95.76,
+     "ci95": [
+      91.53,
+      99.15
+     ]
+    },
+    "n": 236,
+    "TP": 94,
+    "TN": 113,
+    "FP": 5,
+    "FN": 24
+   },
+   "standard_prompt": {
+    "accuracy": {
+     "value": 87.29,
+     "ci95": [
+      83.05,
+      91.1
+     ]
+    },
+    "contradicted_not_verified": {
+     "value": 89.83,
+     "ci95": [
+      83.9,
+      94.92
+     ]
+    },
+    "n": 236,
+    "TP": 100,
+    "TN": 106,
+    "FP": 12,
+    "FN": 18
+   },
+   "nli_primary": {
+    "accuracy": {
+     "value": 69.07,
+     "ci95": [
+      63.98,
+      73.73
+     ]
+    },
+    "contradicted_not_verified": {
+     "value": 63.56,
+     "ci95": [
+      55.08,
+      72.03
+     ]
+    },
+    "n": 236,
+    "TP": 88,
+    "TN": 75,
+    "FP": 43,
+    "FN": 30
+   }
+  },
+  "openai/gpt-oss-20b": {
+   "pairs": 64,
+   "system": {
+    "accuracy": {
+     "value": 87.5,
+     "ci95": [
+      82.03,
+      92.97
+     ]
+    },
+    "contradicted_not_verified": {
+     "value": 98.44,
+     "ci95": [
+      95.31,
+      100.0
+     ]
+    },
+    "n": 128,
+    "TP": 49,
+    "TN": 63,
+    "FP": 1,
+    "FN": 15
+   },
+   "standard_prompt": {
+    "accuracy": {
+     "value": 84.38,
+     "ci95": [
+      78.12,
+      89.84
+     ]
+    },
+    "contradicted_not_verified": {
+     "value": 89.06,
+     "ci95": [
+      81.25,
+      95.31
+     ]
+    },
+    "n": 128,
+    "TP": 51,
+    "TN": 57,
+    "FP": 7,
+    "FN": 13
+   },
+   "nli_primary": {
+    "accuracy": {
+     "value": 63.28,
+     "ci95": [
+      57.03,
+      69.53
+     ]
+    },
+    "contradicted_not_verified": {
+     "value": 59.38,
+     "ci95": [
+      46.88,
+      71.88
+     ]
+    },
+    "n": 128,
+    "TP": 43,
+    "TN": 38,
+    "FP": 26,
+    "FN": 21
+   }
+  },
+  "unrecorded": {
+   "pairs": 100,
+   "system": {
+    "accuracy": {
+     "value": 97.0,
+     "ci95": [
+      94.5,
+      99.0
+     ]
+    },
+    "contradicted_not_verified": {
+     "value": 99.0,
+     "ci95": [
+      97.0,
+      100.0
+     ]
+    },
+    "n": 200,
+    "TP": 95,
+    "TN": 99,
+    "FP": 1,
+    "FN": 5
+   },
+   "standard_prompt": {
+    "accuracy": {
+     "value": 93.0,
+     "ci95": [
+      89.5,
+      96.0
+     ]
+    },
+    "contradicted_not_verified": {
+     "value": 94.0,
+     "ci95": [
+      89.0,
+      98.0
+     ]
+    },
+    "n": 200,
+    "TP": 92,
+    "TN": 94,
+    "FP": 6,
+    "FN": 8
+   },
+   "nli_primary": {
+    "accuracy": {
+     "value": 69.5,
+     "ci95": [
+      64.0,
+      74.5
+     ]
+    },
+    "contradicted_not_verified": {
+     "value": 56.0,
+     "ci95": [
+      46.0,
+      66.0
+     ]
+    },
+    "n": 200,
+    "TP": 83,
+    "TN": 56,
+    "FP": 44,
+    "FN": 17
+   }
+  }
+ },
+ "without_same_model": {
+  "pairs": 418,
+  "system": {
+   "accuracy": {
+    "value": 89.59,
+    "ci95": [
+     87.56,
+     91.51
+    ]
+   },
+   "contradicted_not_verified": {
+    "value": 97.13,
+    "ci95": [
+     95.45,
+     98.56
+    ]
+   },
+   "n": 836,
+   "TP": 343,
+   "TN": 406,
+   "FP": 12,
+   "FN": 75
+  },
+  "comparisons": [
+   {
+    "comparison": "system vs closed-book",
+    "claims": 830,
+    "diff_points": 33.98,
+    "diff_ci95": [
+     31.29,
+     36.58
+    ],
+    "p_pair_permutation": 0.0001
+   },
+   {
+    "comparison": "system vs NLI primary (system passages)",
+    "claims": 836,
+    "diff_points": 21.89,
+    "diff_ci95": [
+     18.9,
+     24.76
+    ],
+    "p_pair_permutation": 0.0001
+   },
+   {
+    "comparison": "system vs standard prompt",
+    "claims": 836,
+    "diff_points": 0.96,
+    "diff_ci95": [
+     -0.72,
+     2.63
+    ],
+    "p_pair_permutation": 0.3286
+   }
+  ]
+ },
+ "closedbook_full": {
+  "invalid": [
+   [
+    23,
+    "supported"
+   ],
+   [
+    79,
+    "contradicted"
+   ],
+   [
+    313,
+    "contradicted"
+   ],
+   [
+    505,
+    "supported"
+   ],
+   [
+    578,
+    "supported"
+   ],
+   [
+    604,
+    "contradicted"
+   ]
+  ],
+  "invalid_as_error": {
+   "accuracy": {
+    "value": 54.57,
+    "ci95": [
+     52.89,
+     56.25
+    ]
+   },
+   "contradicted_not_verified": {
+    "value": 93.47,
+    "ci95": [
+     91.42,
+     95.52
+    ]
+   },
+   "n": 1072,
+   "TP": 84,
+   "TN": 501,
+   "FP": 35,
+   "FN": 452
+  },
+  "invalid_as_unverified": {
+   "accuracy": {
+    "value": 54.85,
+    "ci95": [
+     53.26,
+     56.44
+    ]
+   },
+   "contradicted_not_verified": {
+    "value": 94.03,
+    "ci95": [
+     91.98,
+     95.9
+    ]
+   },
+   "n": 1072,
+   "TP": 84,
+   "TN": 504,
+   "FP": 32,
+   "FN": 452
+  },
+  "system_vs_closedbook_invalid_as_error": {
+   "comparison": "system vs closed-book, invalid = error",
+   "claims": 1072,
+   "diff_points": 34.61,
+   "diff_ci95": [
+    32.28,
+    36.94
+   ],
+   "p_pair_permutation": 0.0001
+  }
+ },
+ "holm": {
+  "primary_family": [
+   {
+    "comparison": "full system (main) vs same model without evidence",
+    "p": 0.0001,
+    "p_holm": 0.0004
+   },
+   {
+    "comparison": "CONTROLLED gpt-oss-120b vs Claude Haiku 4.5, byte-identical prompts",
+    "p": 0.1581,
+    "p_holm": 0.3162
+   },
+   {
+    "comparison": "full system (main) vs NLI sys_any_entail",
+    "p": 0.0001,
+    "p_holm": 0.0004
+   },
+   {
+    "comparison": "full system (main) vs simple RAG (same model, same evidence, generic prompt)",
+    "p": 0.3257,
+    "p_holm": 0.3257
+   }
+  ],
+  "all_reported": [
+   {
+    "comparison": "main run vs rerun (same system)",
+    "p": 0.5607,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "rerun: full system vs evidence verdict without post-processing",
+    "p": 0.0036,
+    "p_holm": 0.0468
+   },
+   {
+    "comparison": "full system (main) vs same model without evidence",
+    "p": 0.0001,
+    "p_holm": 0.0017
+   },
+   {
+    "comparison": "gpt-oss-120b vs Claude Haiku 4.5, verdict line, same parser",
+    "p": 0.077,
+    "p_holm": 0.77
+   },
+   {
+    "comparison": "gpt-oss-120b vs Claude Haiku 4.5, claims with the same retrieved sources",
+    "p": 0.3835,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "CONTROLLED gpt-oss-120b vs Claude Haiku 4.5, byte-identical prompts",
+    "p": 0.1581,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "gpt-oss-120b: Sep 7 prompts vs today's prompts (same model, verdict line)",
+    "p": 0.7072,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "full system (main) vs NLI sys_any_entail",
+    "p": 0.0001,
+    "p_holm": 0.0017
+   },
+   {
+    "comparison": "full system (main) vs NLI oracle_max_prob",
+    "p": 0.0125,
+    "p_holm": 0.1392
+   },
+   {
+    "comparison": "full system (main) vs simple RAG (same model, same evidence, generic prompt)",
+    "p": 0.3257,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "evidence verdict without post-processing (rerun) vs simple RAG",
+    "p": 0.0019,
+    "p_holm": 0.0266
+   },
+   {
+    "comparison": "ans: system_v2 vs system",
+    "p": 0.1684,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "ans: system vs simple:pred",
+    "p": 0.7564,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "ans: system vs nli:pred_any_entail",
+    "p": 0.0004,
+    "p_holm": 0.006
+   },
+   {
+    "comparison": "arastance: system_v2 vs system",
+    "p": 1.0,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "arastance: system vs simple:pred",
+    "p": 0.2556,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "arastance: system vs nli:pred_any_entail",
+    "p": 0.0116,
+    "p_holm": 0.1392
+   }
+  ]
+ },
+ "cost_rerun": {
+  "FP": 19,
+  "FN": 93,
+  "n": 1072,
+  "per_1000": {
+   "0.5": 95.6,
+   "1": 104.5,
+   "2": 122.2,
+   "3": 139.9,
+   "5": 175.4,
+   "10": 264.0
+  }
+ },
+ "confusion": {
+  "system_main": {
+   "n": 1072,
+   "TP": 437,
+   "FN": 99,
+   "FP": 17,
+   "TN": 519
+  },
+  "system_rerun": {
+   "n": 1072,
+   "TP": 443,
+   "FN": 93,
+   "FP": 19,
+   "TN": 517
+  },
+  "standard_prompt": {
+   "n": 1072,
+   "TP": 454,
+   "FN": 82,
+   "FP": 43,
+   "TN": 493
+  },
+  "nli_primary_system_passages": {
+   "n": 1072,
+   "TP": 409,
+   "FN": 127,
+   "FP": 216,
+   "TN": 320
+  },
+  "closedbook": {
+   "n": 1066,
+   "TP": 84,
+   "FN": 449,
+   "FP": 32,
+   "TN": 501
+  }
+ }
+}

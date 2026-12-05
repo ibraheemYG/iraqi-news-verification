@@ -1,0 +1,33 @@
+{
+ "created": "2026-11-07 17:22:16.033083",
+ "knowledge_base": "vectors_sbert_evalfreeze.db",
+ "kb_articles": 8917,
+ "queries": 1072,
+ "queries_without_gold": 0,
+ "bm25": {
+  "k1": 1.2,
+  "b": 0.75,
+  "tokens": "_normalize_ar + whitespace"
+ },
+ "results": [
+  {
+   "retriever": "BM25 (k1 1.2, b 0.75)",
+   "n": 1072,
+   "MRR": 0.8673,
+   "R@1": 81.72,
+   "R@5": 92.91,
+   "R@8": 95.06,
+   "R@20": 97.2
+  },
+  {
+   "retriever": "minmax 0.5 SBERT + 0.5 BM25",
+   "n": 1072,
+   "MRR": 0.8577,
+   "R@1": 79.76,
+   "R@5": 93.75,
+   "R@8": 95.34,
+   "R@20": 97.76
+  }
+ ],
+ "runtime_seconds": 118.5
+}

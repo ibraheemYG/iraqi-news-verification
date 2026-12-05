@@ -1,0 +1,1382 @@
+{
+ "created": "2026-11-15 11:36:15.228141",
+ "claims": 1072,
+ "pairs": 536,
+ "deployed": {
+  "affirm_sim": 0.45,
+  "affirm_conf": 55,
+  "neutral_sim": 0.75,
+  "neutral_conf": 65,
+  "neutral_strong": 0.55,
+  "grounding": 0.3,
+  "grounding_conf": 65,
+  "consistency": 0.6,
+  "gate": 0.4,
+  "fallback": 0.55
+ },
+ "deployed_metrics": {
+  "accuracy": 89.55,
+  "contradicted_confirmed": 19,
+  "supported_missed": 93
+ },
+ "rerun_reproduced": true,
+ "replay_vs_stored_status_mismatches": 0,
+ "no_evidence_in_rerun": 3,
+ "no_evidence_final_status": {
+  "unverified": 3
+ },
+ "date_filter_claims": 78,
+ "note": "post-hoc description on the test benchmark; the best value per threshold was chosen on the same data and is not a better setting",
+ "bootstrap": {
+  "draws": 10000,
+  "seed": 2026,
+  "unit": "claim pair"
+ },
+ "thresholds": {
+  "affirm_sim": {
+   "deployed": 0.45,
+   "kind": "exact",
+   "rows": [
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 0.0,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 0.05,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 0.1,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 0.15,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 0.2,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 0.25,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 0.3,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 0.35,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 0.4,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 0.45,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.37,
+     "contradicted_confirmed": 19,
+     "supported_missed": 95,
+     "value": 0.5,
+     "changed_claims": 2
+    },
+    {
+     "accuracy": 89.37,
+     "contradicted_confirmed": 19,
+     "supported_missed": 95,
+     "value": 0.55,
+     "changed_claims": 2
+    },
+    {
+     "accuracy": 88.99,
+     "contradicted_confirmed": 19,
+     "supported_missed": 99,
+     "value": 0.6,
+     "changed_claims": 6
+    },
+    {
+     "accuracy": 88.62,
+     "contradicted_confirmed": 17,
+     "supported_missed": 105,
+     "value": 0.65,
+     "changed_claims": 14
+    },
+    {
+     "accuracy": 88.15,
+     "contradicted_confirmed": 17,
+     "supported_missed": 110,
+     "value": 0.7,
+     "changed_claims": 19
+    },
+    {
+     "accuracy": 87.41,
+     "contradicted_confirmed": 16,
+     "supported_missed": 119,
+     "value": 0.75,
+     "changed_claims": 29
+    },
+    {
+     "accuracy": 87.22,
+     "contradicted_confirmed": 16,
+     "supported_missed": 121,
+     "value": 0.8,
+     "changed_claims": 31
+    },
+    {
+     "accuracy": 86.85,
+     "contradicted_confirmed": 16,
+     "supported_missed": 125,
+     "value": 0.85,
+     "changed_claims": 35
+    },
+    {
+     "accuracy": 86.47,
+     "contradicted_confirmed": 16,
+     "supported_missed": 129,
+     "value": 0.9,
+     "changed_claims": 39
+    }
+   ],
+   "best_on_benchmark": {
+    "value": 0.45,
+    "accuracy": 89.55,
+    "gain_points": 0.0,
+    "gain_ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "within_half_point_of_deployed": [
+    0.0,
+    0.55
+   ]
+  },
+  "affirm_conf": {
+   "deployed": 55,
+   "kind": "exact",
+   "rows": [
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 0,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 5,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 10,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 15,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 20,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 25,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 30,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 35,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 40,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 45,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 50,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 55,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 60,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.46,
+     "contradicted_confirmed": 19,
+     "supported_missed": 94,
+     "value": 65,
+     "changed_claims": 1
+    },
+    {
+     "accuracy": 89.46,
+     "contradicted_confirmed": 19,
+     "supported_missed": 94,
+     "value": 70,
+     "changed_claims": 1
+    },
+    {
+     "accuracy": 89.46,
+     "contradicted_confirmed": 19,
+     "supported_missed": 94,
+     "value": 75,
+     "changed_claims": 1
+    },
+    {
+     "accuracy": 89.46,
+     "contradicted_confirmed": 19,
+     "supported_missed": 94,
+     "value": 80,
+     "changed_claims": 1
+    },
+    {
+     "accuracy": 89.46,
+     "contradicted_confirmed": 19,
+     "supported_missed": 94,
+     "value": 85,
+     "changed_claims": 1
+    },
+    {
+     "accuracy": 89.46,
+     "contradicted_confirmed": 19,
+     "supported_missed": 94,
+     "value": 90,
+     "changed_claims": 1
+    },
+    {
+     "accuracy": 89.46,
+     "contradicted_confirmed": 19,
+     "supported_missed": 94,
+     "value": 95,
+     "changed_claims": 1
+    },
+    {
+     "accuracy": 89.46,
+     "contradicted_confirmed": 19,
+     "supported_missed": 94,
+     "value": 100,
+     "changed_claims": 1
+    },
+    {
+     "accuracy": 89.46,
+     "contradicted_confirmed": 19,
+     "supported_missed": 94,
+     "value": 101,
+     "changed_claims": 1
+    }
+   ],
+   "best_on_benchmark": {
+    "value": 55,
+    "accuracy": 89.55,
+    "gain_points": 0.0,
+    "gain_ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "within_half_point_of_deployed": [
+    0,
+    101
+   ]
+  },
+  "neutral_sim": {
+   "deployed": 0.75,
+   "kind": "exact",
+   "rows": [
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 0.3,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 0.35,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 0.4,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 0.45,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 0.5,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 0.55,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 0.6,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 0.65,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 0.7,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 0.75,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 0.8,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 0.85,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 0.9,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 0.95,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 1.0,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 1.01,
+     "changed_claims": 0
+    }
+   ],
+   "best_on_benchmark": {
+    "value": 0.75,
+    "accuracy": 89.55,
+    "gain_points": 0.0,
+    "gain_ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "within_half_point_of_deployed": [
+    0.3,
+    1.01
+   ]
+  },
+  "neutral_conf": {
+   "deployed": 65,
+   "kind": "exact",
+   "rows": [
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 0,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 5,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 10,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 15,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 20,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 25,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 30,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 35,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 40,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 45,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 50,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 55,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 60,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 65,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 70,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 75,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 80,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 85,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 90,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 95,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 100,
+     "changed_claims": 0
+    }
+   ],
+   "best_on_benchmark": {
+    "value": 65,
+    "accuracy": 89.55,
+    "gain_points": 0.0,
+    "gain_ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "within_half_point_of_deployed": [
+    0,
+    100
+   ]
+  },
+  "neutral_strong": {
+   "deployed": 0.55,
+   "kind": "exact",
+   "rows": [
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 0.3,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 0.35,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 0.4,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 0.45,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 0.5,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 0.55,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 0.6,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 0.65,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 0.7,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 0.75,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 0.8,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 0.85,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 0.9,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 0.95,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 1.0,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 1.01,
+     "changed_claims": 0
+    }
+   ],
+   "best_on_benchmark": {
+    "value": 0.55,
+    "accuracy": 89.55,
+    "gain_points": 0.0,
+    "gain_ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "within_half_point_of_deployed": [
+    0.3,
+    1.01
+   ]
+  },
+  "grounding": {
+   "deployed": 0.3,
+   "kind": "exact",
+   "rows": [
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 0.0,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 0.05,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 0.1,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 0.15,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 0.2,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 0.25,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 0.3,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 0.35,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 0.4,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 0.45,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 0.5,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 0.55,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 0.6,
+     "changed_claims": 0
+    }
+   ],
+   "best_on_benchmark": {
+    "value": 0.3,
+    "accuracy": 89.55,
+    "gain_points": 0.0,
+    "gain_ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "within_half_point_of_deployed": [
+    0.0,
+    0.6
+   ]
+  },
+  "grounding_conf": {
+   "deployed": 65,
+   "kind": "exact",
+   "rows": [
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 0,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 5,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 10,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 15,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 20,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 25,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 30,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 35,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 40,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 45,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 50,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 55,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 60,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 65,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 70,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 75,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 80,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 85,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 90,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 95,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 100,
+     "changed_claims": 0
+    }
+   ],
+   "best_on_benchmark": {
+    "value": 65,
+    "accuracy": 89.55,
+    "gain_points": 0.0,
+    "gain_ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "within_half_point_of_deployed": [
+    0,
+    100
+   ]
+  },
+  "consistency": {
+   "deployed": 0.6,
+   "kind": "exact",
+   "rows": [
+    {
+     "accuracy": 89.46,
+     "contradicted_confirmed": 19,
+     "supported_missed": 94,
+     "value": 0.3,
+     "changed_claims": 1
+    },
+    {
+     "accuracy": 89.46,
+     "contradicted_confirmed": 19,
+     "supported_missed": 94,
+     "value": 0.35,
+     "changed_claims": 1
+    },
+    {
+     "accuracy": 89.46,
+     "contradicted_confirmed": 19,
+     "supported_missed": 94,
+     "value": 0.4,
+     "changed_claims": 1
+    },
+    {
+     "accuracy": 89.46,
+     "contradicted_confirmed": 19,
+     "supported_missed": 94,
+     "value": 0.45,
+     "changed_claims": 1
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 0.5,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 0.55,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 0.6,
+     "changed_claims": 0
+    },
+    {
+     "accuracy": 89.65,
+     "contradicted_confirmed": 19,
+     "supported_missed": 92,
+     "value": 0.65,
+     "changed_claims": 1
+    },
+    {
+     "accuracy": 89.74,
+     "contradicted_confirmed": 19,
+     "supported_missed": 91,
+     "value": 0.7,
+     "changed_claims": 2
+    },
+    {
+     "accuracy": 89.93,
+     "contradicted_confirmed": 19,
+     "supported_missed": 89,
+     "value": 0.75,
+     "changed_claims": 4
+    },
+    {
+     "accuracy": 89.93,
+     "contradicted_confirmed": 19,
+     "supported_missed": 89,
+     "value": 0.8,
+     "changed_claims": 4
+    },
+    {
+     "accuracy": 90.21,
+     "contradicted_confirmed": 20,
+     "supported_missed": 85,
+     "value": 0.85,
+     "changed_claims": 9
+    },
+    {
+     "accuracy": 90.39,
+     "contradicted_confirmed": 21,
+     "supported_missed": 82,
+     "value": 0.9,
+     "changed_claims": 13
+    },
+    {
+     "accuracy": 90.49,
+     "contradicted_confirmed": 22,
+     "supported_missed": 80,
+     "value": 0.95,
+     "changed_claims": 16
+    },
+    {
+     "accuracy": 90.58,
+     "contradicted_confirmed": 22,
+     "supported_missed": 79,
+     "value": 1.01,
+     "changed_claims": 17
+    }
+   ],
+   "best_on_benchmark": {
+    "value": 1.01,
+    "accuracy": 90.58,
+    "gain_points": 1.03,
+    "gain_ci95": [
+     0.37,
+     1.68
+    ]
+   },
+   "within_half_point_of_deployed": [
+    0.3,
+    0.8
+   ]
+  },
+  "gate": {
+   "deployed": 0.4,
+   "kind": "raised: exact under the stated assumption; lowered: bounded",
+   "rows": [
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 0.3,
+     "changed_claims": 0,
+     "unknown": 2,
+     "accuracy_range": [
+      89.37,
+      89.55
+     ],
+     "sent_to_no_evidence": 1
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 0.35,
+     "changed_claims": 0,
+     "unknown": 1,
+     "accuracy_range": [
+      89.46,
+      89.55
+     ],
+     "sent_to_no_evidence": 2
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 0.4,
+     "changed_claims": 0,
+     "unknown": 0,
+     "sent_to_no_evidence": 3
+    },
+    {
+     "accuracy": 89.55,
+     "contradicted_confirmed": 19,
+     "supported_missed": 93,
+     "value": 0.45,
+     "changed_claims": 0,
+     "unknown": 0,
+     "sent_to_no_evidence": 5
+    },
+    {
+     "accuracy": 89.46,
+     "contradicted_confirmed": 19,
+     "supported_missed": 94,
+     "value": 0.5,
+     "changed_claims": 1,
+     "unknown": 0,
+     "sent_to_no_evidence": 14
+    },
+    {
+     "accuracy": 89.37,
+     "contradicted_confirmed": 19,
+     "supported_missed": 95,
+     "value": 0.55,
+     "changed_claims": 2,
+     "unknown": 0,
+     "sent_to_no_evidence": 37
+    },
+    {
+     "accuracy": 88.99,
+     "contradicted_confirmed": 17,
+     "supported_missed": 101,
+     "value": 0.6,
+     "changed_claims": 10,
+     "unknown": 0,
+     "sent_to_no_evidence": 98
+    },
+    {
+     "accuracy": 87.5,
+     "contradicted_confirmed": 15,
+     "supported_missed": 119,
+     "value": 0.65,
+     "changed_claims": 30,
+     "unknown": 0,
+     "sent_to_no_evidence": 197
+    },
+    {
+     "accuracy": 83.21,
+     "contradicted_confirmed": 13,
+     "supported_missed": 167,
+     "value": 0.7,
+     "changed_claims": 80,
+     "unknown": 0,
+     "sent_to_no_evidence": 312
+    }
+   ]
+  },
+  "fallback": {
+   "deployed": 0.55,
+   "kind": "bounded",
+   "rows": [
+    {
+     "value": 0.3,
+     "unknown": 107,
+     "accuracy_range": [
+      80.5,
+      90.49
+     ],
+     "unknown_now_correct": 97
+    },
+    {
+     "value": 0.35,
+     "unknown": 101,
+     "accuracy_range": [
+      80.97,
+      90.39
+     ],
+     "unknown_now_correct": 92
+    },
+    {
+     "value": 0.4,
+     "unknown": 94,
+     "accuracy_range": [
+      81.53,
+      90.3
+     ],
+     "unknown_now_correct": 86
+    },
+    {
+     "value": 0.45,
+     "unknown": 74,
+     "accuracy_range": [
+      83.4,
+      90.3
+     ],
+     "unknown_now_correct": 66
+    },
+    {
+     "value": 0.5,
+     "unknown": 51,
+     "accuracy_range": [
+      85.45,
+      90.21
+     ],
+     "unknown_now_correct": 44
+    },
+    {
+     "value": 0.55,
+     "unknown": 0,
+     "accuracy_range": [
+      89.55,
+      89.55
+     ],
+     "unknown_now_correct": 0
+    },
+    {
+     "value": 0.6,
+     "unknown": 54,
+     "accuracy_range": [
+      84.89,
+      89.93
+     ],
+     "unknown_now_correct": 50
+    },
+    {
+     "value": 0.65,
+     "unknown": 144,
+     "accuracy_range": [
+      77.89,
+      91.32
+     ],
+     "unknown_now_correct": 125
+    },
+    {
+     "value": 0.7,
+     "unknown": 248,
+     "accuracy_range": [
+      68.84,
+      91.98
+     ],
+     "unknown_now_correct": 222
+    },
+    {
+     "value": 0.75,
+     "unknown": 364,
+     "accuracy_range": [
+      59.51,
+      93.47
+     ],
+     "unknown_now_correct": 322
+    }
+   ],
+   "fallback_used_in_rerun": 116
+  }
+ }
+}

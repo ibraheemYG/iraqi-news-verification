@@ -1,0 +1,74 @@
+{
+ "created": "2026-11-25 09:24:32.060389",
+ "knowledge_base": "vectors_sbert_evalfreeze.db",
+ "kb_articles": 8917,
+ "queries": 1072,
+ "rrf_k": 60,
+ "reproduced": "TF-IDF, BM25, SBERT and both min-max fusions match the stored files",
+ "results": [
+  {
+   "retriever": "TF-IDF",
+   "n": 1072,
+   "MRR": 0.8363,
+   "R@1": 77.71,
+   "R@5": 91.14,
+   "R@8": 93.1,
+   "R@20": 95.9
+  },
+  {
+   "retriever": "BM25 (k1 1.2, b 0.75)",
+   "n": 1072,
+   "MRR": 0.8673,
+   "R@1": 81.72,
+   "R@5": 92.91,
+   "R@8": 95.06,
+   "R@20": 97.2
+  },
+  {
+   "retriever": "Arabic SBERT",
+   "n": 1072,
+   "MRR": 0.6595,
+   "R@1": 58.12,
+   "R@5": 75.56,
+   "R@8": 80.04,
+   "R@20": 85.17
+  },
+  {
+   "retriever": "minmax 0.5 SBERT + 0.5 TF-IDF (deployed)",
+   "n": 1072,
+   "MRR": 0.8338,
+   "R@1": 76.59,
+   "R@5": 92.54,
+   "R@8": 94.68,
+   "R@20": 97.01
+  },
+  {
+   "retriever": "minmax 0.5 SBERT + 0.5 BM25",
+   "n": 1072,
+   "MRR": 0.8577,
+   "R@1": 79.76,
+   "R@5": 93.75,
+   "R@8": 95.34,
+   "R@20": 97.76
+  },
+  {
+   "retriever": "RRF k=60, SBERT + TF-IDF",
+   "n": 1072,
+   "MRR": 0.7623,
+   "R@1": 67.72,
+   "R@5": 87.03,
+   "R@8": 89.93,
+   "R@20": 96.08
+  },
+  {
+   "retriever": "RRF k=60, SBERT + BM25",
+   "n": 1072,
+   "MRR": 0.7676,
+   "R@1": 68.47,
+   "R@5": 87.31,
+   "R@8": 91.04,
+   "R@20": 96.08
+  }
+ ],
+ "runtime_seconds": 114.4
+}

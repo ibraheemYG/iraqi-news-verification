@@ -1,0 +1,254 @@
+{
+ "method": "pairs split by whether a claim's text occurs in a development run; pair bootstrap and permutation, 10000 draws, seed 2026",
+ "development_runs": {
+  "batch_eval_results.json": {
+   "date": "2026-08-28",
+   "claims": 895
+  },
+  "batch_eval_results_BEFORE_veto_fix.json": {
+   "date": "2026-08-27",
+   "claims": 895
+  },
+  "batch_eval_results_before_routing_fix.json": {
+   "date": "2026-08-28",
+   "claims": 895
+  },
+  "batch_eval_results_selfverify.json": {
+   "date": "2026-08-28",
+   "claims": 895
+  },
+  "batch_eval_results_veto_fix_only.json": {
+   "date": "2026-08-27",
+   "claims": 895
+  },
+  "claim_eval_results.json": {
+   "date": "2026-08-27",
+   "claims": 895
+  },
+  "claim_eval_results_60pairs.json": {
+   "date": "2026-08-24",
+   "claims": 100
+  },
+  "claim_eval_results_BEFORE_consistency.json": {
+   "date": "2026-08-23",
+   "claims": 100
+  },
+  "claim_eval_results_BEFORE_prompt.json": {
+   "date": "2026-08-24",
+   "claims": 100
+  },
+  "claim_eval_results_BEFORE_sbert.json": {
+   "date": "2026-08-23",
+   "claims": 100
+  },
+  "claim_eval_results_groq_896_CONTAMINATED.json": {
+   "date": "2026-08-26",
+   "claims": 895
+  },
+  "paraphrase_eval_results.json": {
+   "date": "2026-08-24",
+   "claims": 0
+  },
+  "retrieval_eval_results.json": {
+   "date": "2026-08-23",
+   "claims": 50
+  },
+  "sbert_retrieval_results.json": {
+   "date": "2026-08-24",
+   "claims": 0
+  },
+  "claim_eval_haiku_50pilot.json": {
+   "date": "2026-08-27",
+   "claims": 100
+  }
+ },
+ "development_claim_texts": 995,
+ "benchmark": {
+  "pairs": 536,
+  "pairs_seen": 353,
+  "pairs_unseen": 183,
+  "claims_seen": 706,
+  "claims_total": 1072
+ },
+ "by_generator_unseen": {
+  "allam-2-7b": 57,
+  "openai/gpt-oss-20b": 61,
+  "openai/gpt-oss-120b": 65
+ },
+ "results": {
+  "system_main": {
+   "seen": {
+    "pairs": 353,
+    "accuracy": 92.21,
+    "ci95": [
+     90.23,
+     94.19
+    ],
+    "contradicted_unconfirmed": 96.6
+   },
+   "unseen": {
+    "pairs": 183,
+    "accuracy": 83.33,
+    "ci95": [
+     79.78,
+     86.61
+    ],
+    "contradicted_unconfirmed": 97.27
+   },
+   "unseen_minus_seen": {
+    "difference": -8.88,
+    "ci95": [
+     -12.73,
+     -5.0
+    ],
+    "p_permutation": 0.0001
+   }
+  },
+  "standard_prompt": {
+   "seen": {
+    "pairs": 353,
+    "accuracy": 91.08,
+    "ci95": [
+     88.81,
+     93.06
+    ],
+    "contradicted_unconfirmed": 93.77
+   },
+   "unseen": {
+    "pairs": 183,
+    "accuracy": 83.06,
+    "ci95": [
+     79.23,
+     86.89
+    ],
+    "contradicted_unconfirmed": 88.52
+   },
+   "unseen_minus_seen": {
+    "difference": -8.02,
+    "ci95": [
+     -12.31,
+     -3.63
+    ],
+    "p_permutation": 0.0001
+   }
+  },
+  "nli_primary_system_passages": {
+   "seen": {
+    "pairs": 353,
+    "accuracy": 69.83,
+    "ci95": [
+     66.86,
+     72.95
+    ],
+    "contradicted_unconfirmed": 58.92
+   },
+   "unseen": {
+    "pairs": 183,
+    "accuracy": 64.48,
+    "ci95": [
+     60.66,
+     68.31
+    ],
+    "contradicted_unconfirmed": 61.2
+   },
+   "unseen_minus_seen": {
+    "difference": -5.35,
+    "ci95": [
+     -10.22,
+     -0.5
+    ],
+    "p_permutation": 0.0357
+   }
+  }
+ },
+ "system_vs_standard_prompt": {
+  "seen": {
+   "system_minus_standard": 1.13,
+   "ci95": [
+    -0.57,
+    2.83
+   ],
+   "p_sign_flip": 0.2352
+  },
+  "unseen": {
+   "system_minus_standard": 0.27,
+   "ci95": [
+    -2.73,
+    3.28
+   ],
+   "p_sign_flip": 1.0
+  }
+ },
+ "retrieval_weight_development_set": {
+  "claims": 49,
+  "keys": [
+   "deep",
+   "gold",
+   "id",
+   "light",
+   "original",
+   "overlap_deep",
+   "overlap_light"
+  ],
+  "source_posts_in_benchmark": 30,
+  "claim_texts_in_benchmark": 0
+ },
+ "error_counts": {
+  "seen": {
+   "edit_types": {
+    "negation": 119,
+    "name": 67,
+    "number": 28,
+    "date": 10,
+    "place": 24,
+    "department": 95,
+    "multi_edit": 5,
+    "unclear": 5
+   },
+   "system_main": {
+    "contradicted_confirmed": 12,
+    "supported_missed": 43
+   },
+   "standard_prompt": {
+    "contradicted_confirmed": 22,
+    "supported_missed": 41
+   }
+  },
+  "unseen": {
+   "edit_types": {
+    "place": 96,
+    "date": 70,
+    "department": 3,
+    "multi_edit": 1,
+    "name": 2,
+    "number": 9,
+    "negation": 2
+   },
+   "system_main": {
+    "contradicted_confirmed": 5,
+    "supported_missed": 56
+   },
+   "standard_prompt": {
+    "contradicted_confirmed": 21,
+    "supported_missed": 41
+   }
+  }
+ },
+ "mcnemar_unseen_contradicted": {
+  "system_only_confirms": 0,
+  "standard_only_confirms": 16,
+  "p_exact": 3.0517578125e-05
+ },
+ "threshold_binding": {
+  "claims": 1072,
+  "no_evidence_branch": 3,
+  "best_raw_cosine_below": {
+   "0.4": 0,
+   "0.45": 1,
+   "0.55": 33,
+   "0.6": 90,
+   "0.75": 451
+  },
+  "median_best_raw_cosine": 0.785
+ }
+}
